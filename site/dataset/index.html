@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Dataset</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header><nav aria-label="Site"><a href="../index.html">Overview</a> <a href="../method.html">Method</a>
+<a href="index.html">Dataset</a> <a href="../feed.xml">Feed</a></nav></header>
+<main id="main">
+<h1>Dataset</h1>
+<p>The files behind the page, as of 2026-12-14. They hold numbers, dates, record IDs and fixed words, no names.
+<a href="columns.csv">columns.csv</a> describes every column; <a href="datapackage.json">datapackage.json</a>
+does the same in the Data Package format, with a checksum per file. A dated copy of everything is kept for
+each month (a folder named by its date), so a citation can name a version. Cite as in
+<code>CITATION.cff</code>. To check a list of your own against ours, on your computer, use
+<code>listings.csv</code> with <code>python3 -m sanctions_lag.compare</code>.</p>
+<div class="scroll"><table><thead><tr><th scope="col">File</th><th scope="col">One row per</th>
+<th scope="col" class="num">Rows</th></tr></thead><tbody>
+<tr><th scope="row"><a href="arrivals.csv">arrivals.csv</a></th><td>one row per act: published, arrived, days late and status</td><td class="num">91</td></tr>
+<tr><th scope="row"><a href="gaps.csv">gaps.csv</a></th><td>one row per awaited row that has not arrived on time, with the reason</td><td class="num">2051</td></tr>
+<tr><th scope="row"><a href="quality.csv">quality.csv</a></th><td>one row per record that arrived with a difference from its act or the list&#x27;s own rules</td><td class="num">182</td></tr>
+<tr><th scope="row"><a href="quality-check.csv">quality-check.csv</a></th><td>one row per quality hit drawn and checked against the official act</td><td class="num">65</td></tr>
+<tr><th scope="row"><a href="quality-history.csv">quality-history.csv</a></th><td>one row per saved list version and quality rule</td><td class="num">95</td></tr>
+<tr><th scope="row"><a href="details.csv">details.csv</a></th><td>one row per act and identifying detail: published, arrived, lost and gained</td><td class="num">126</td></tr>
+<tr><th scope="row"><a href="listings.csv">listings.csv</a></th><td>one row per record ID in any saved list version, with the day we first saw it</td><td class="num">6558</td></tr>
+</tbody></table></div>
+</main>
+<footer><p>This is a research project, not a screening tool. Always use the official sources for
+compliance.</p><p>Sources: the European Commission's consolidated list of persons, groups and entities subject to EU financial sanctions (reused under CC BY 4.0, decision 2011/833/EU), EUR-Lex (the acts of the Official Journal), and OpenSanctions, which archived the Commission's file before 12 December 2026. All numbers are ours.</p></footer>
+</body>
+</html>

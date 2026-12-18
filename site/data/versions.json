@@ -1,0 +1,895 @@
+[
+ {
+  "version": "f653ef4b2b724f63dc7d250c37424a5f059637c4",
+  "day": "2026-04-01",
+  "records": 5864,
+  "added": null,
+  "removed": null,
+  "reissued": null,
+  "changed": null,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 2,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 4,
+    "standing": 4,
+    "new": 4,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 13,
+    "standing": 13,
+    "new": 13,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "cb9dea4dd53baa33700f2cac6a82a9e54db4e499",
+  "day": "2026-04-10",
+  "records": 5873,
+  "added": 9,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 4,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 4,
+    "standing": 4,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 13,
+    "standing": 13,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "165c8c40488805ca817bdcc780ca5ebcc2885b6b",
+  "day": "2026-04-24",
+  "records": 5993,
+  "added": 120,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 120,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 1,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 13,
+    "standing": 13,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "4165db30d0b827512e4b8dadbbe35783c62b948b",
+  "day": "2026-04-30",
+  "records": 6002,
+  "added": 9,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 13,
+    "standing": 13,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "1252222b875d684d0c853f9b313301f6c14aafb5",
+  "day": "2026-05-08",
+  "records": 5996,
+  "added": 0,
+  "removed": 6,
+  "reissued": 0,
+  "changed": 4,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 13,
+    "standing": 13,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "d7a4ec8159402a170efd2eba0031588277658b88",
+  "day": "2026-06-05",
+  "records": 5994,
+  "added": 5,
+  "removed": 7,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 1
+   }
+  ]
+ },
+ {
+  "version": "7bba9c356689464fe81b8d02fcc2edce27145935",
+  "day": "2026-07-20",
+  "records": 6017,
+  "added": 23,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 23,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 1,
+    "new": 1,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "3f400e631e4d69e82106402019359c5260385eb4",
+  "day": "2026-07-28",
+  "records": 6017,
+  "added": 0,
+  "removed": 0,
+  "reissued": 1,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 0,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "9477e48a26eade5bdd5ddddda5ed976615a21868",
+  "day": "2026-07-31",
+  "records": 6239,
+  "added": 222,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 222,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 5,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "3fa2b33658bc71e23dcdddddc4e865a0aa1aa51d",
+  "day": "2026-08-05",
+  "records": 6234,
+  "added": 9,
+  "removed": 14,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 5,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "24a260f97c24b68f5b4ba79f0da7a747c3cb8f62",
+  "day": "2026-09-22",
+  "records": 6241,
+  "added": 7,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 7,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "89fccd7905d6f02f4f250d4849e0656c2f630ea7",
+  "day": "2026-10-12",
+  "records": 6233,
+  "added": 0,
+  "removed": 8,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "0ba673508859a90863f5bdbedd14f36a23a6f65c",
+  "day": "2026-10-15",
+  "records": 6234,
+  "added": 1,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 2,
+    "standing": 2,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "8f13301b67f7a5e4d5bbda035d03fcc6e90f58b4",
+  "day": "2026-10-23",
+  "records": 6269,
+  "added": 35,
+  "removed": 0,
+  "reissued": 1,
+  "changed": 26,
+  "arrived": 26,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 28,
+    "standing": 28,
+    "new": 26,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "574cb0560f53702048dca0d92e1530533ab66ec7",
+  "day": "2026-11-20",
+  "records": 6303,
+  "added": 34,
+  "removed": 0,
+  "reissued": 0,
+  "changed": 0,
+  "arrived": 33,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 28,
+    "standing": 28,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 5,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 6,
+    "standing": 6,
+    "new": 1,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "976bc0d039a8b8f816ab2185a4532dbd8a26e13d",
+  "day": "2026-11-26",
+  "records": 6305,
+  "added": 3,
+  "removed": 1,
+  "reissued": 8,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 28,
+    "standing": 28,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 4,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 8,
+    "standing": 8,
+    "new": 2,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "8497144788baa416b6b4a784277d1ddd1b964df0",
+  "day": "2026-11-27",
+  "records": 6303,
+  "added": 1,
+  "removed": 3,
+  "reissued": 1,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 28,
+    "standing": 28,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 4,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 1,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 6,
+    "standing": 6,
+    "new": 0,
+    "gone": 2
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "09d40927ddea7ea2f5d9378bd98fe31b6eb5894d",
+  "day": "2026-12-07",
+  "records": 6447,
+  "added": 147,
+  "removed": 3,
+  "reissued": 5,
+  "changed": 6,
+  "arrived": 140,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 106,
+    "standing": 106,
+    "new": 78,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 4,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 51,
+    "standing": 50,
+    "new": 50,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 7,
+    "standing": 7,
+    "new": 1,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ },
+ {
+  "version": "29018ff85e6ea22bc229ce1f46bc95d4738005c3",
+  "day": "2026-12-10",
+  "records": 6443,
+  "added": 1,
+  "removed": 5,
+  "reissued": 52,
+  "changed": 0,
+  "arrived": 0,
+  "quality": [
+   {
+    "rule": "act date",
+    "hits": 106,
+    "standing": 106,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "listing date",
+    "hits": 5,
+    "standing": 4,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "kind",
+    "hits": 51,
+    "standing": 0,
+    "new": 0,
+    "gone": 0
+   },
+   {
+    "rule": "duplicate",
+    "hits": 8,
+    "standing": 8,
+    "new": 1,
+    "gone": 0
+   },
+   {
+    "rule": "reference",
+    "hits": 12,
+    "standing": 12,
+    "new": 0,
+    "gone": 0
+   }
+  ]
+ }
+]

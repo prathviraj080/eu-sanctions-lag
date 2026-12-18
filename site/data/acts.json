@@ -1,0 +1,5091 @@
+[
+ {
+  "act": "2026/819",
+  "celex": "32026R0819",
+  "programme": "TAQA",
+  "un": true,
+  "published": "2026-04-01",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 257,
+  "new_listings": 2,
+  "already_listed": 0,
+  "awaited": 2,
+  "arrived": 2,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 2,
+  "first_arrived": "2026-12-07",
+  "last_arrived": "2026-12-07",
+  "days": 250,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-12-07",
+    "arrived": 2
+   }
+  ],
+  "gaps": [],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 2,
+    "published": 2,
+    "arrived_listings": 2,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 2,
+    "published": 2,
+    "arrived_listings": 2,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 2,
+    "published": 0,
+    "arrived_listings": 2,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/830",
+  "celex": "32026R0830",
+  "programme": "TAQA",
+  "un": true,
+  "published": "2026-04-08",
+  "reading": "new listings",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 250,
+  "new_listings": 1,
+  "already_listed": 1,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/885",
+  "celex": "32026R0885",
+  "programme": "RUSDA",
+  "un": false,
+  "published": "2026-04-21",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": true,
+  "age": 237,
+  "new_listings": 2,
+  "already_listed": 0,
+  "awaited": 2,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 1,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 237,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 2
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 0,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 2,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 2,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/887",
+  "celex": "32026R0887",
+  "programme": "SDNZ",
+  "un": false,
+  "published": "2026-04-21",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 237,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/898",
+  "celex": "32026R0898",
+  "programme": "MDA",
+  "un": false,
+  "published": "2026-04-22",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 236,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/505",
+  "celex": "32026R0505",
+  "programme": "BLR",
+  "un": false,
+  "published": "2026-04-23",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 235,
+  "new_listings": 3,
+  "already_listed": 0,
+  "awaited": 3,
+  "arrived": 3,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-04-24",
+  "last_arrived": "2026-04-24",
+  "days": 1,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-04-24",
+    "arrived": 3
+   }
+  ],
+  "gaps": [],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 0,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 3,
+    "published": 1,
+    "arrived_listings": 3,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 3,
+    "published": 2,
+    "arrived_listings": 3,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/506",
+  "celex": "32026R0506",
+  "programme": null,
+  "un": false,
+  "published": "2026-04-23",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 235,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/509",
+  "celex": "32026R0509",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-04-23",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 235,
+  "new_listings": 117,
+  "already_listed": 0,
+  "awaited": 117,
+  "arrived": 117,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-04-24",
+  "last_arrived": "2026-04-24",
+  "days": 1,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-04-24",
+    "arrived": 117
+   }
+  ],
+  "gaps": [],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 37,
+    "published": 25,
+    "arrived_listings": 37,
+    "arrived": 25,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 117,
+    "published": 67,
+    "arrived_listings": 117,
+    "arrived": 66,
+    "lost": 1,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 117,
+    "published": 87,
+    "arrived_listings": 117,
+    "arrived": 86,
+    "lost": 2,
+    "gained": 1,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/511",
+  "celex": "32026R0511",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-04-23",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 235,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/513",
+  "celex": "32026R0513",
+  "programme": "BLR",
+  "un": false,
+  "published": "2026-04-23",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 235,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/926",
+  "celex": "32026R0926",
+  "programme": "MMR",
+  "un": false,
+  "published": "2026-04-28",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 230,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1051",
+  "celex": "32026R1051",
+  "programme": "SDN",
+  "un": true,
+  "published": "2026-05-07",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": true,
+  "age": 221,
+  "new_listings": 3,
+  "already_listed": 0,
+  "awaited": 3,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 221,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 3
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 3,
+    "published": 3,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 3,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 3,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1055",
+  "celex": "32026R1055",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-05-11",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 217,
+  "new_listings": 23,
+  "already_listed": 0,
+  "awaited": 23,
+  "arrived": 23,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-07-20",
+  "last_arrived": "2026-07-20",
+  "days": 70,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-07-20",
+    "arrived": 23
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 23
+   }
+  ],
+  "quality": [
+   {
+    "rule": "kind",
+    "eu_id": "EU.14436.20",
+    "row_id": "2026/1055 I entity 690",
+    "checked": "real",
+    "standing": false
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 16,
+    "published": 11,
+    "arrived_listings": 16,
+    "arrived": 11,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 23,
+    "published": 8,
+    "arrived_listings": 23,
+    "arrived": 8,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 23,
+    "published": 11,
+    "arrived_listings": 23,
+    "arrived": 11,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1078",
+  "celex": "32026R1078",
+  "programme": "CYB",
+  "un": false,
+  "published": "2026-05-12",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 216,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1107",
+  "celex": "32026R1107",
+  "programme": "SYR",
+  "un": false,
+  "published": "2026-05-19",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 209,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1147",
+  "celex": "32026R1147",
+  "programme": "RUS",
+  "un": false,
+  "published": "2026-05-26",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 202,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1164",
+  "celex": "32026R1164",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-05-26",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 202,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1174",
+  "celex": "32026R1174",
+  "programme": "HAM",
+  "un": false,
+  "published": "2026-05-28",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": true,
+  "age": 200,
+  "new_listings": 10,
+  "already_listed": 0,
+  "awaited": 10,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 200,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 10
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 10,
+    "published": 5,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 10,
+    "published": 7,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 10,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1175",
+  "celex": "32026R1175",
+  "programme": "HAM",
+  "un": false,
+  "published": "2026-05-28",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 200,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1177",
+  "celex": "32026R1177",
+  "programme": "HR",
+  "un": false,
+  "published": "2026-05-28",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 200,
+  "new_listings": 7,
+  "already_listed": 0,
+  "awaited": 7,
+  "arrived": 7,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-09-22",
+  "last_arrived": "2026-09-22",
+  "days": 117,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-09-22",
+    "arrived": 7
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 7
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 3,
+    "published": 2,
+    "arrived_listings": 3,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 7,
+    "published": 7,
+    "arrived_listings": 7,
+    "arrived": 3,
+    "lost": 4,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 7,
+    "published": 2,
+    "arrived_listings": 7,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1211",
+  "celex": "32026R1211",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-06-02",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 195,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1225",
+  "celex": "32026R1225",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-06-08",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 189,
+  "new_listings": 3,
+  "already_listed": 0,
+  "awaited": 3,
+  "arrived": 3,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-08-05",
+  "last_arrived": "2026-08-05",
+  "days": 58,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-08-05",
+    "arrived": 3
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 3
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 2,
+    "published": 0,
+    "arrived_listings": 2,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 3,
+    "published": 2,
+    "arrived_listings": 3,
+    "arrived": 0,
+    "lost": 2,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 3,
+    "published": 0,
+    "arrived_listings": 3,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 1,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1332",
+  "celex": "32026R1332",
+  "programme": "LBY",
+  "un": false,
+  "published": "2026-06-15",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 182,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1336",
+  "celex": "32026R1336",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-06-15",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 182,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1356",
+  "celex": "32026R1356",
+  "programme": "RUSDA",
+  "un": false,
+  "published": "2026-06-15",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 182,
+  "new_listings": 11,
+  "already_listed": 0,
+  "awaited": 11,
+  "arrived": 11,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-10-23",
+  "last_arrived": "2026-10-23",
+  "days": 130,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-10-23",
+    "arrived": 11
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 11
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 10,
+    "published": 10,
+    "arrived_listings": 10,
+    "arrived": 10,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 11,
+    "published": 1,
+    "arrived_listings": 11,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 11,
+    "published": 1,
+    "arrived_listings": 11,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1358",
+  "celex": "32026R1358",
+  "programme": "MDA",
+  "un": false,
+  "published": "2026-06-15",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": true,
+  "age": 182,
+  "new_listings": 6,
+  "already_listed": 0,
+  "awaited": 6,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 182,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 6
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 6,
+    "published": 6,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 6,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 6,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1361",
+  "celex": "32026R1361",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-06-15",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 182,
+  "new_listings": 54,
+  "already_listed": 0,
+  "awaited": 54,
+  "arrived": 54,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-12-07",
+  "last_arrived": "2026-12-07",
+  "days": 175,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-12-07",
+    "arrived": 54
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 54
+   }
+  ],
+  "quality": [
+   {
+    "rule": "kind",
+    "eu_id": "EU.19656",
+    "row_id": "2026/1361 I entity 775",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19671",
+    "row_id": "2026/1361 I entity 776",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19657",
+    "row_id": "2026/1361 I entity 777",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19658",
+    "row_id": "2026/1361 I entity 778",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19659",
+    "row_id": "2026/1361 I entity 779",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19679",
+    "row_id": "2026/1361 I entity 780",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19660",
+    "row_id": "2026/1361 I entity 781",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19661",
+    "row_id": "2026/1361 I entity 782",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19670",
+    "row_id": "2026/1361 I entity 783",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19662",
+    "row_id": "2026/1361 I entity 784",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19663",
+    "row_id": "2026/1361 I entity 785",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19680",
+    "row_id": "2026/1361 I entity 786",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19664",
+    "row_id": "2026/1361 I entity 787",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19665",
+    "row_id": "2026/1361 I entity 788",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19666",
+    "row_id": "2026/1361 I entity 789",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19667",
+    "row_id": "2026/1361 I entity 790",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19668",
+    "row_id": "2026/1361 I entity 791",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19669",
+    "row_id": "2026/1361 I entity 792",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19649",
+    "row_id": "2026/1361 I entity 793",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19652",
+    "row_id": "2026/1361 I entity 794",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19653",
+    "row_id": "2026/1361 I entity 795",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19654",
+    "row_id": "2026/1361 I entity 796",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19675",
+    "row_id": "2026/1361 I entity 797",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19676",
+    "row_id": "2026/1361 I entity 798",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19655",
+    "row_id": "2026/1361 I entity 799",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19677",
+    "row_id": "2026/1361 I entity 800",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19678",
+    "row_id": "2026/1361 I entity 801",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19630",
+    "row_id": "2026/1361 I entity 802",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19631",
+    "row_id": "2026/1361 I entity 803",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19632",
+    "row_id": "2026/1361 I entity 804",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19633",
+    "row_id": "2026/1361 I entity 805",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19672",
+    "row_id": "2026/1361 I entity 806",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19634",
+    "row_id": "2026/1361 I entity 807",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19635",
+    "row_id": "2026/1361 I entity 808",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19636",
+    "row_id": "2026/1361 I entity 809",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19637",
+    "row_id": "2026/1361 I entity 810",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19673",
+    "row_id": "2026/1361 I entity 811",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19638",
+    "row_id": "2026/1361 I entity 812",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19639",
+    "row_id": "2026/1361 I entity 813",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19640",
+    "row_id": "2026/1361 I entity 814",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19641",
+    "row_id": "2026/1361 I entity 815",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19674",
+    "row_id": "2026/1361 I entity 816",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19642",
+    "row_id": "2026/1361 I entity 817",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19643",
+    "row_id": "2026/1361 I entity 818",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.19644",
+    "row_id": "2026/1361 I entity 819",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "duplicate",
+    "eu_id": "EU.19773.60",
+    "row_id": "2026/1361 I entity 810",
+    "checked": "real",
+    "standing": true
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 9,
+    "published": 7,
+    "arrived_listings": 9,
+    "arrived": 7,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 54,
+    "published": 19,
+    "arrived_listings": 54,
+    "arrived": 18,
+    "lost": 1,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 54,
+    "published": 22,
+    "arrived_listings": 54,
+    "arrived": 21,
+    "lost": 1,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1362",
+  "celex": "32026R1362",
+  "programme": "RUS",
+  "un": false,
+  "published": "2026-06-15",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": true,
+  "age": 182,
+  "new_listings": 16,
+  "already_listed": 0,
+  "awaited": 16,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 182,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 16
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 15,
+    "published": 14,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 16,
+    "published": 4,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 16,
+    "published": 4,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1393",
+  "celex": "32026R1393",
+  "programme": "SDN",
+  "un": true,
+  "published": "2026-06-22",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 175,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 1,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 175,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 1
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1394",
+  "celex": "32026R1394",
+  "programme": "SDNZ",
+  "un": false,
+  "published": "2026-06-22",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 175,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1402",
+  "celex": "32026R1402",
+  "programme": "SSD",
+  "un": false,
+  "published": "2026-06-23",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 174,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1541",
+  "celex": "32026R1541",
+  "programme": "CHEM",
+  "un": false,
+  "published": "2026-07-03",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 164,
+  "new_listings": 6,
+  "already_listed": 0,
+  "awaited": 6,
+  "arrived": 0,
+  "possibly_listed": 3,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 164,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 6
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 6,
+    "published": 6,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 6,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 6,
+    "published": 6,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1708",
+  "celex": "32026R1708",
+  "programme": "RUS",
+  "un": false,
+  "published": "2026-07-13",
+  "reading": "new listings",
+  "status": "part arrived",
+  "stalled": false,
+  "age": 154,
+  "new_listings": 16,
+  "already_listed": 0,
+  "awaited": 16,
+  "arrived": 13,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-10-23",
+  "last_arrived": "2026-10-23",
+  "days": null,
+  "at_least": 154,
+  "arrivals": [
+   {
+    "day": "2026-10-23",
+    "arrived": 13
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 13
+   },
+   {
+    "reason": "unexplained",
+    "rows": 3
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 11,
+    "published": 11,
+    "arrived_listings": 11,
+    "arrived": 11,
+    "lost": 0,
+    "gained": 0,
+    "differs": 2
+   },
+   {
+    "detail": "alias",
+    "listings": 16,
+    "published": 2,
+    "arrived_listings": 13,
+    "arrived": 0,
+    "lost": 1,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 16,
+    "published": 5,
+    "arrived_listings": 13,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1710",
+  "celex": "32026R1710",
+  "programme": "RUSDA",
+  "un": false,
+  "published": "2026-07-13",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 154,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 154,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 1
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1714",
+  "celex": "32026R1714",
+  "programme": "CYB",
+  "un": false,
+  "published": "2026-07-13",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 154,
+  "new_listings": 12,
+  "already_listed": 0,
+  "awaited": 12,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 154,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 12
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 8,
+    "published": 5,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 12,
+    "published": 7,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 12,
+    "published": 2,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1720",
+  "celex": "32026R1720",
+  "programme": "HR",
+  "un": false,
+  "published": "2026-07-13",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 154,
+  "new_listings": 9,
+  "already_listed": 0,
+  "awaited": 9,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 154,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 9
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 8,
+    "published": 7,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 9,
+    "published": 9,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 9,
+    "published": 2,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1724",
+  "celex": "32026R1724",
+  "programme": "SDNZ",
+  "un": false,
+  "published": "2026-07-14",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 153,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1805",
+  "celex": "32026R1805",
+  "programme": null,
+  "un": false,
+  "published": "2026-07-16",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 151,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1779",
+  "celex": "32026R1779",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-07-17",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 150,
+  "new_listings": 6,
+  "already_listed": 0,
+  "awaited": 6,
+  "arrived": 6,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-07-31",
+  "last_arrived": "2026-07-31",
+  "days": 14,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-07-31",
+    "arrived": 6
+   }
+  ],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "duplicate",
+    "eu_id": "EU.14893.67",
+    "row_id": "2026/1779 I person 2105",
+    "checked": "real",
+    "standing": true
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 1,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 6,
+    "published": 5,
+    "arrived_listings": 6,
+    "arrived": 5,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 6,
+    "published": 6,
+    "arrived_listings": 6,
+    "arrived": 6,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1812",
+  "celex": "32026R1812",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-07-20",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 147,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "act date",
+    "eu_id": "EU.14280.47",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   }
+  ],
+  "details": []
+ },
+ {
+  "act": "2026/1817",
+  "celex": "32026R1817",
+  "programme": "BLR",
+  "un": false,
+  "published": "2026-07-23",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 144,
+  "new_listings": 2,
+  "already_listed": 0,
+  "awaited": 2,
+  "arrived": 2,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-08-05",
+  "last_arrived": "2026-08-05",
+  "days": 13,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-08-05",
+    "arrived": 2
+   }
+  ],
+  "gaps": [],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 0,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 2,
+    "published": 1,
+    "arrived_listings": 2,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 2,
+    "published": 2,
+    "arrived_listings": 2,
+    "arrived": 2,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1843",
+  "celex": "32026R1843",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-07-23",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 144,
+  "new_listings": 216,
+  "already_listed": 0,
+  "awaited": 216,
+  "arrived": 216,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-07-31",
+  "last_arrived": "2026-07-31",
+  "days": 8,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-07-31",
+    "arrived": 216
+   }
+  ],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "listing date",
+    "eu_id": "EU.14695.47",
+    "row_id": "2026/1843 I entity 882",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "listing date",
+    "eu_id": "EU.14571.7",
+    "row_id": "2026/1843 I entity 916",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "listing date",
+    "eu_id": "EU.14625.70",
+    "row_id": "2026/1843 I entity 931",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "listing date",
+    "eu_id": "EU.14739.44",
+    "row_id": "2026/1843 I entity 974",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "listing date",
+    "eu_id": "EU.14502.29",
+    "row_id": "2026/1843 I person 2074",
+    "checked": "real",
+    "standing": true
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 48,
+    "published": 30,
+    "arrived_listings": 48,
+    "arrived": 30,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 216,
+    "published": 88,
+    "arrived_listings": 216,
+    "arrived": 86,
+    "lost": 4,
+    "gained": 2,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 216,
+    "published": 197,
+    "arrived_listings": 216,
+    "arrived": 196,
+    "lost": 1,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1844",
+  "celex": "32026R1844",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-07-23",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 144,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1846",
+  "celex": "32026R1846",
+  "programme": "BLR",
+  "un": false,
+  "published": "2026-07-23",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 144,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1848",
+  "celex": "32026R1848",
+  "programme": null,
+  "un": false,
+  "published": "2026-07-23",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 144,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1851",
+  "celex": "32026R1851",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-07-24",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 143,
+  "new_listings": 6,
+  "already_listed": 0,
+  "awaited": 6,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 143,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 6
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 6,
+    "published": 3,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 6,
+    "published": 3,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 6,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1838",
+  "celex": "32026R1838",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-07-27",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 140,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1853",
+  "celex": "32026R1853",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-07-27",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 140,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1880",
+  "celex": "32026R1880",
+  "programme": "COD",
+  "un": true,
+  "published": "2026-07-28",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 139,
+  "new_listings": 3,
+  "already_listed": 0,
+  "awaited": 3,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 139,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 3
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 2,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 3,
+    "published": 2,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 3,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1878",
+  "celex": "32026R1878",
+  "programme": "TERR",
+  "un": false,
+  "published": "2026-07-30",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 137,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1883",
+  "celex": "32026R1883",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-07-30",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 137,
+  "new_listings": 2,
+  "already_listed": 0,
+  "awaited": 2,
+  "arrived": 2,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-10-23",
+  "last_arrived": "2026-10-23",
+  "days": 85,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-10-23",
+    "arrived": 2
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 2
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 1,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 2,
+    "published": 1,
+    "arrived_listings": 2,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 2,
+    "published": 1,
+    "arrived_listings": 2,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1895",
+  "celex": "32026R1895",
+  "programme": "HR",
+  "un": false,
+  "published": "2026-07-30",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 137,
+  "new_listings": 10,
+  "already_listed": 0,
+  "awaited": 10,
+  "arrived": 0,
+  "possibly_listed": 4,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 137,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 10
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 7,
+    "published": 5,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 10,
+    "published": 7,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 10,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1867",
+  "celex": "32026R1867",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-07-31",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 136,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1891",
+  "celex": "32026R1891",
+  "programme": "IRN",
+  "un": false,
+  "published": "2026-07-31",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 136,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1940",
+  "celex": "32026R1940",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-08-07",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 129,
+  "new_listings": 5,
+  "already_listed": 0,
+  "awaited": 5,
+  "arrived": 5,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-11-20",
+  "last_arrived": "2026-11-20",
+  "days": 105,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-11-20",
+    "arrived": 5
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 5
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 5,
+    "published": 0,
+    "arrived_listings": 5,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 5,
+    "published": 0,
+    "arrived_listings": 5,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 5,
+    "published": 5,
+    "arrived_listings": 5,
+    "arrived": 5,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/1941",
+  "celex": "32026R1941",
+  "programme": "LBY",
+  "un": false,
+  "published": "2026-08-07",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 129,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/1960",
+  "celex": "32026R1960",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-08-21",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 115,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "act date",
+    "eu_id": "EU.2158.77",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.2913.65",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3724.5",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.5121.69",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.521.38",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.785.28",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   }
+  ],
+  "details": []
+ },
+ {
+  "act": "2026/1965",
+  "celex": "32026R1965",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-08-27",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 109,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "act date",
+    "eu_id": "EU.1003.87",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.1006.79",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.1014.53",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.1094.61",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.2154.23",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.2167.16",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.2568.35",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.266.94",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.2796.38",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.2875.36",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3025.21",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3092.36",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3403.46",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3404.11",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3415.74",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.3438.68",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.4057.52",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.4066.88",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.526.43",
+    "row_id": null,
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.994.91",
+    "row_id": null,
+    "checked": "no",
+    "standing": true
+   }
+  ],
+  "details": []
+ },
+ {
+  "act": "2026/2143",
+  "celex": "32026R2143",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-09-21",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 84,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2160",
+  "celex": "32026R2160",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-09-22",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 83,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2138",
+  "celex": "32026R2138",
+  "programme": "AFG",
+  "un": false,
+  "published": "2026-09-23",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 82,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2165",
+  "celex": "32026R2165",
+  "programme": "RUSDA",
+  "un": false,
+  "published": "2026-09-24",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 81,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 81,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 1
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2184",
+  "celex": "32026R2184",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-09-28",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 77,
+  "new_listings": 27,
+  "already_listed": 0,
+  "awaited": 27,
+  "arrived": 27,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-11-20",
+  "last_arrived": "2026-11-20",
+  "days": 53,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-11-20",
+    "arrived": 27
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 27
+   }
+  ],
+  "quality": [
+   {
+    "rule": "duplicate",
+    "eu_id": "EU.14964.71",
+    "row_id": "2026/2184 I entity 998",
+    "checked": "real",
+    "standing": true
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 10,
+    "published": 9,
+    "arrived_listings": 10,
+    "arrived": 9,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 27,
+    "published": 20,
+    "arrived_listings": 27,
+    "arrived": 20,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 27,
+    "published": 22,
+    "arrived_listings": 27,
+    "arrived": 22,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2193",
+  "celex": "32026R2193",
+  "programme": "RUS",
+  "un": false,
+  "published": "2026-09-28",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 77,
+  "new_listings": 10,
+  "already_listed": 0,
+  "awaited": 10,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 77,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 10
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 10,
+    "published": 10,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 10,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 10,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2191",
+  "celex": "32026R2191",
+  "programme": "COD",
+  "un": true,
+  "published": "2026-09-29",
+  "reading": "new listings",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 76,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2257",
+  "celex": "32026R2257",
+  "programme": "RUSDA",
+  "un": false,
+  "published": "2026-10-08",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 67,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2263",
+  "celex": "32026R2263",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-10-08",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 67,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 1,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-11-20",
+  "last_arrived": "2026-11-20",
+  "days": 43,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-11-20",
+    "arrived": 1
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 1
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 1,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 1,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 1,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2262",
+  "celex": "32026R2262",
+  "programme": "SDNZ",
+  "un": false,
+  "published": "2026-10-09",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 66,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2287",
+  "celex": "32026R2287",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-10-09",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 66,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2259",
+  "celex": "32026R2259",
+  "programme": "LBY",
+  "un": false,
+  "published": "2026-10-12",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 63,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2271",
+  "celex": "32026R2271",
+  "programme": "NIC",
+  "un": false,
+  "published": "2026-10-12",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 63,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2278",
+  "celex": "32026R2278",
+  "programme": "PRK",
+  "un": false,
+  "published": "2026-10-12",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 63,
+  "new_listings": 7,
+  "already_listed": 0,
+  "awaited": 7,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 63,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 7
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 3,
+    "published": 2,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 7,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 7,
+    "published": 3,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2281",
+  "celex": "32026R2281",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-10-12",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 63,
+  "new_listings": 1569,
+  "already_listed": 3,
+  "awaited": 1566,
+  "arrived": 0,
+  "possibly_listed": 10,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 63,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 1566
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 740,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1566,
+    "published": 10,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1566,
+    "published": 1566,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2292",
+  "celex": "32026R2292",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-10-12",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 63,
+  "new_listings": 77,
+  "already_listed": 0,
+  "awaited": 77,
+  "arrived": 77,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-12-07",
+  "last_arrived": "2026-12-07",
+  "days": 56,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-12-07",
+    "arrived": 77
+   }
+  ],
+  "gaps": [
+   {
+    "reason": "late",
+    "rows": 77
+   }
+  ],
+  "quality": [
+   {
+    "rule": "act date",
+    "eu_id": "EU.16644",
+    "row_id": "2026/2292 I person 2122",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16645",
+    "row_id": "2026/2292 I person 2123",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16646",
+    "row_id": "2026/2292 I person 2124",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16647",
+    "row_id": "2026/2292 I person 2125",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16648",
+    "row_id": "2026/2292 I person 2126",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16649",
+    "row_id": "2026/2292 I person 2127",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16650",
+    "row_id": "2026/2292 I person 2128",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16651",
+    "row_id": "2026/2292 I person 2129",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16652",
+    "row_id": "2026/2292 I person 2130",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16653",
+    "row_id": "2026/2292 I person 2131",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16654",
+    "row_id": "2026/2292 I person 2132",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16742",
+    "row_id": "2026/2292 I person 2133",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16642",
+    "row_id": "2026/2292 I person 2134",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16643",
+    "row_id": "2026/2292 I person 2135",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16661",
+    "row_id": "2026/2292 I person 2136",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16662",
+    "row_id": "2026/2292 I person 2137",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16663",
+    "row_id": "2026/2292 I person 2138",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16664",
+    "row_id": "2026/2292 I person 2139",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16655",
+    "row_id": "2026/2292 I person 2140",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16656",
+    "row_id": "2026/2292 I person 2141",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16658",
+    "row_id": "2026/2292 I person 2142",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16659",
+    "row_id": "2026/2292 I person 2143",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16660",
+    "row_id": "2026/2292 I person 2144",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16657",
+    "row_id": "2026/2292 I person 2145",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16665",
+    "row_id": "2026/2292 I person 2146",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16666",
+    "row_id": "2026/2292 I person 2147",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16743",
+    "row_id": "2026/2292 I person 2148",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16668",
+    "row_id": "2026/2292 I person 2149",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16669",
+    "row_id": "2026/2292 I person 2150",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16670",
+    "row_id": "2026/2292 I person 2151",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16671",
+    "row_id": "2026/2292 I person 2152",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16672",
+    "row_id": "2026/2292 I person 2153",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16673",
+    "row_id": "2026/2292 I person 2154",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16674",
+    "row_id": "2026/2292 I person 2155",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16675",
+    "row_id": "2026/2292 I person 2156",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16676",
+    "row_id": "2026/2292 I person 2157",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16677",
+    "row_id": "2026/2292 I person 2158",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16678",
+    "row_id": "2026/2292 I person 2159",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16679",
+    "row_id": "2026/2292 I person 2160",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16680",
+    "row_id": "2026/2292 I person 2161",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16690",
+    "row_id": "2026/2292 I person 2162",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16691",
+    "row_id": "2026/2292 I person 2163",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16692",
+    "row_id": "2026/2292 I person 2164",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16693",
+    "row_id": "2026/2292 I person 2165",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16681",
+    "row_id": "2026/2292 I person 2166",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16745",
+    "row_id": "2026/2292 I person 2167",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16682",
+    "row_id": "2026/2292 I person 2168",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16683",
+    "row_id": "2026/2292 I person 2169",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16684",
+    "row_id": "2026/2292 I person 2170",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16685",
+    "row_id": "2026/2292 I person 2171",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16686",
+    "row_id": "2026/2292 I person 2172",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16687",
+    "row_id": "2026/2292 I person 2173",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16688",
+    "row_id": "2026/2292 I person 2174",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16689",
+    "row_id": "2026/2292 I person 2175",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16706",
+    "row_id": "2026/2292 I person 2176",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16708",
+    "row_id": "2026/2292 I person 2177",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16694",
+    "row_id": "2026/2292 I person 2178",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16695",
+    "row_id": "2026/2292 I person 2179",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16696",
+    "row_id": "2026/2292 I person 2180",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16697",
+    "row_id": "2026/2292 I person 2181",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16698",
+    "row_id": "2026/2292 I person 2182",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16699",
+    "row_id": "2026/2292 I person 2183",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16700",
+    "row_id": "2026/2292 I person 2184",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16701",
+    "row_id": "2026/2292 I person 2185",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16702",
+    "row_id": "2026/2292 I person 2186",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16703",
+    "row_id": "2026/2292 I person 2187",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16704",
+    "row_id": "2026/2292 I person 2188",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16705",
+    "row_id": "2026/2292 I person 2189",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16730",
+    "row_id": "2026/2292 I person 2190",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16791",
+    "row_id": "2026/2292 I person 2191",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16792",
+    "row_id": "2026/2292 I person 2192",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16793",
+    "row_id": "2026/2292 I person 2193",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16713",
+    "row_id": "2026/2292 I person 2194",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16717",
+    "row_id": "2026/2292 I person 2195",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16720",
+    "row_id": "2026/2292 I person 2196",
+    "checked": "no",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16723",
+    "row_id": "2026/2292 I person 2197",
+    "checked": "real",
+    "standing": true
+   },
+   {
+    "rule": "act date",
+    "eu_id": "EU.16727",
+    "row_id": "2026/2292 I person 2198",
+    "checked": "no",
+    "standing": true
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 77,
+    "published": 73,
+    "arrived_listings": 77,
+    "arrived": 73,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 77,
+    "published": 5,
+    "arrived_listings": 77,
+    "arrived": 6,
+    "lost": 0,
+    "gained": 1,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 77,
+    "published": 7,
+    "arrived_listings": 77,
+    "arrived": 4,
+    "lost": 3,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2313",
+  "celex": "32026R2313",
+  "programme": "BLR",
+  "un": false,
+  "published": "2026-10-14",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 61,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2318",
+  "celex": "32026R2318",
+  "programme": "GIN",
+  "un": false,
+  "published": "2026-10-14",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 61,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2333",
+  "celex": "32026R2333",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-10-15",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 60,
+  "new_listings": 12,
+  "already_listed": 0,
+  "awaited": 12,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 60,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "unexplained",
+    "rows": 12
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 3,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 12,
+    "published": 3,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 12,
+    "published": 9,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2384",
+  "celex": "32026R2384",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-10-22",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 53,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2388",
+  "celex": "32026R2388",
+  "programme": "IRQ",
+  "un": false,
+  "published": "2026-10-23",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 52,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2374",
+  "celex": "32026R2374",
+  "programme": "COD",
+  "un": false,
+  "published": "2026-10-27",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 48,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2490",
+  "celex": "32026R2490",
+  "programme": "TAQA",
+  "un": false,
+  "published": "2026-11-04",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 40,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2550",
+  "celex": "32026R2550",
+  "programme": "CYB",
+  "un": false,
+  "published": "2026-11-16",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 28,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 1,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-12-07",
+  "last_arrived": "2026-12-07",
+  "days": 21,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-12-07",
+    "arrived": 1
+   }
+  ],
+  "gaps": [],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 0,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 1,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 1,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2558",
+  "celex": "32026R2558",
+  "programme": "RUSDA",
+  "un": false,
+  "published": "2026-11-16",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 28,
+  "new_listings": 31,
+  "already_listed": 0,
+  "awaited": 31,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 28,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "not 30 days old",
+    "rows": 31
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 30,
+    "published": 14,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 31,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 31,
+    "published": 3,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2568",
+  "celex": "32026R2568",
+  "programme": "HAM",
+  "un": false,
+  "published": "2026-11-16",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 28,
+  "new_listings": 2,
+  "already_listed": 0,
+  "awaited": 2,
+  "arrived": 2,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-12-07",
+  "last_arrived": "2026-12-07",
+  "days": 21,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-12-07",
+    "arrived": 2
+   }
+  ],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "kind",
+    "eu_id": "EU.19700",
+    "row_id": "2026/2568 I entity 4",
+    "checked": "real",
+    "standing": false
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 1,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 2,
+    "published": 1,
+    "arrived_listings": 2,
+    "arrived": 1,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 2,
+    "published": 0,
+    "arrived_listings": 2,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2569",
+  "celex": "32026R2569",
+  "programme": "HR",
+  "un": false,
+  "published": "2026-11-16",
+  "reading": "new listings",
+  "status": "complete",
+  "stalled": false,
+  "age": 28,
+  "new_listings": 4,
+  "already_listed": 0,
+  "awaited": 4,
+  "arrived": 4,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": "2026-12-07",
+  "last_arrived": "2026-12-07",
+  "days": 21,
+  "at_least": null,
+  "arrivals": [
+   {
+    "day": "2026-12-07",
+    "arrived": 4
+   }
+  ],
+  "gaps": [],
+  "quality": [
+   {
+    "rule": "kind",
+    "eu_id": "EU.17649",
+    "row_id": "2026/2569 I entity 46",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.17650",
+    "row_id": "2026/2569 I entity 47",
+    "checked": "no",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.17651",
+    "row_id": "2026/2569 I entity 48",
+    "checked": "real",
+    "standing": false
+   },
+   {
+    "rule": "kind",
+    "eu_id": "EU.17652",
+    "row_id": "2026/2569 I entity 49",
+    "checked": "real",
+    "standing": false
+   }
+  ],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 0,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 4,
+    "published": 0,
+    "arrived_listings": 4,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 4,
+    "published": 0,
+    "arrived_listings": 4,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2574",
+  "celex": "32026R2574",
+  "programme": "UKR",
+  "un": false,
+  "published": "2026-11-16",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 28,
+  "new_listings": 113,
+  "already_listed": 2,
+  "awaited": 111,
+  "arrived": 0,
+  "possibly_listed": 2,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 28,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "not 30 days old",
+    "rows": 111
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 12,
+    "published": 8,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 111,
+    "published": 50,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 111,
+    "published": 98,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2616",
+  "celex": "32026R2616",
+  "programme": "TERR",
+  "un": false,
+  "published": "2026-11-23",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 21,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 21,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "not 30 days old",
+    "rows": 1
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 1,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2632",
+  "celex": "32026R2632",
+  "programme": null,
+  "un": false,
+  "published": "2026-11-26",
+  "reading": "not in scope",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 18,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2665",
+  "celex": "32026R2665",
+  "programme": "HR",
+  "un": false,
+  "published": "2026-12-02",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 12,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ },
+ {
+  "act": "2026/2730",
+  "celex": "32026R2730",
+  "programme": "COD",
+  "un": false,
+  "published": "2026-12-11",
+  "reading": "new listings",
+  "status": "not arrived",
+  "stalled": false,
+  "age": 3,
+  "new_listings": 1,
+  "already_listed": 0,
+  "awaited": 1,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": 3,
+  "arrivals": [],
+  "gaps": [
+   {
+    "reason": "not 30 days old",
+    "rows": 1
+   }
+  ],
+  "quality": [],
+  "details": [
+   {
+    "detail": "birth date",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": 0
+   },
+   {
+    "detail": "alias",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   },
+   {
+    "detail": "tax or registration number",
+    "listings": 1,
+    "published": 0,
+    "arrived_listings": 0,
+    "arrived": 0,
+    "lost": 0,
+    "gained": 0,
+    "differs": null
+   }
+  ]
+ },
+ {
+  "act": "2026/2740",
+  "celex": "32026R2740",
+  "programme": "MLI",
+  "un": false,
+  "published": "2026-12-11",
+  "reading": "nothing new",
+  "status": "nothing new",
+  "stalled": false,
+  "age": 3,
+  "new_listings": 0,
+  "already_listed": 0,
+  "awaited": 0,
+  "arrived": 0,
+  "possibly_listed": 0,
+  "listed_elsewhere": 0,
+  "in_list_before": 0,
+  "first_arrived": null,
+  "last_arrived": null,
+  "days": null,
+  "at_least": null,
+  "arrivals": [],
+  "gaps": [],
+  "quality": [],
+  "details": []
+ }
+]

@@ -1,0 +1,2029 @@
+{
+ "checked": "2026-12-14",
+ "acts": {
+  "2026/505": {
+   "celex": "32026R0505",
+   "signed": "2026-04-23",
+   "published": "2026-04-23",
+   "in_force": [
+    "2026-04-23"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D0503",
+    "32026D0512"
+   ],
+   "decision": "32026D0503",
+   "decision_how": "the only one left"
+  },
+  "2026/506": {
+   "celex": "32026R0506",
+   "signed": "2026-04-23",
+   "published": "2026-04-23",
+   "in_force": [
+    "2026-04-24"
+   ],
+   "base": [
+    "32014R0833"
+   ],
+   "corrections": {
+    "32026R0506R(02)": {
+     "published": "2026-05-13",
+     "languages": [
+      "DEU"
+     ]
+    },
+    "32026R0506R(01)": {
+     "published": "2026-04-30",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    },
+    "32026R0506R(03)": {
+     "published": "2026-08-11",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D0508"
+   ],
+   "decision": "32026D0508",
+   "decision_how": "named in the act"
+  },
+  "2026/509": {
+   "celex": "32026R0509",
+   "signed": "2026-04-23",
+   "published": "2026-04-23",
+   "in_force": [
+    "2026-04-23"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {
+    "32026R0509R(01)": {
+     "published": "2026-08-11",
+     "languages": [
+      "FRA"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D0504"
+   ],
+   "decision": "32026D0504",
+   "decision_how": "the only one left"
+  },
+  "2026/511": {
+   "celex": "32026R0511",
+   "signed": "2026-04-23",
+   "published": "2026-04-23",
+   "in_force": [
+    "2026-04-23"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D0504"
+   ],
+   "decision": "32026D0504",
+   "decision_how": "named in the act"
+  },
+  "2026/513": {
+   "celex": "32026R0513",
+   "signed": "2026-04-23",
+   "published": "2026-04-23",
+   "in_force": [
+    "2026-04-24"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {
+    "32026R0513R(01)": {
+     "published": "2026-08-11",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D0503",
+    "32026D0512"
+   ],
+   "decision": "32026D0512",
+   "decision_how": "named in the act"
+  },
+  "2026/819": {
+   "celex": "32026R0819",
+   "signed": "2026-04-01",
+   "published": "2026-04-01",
+   "in_force": [
+    "2026-04-01"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/830": {
+   "celex": "32026R0830",
+   "signed": "2026-04-07",
+   "published": "2026-04-08",
+   "in_force": [
+    "2026-04-08"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/885": {
+   "celex": "32026R0885",
+   "signed": "2026-04-21",
+   "published": "2026-04-21",
+   "in_force": [
+    "2026-04-21"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D0884"
+   ],
+   "decision": "32026D0884",
+   "decision_how": "the only one left"
+  },
+  "2026/887": {
+   "celex": "32026R0887",
+   "signed": "2026-04-21",
+   "published": "2026-04-21",
+   "in_force": [
+    "2026-04-22"
+   ],
+   "base": [
+    "32023R2147"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D0886"
+   ],
+   "decision": "32026D0886",
+   "decision_how": "the only one left"
+  },
+  "2026/898": {
+   "celex": "32026R0898",
+   "signed": "2026-04-21",
+   "published": "2026-04-22",
+   "in_force": [
+    "2026-04-23"
+   ],
+   "base": [
+    "32023R0888"
+   ],
+   "corrections": {
+    "32026R0898R(01)": {
+     "published": "2026-06-08",
+     "languages": [
+      "DAN"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D0897"
+   ],
+   "decision": "32026D0897",
+   "decision_how": "the only one left"
+  },
+  "2026/926": {
+   "celex": "32026R0926",
+   "signed": "2026-04-27",
+   "published": "2026-04-28",
+   "in_force": [
+    "2026-04-29"
+   ],
+   "base": [
+    "32013R0401"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D0927"
+   ],
+   "decision": "32026D0927",
+   "decision_how": "the only one left"
+  },
+  "2026/1051": {
+   "celex": "32026R1051",
+   "signed": "2026-05-07",
+   "published": "2026-05-07",
+   "in_force": [
+    "2026-05-07"
+   ],
+   "base": [
+    "32014R0747"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1049"
+   ],
+   "decision": "32026D1049",
+   "decision_how": "the only one left"
+  },
+  "2026/1055": {
+   "celex": "32026R1055",
+   "signed": "2026-05-11",
+   "published": "2026-05-11",
+   "in_force": [
+    "2026-05-11"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {
+    "32026R1055R(01)": {
+     "published": "2026-06-08",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1072"
+   ],
+   "decision": "32026D1072",
+   "decision_how": "the only one left"
+  },
+  "2026/1078": {
+   "celex": "32026R1078",
+   "signed": "2026-05-11",
+   "published": "2026-05-12",
+   "in_force": [
+    "2026-05-13"
+   ],
+   "base": [
+    "32019R0796"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1079"
+   ],
+   "decision": "32026D1079",
+   "decision_how": "the only one left"
+  },
+  "2026/1107": {
+   "celex": "32026R1107",
+   "signed": "2026-05-18",
+   "published": "2026-05-19",
+   "in_force": [
+    "2026-05-20"
+   ],
+   "base": [
+    "32012R0036"
+   ],
+   "corrections": {
+    "32026R1107R(01)": {
+     "published": "2026-10-13",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "EST",
+      "FRA",
+      "HRV",
+      "LAV",
+      "LIT",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1105",
+    "32026D1106"
+   ],
+   "decision": "32026D1106",
+   "decision_how": "same annex"
+  },
+  "2026/1147": {
+   "celex": "32026R1147",
+   "signed": "2026-05-26",
+   "published": "2026-05-26",
+   "in_force": [
+    "2026-05-27"
+   ],
+   "base": [
+    "32024R1485"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1149"
+   ],
+   "decision": "32026D1149",
+   "decision_how": "the only one left"
+  },
+  "2026/1164": {
+   "celex": "32026R1164",
+   "signed": "2026-05-22",
+   "published": "2026-05-26",
+   "in_force": [
+    "2026-05-27"
+   ],
+   "base": [
+    "32023R1529"
+   ],
+   "corrections": {
+    "32026R1164R(02)": {
+     "published": "2026-07-01",
+     "languages": [
+      "ITA"
+     ]
+    },
+    "32026R1164R(01)": {
+     "published": "2026-06-11",
+     "languages": [
+      "SLV"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1157"
+   ],
+   "decision": "32026D1157",
+   "decision_how": "named in the act"
+  },
+  "2026/1174": {
+   "celex": "32026R1174",
+   "signed": "2026-05-28",
+   "published": "2026-05-28",
+   "in_force": [
+    "2026-05-28"
+   ],
+   "base": [
+    "32024R0386"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1173"
+   ],
+   "decision": "32026D1173",
+   "decision_how": "the only one left"
+  },
+  "2026/1175": {
+   "celex": "32026R1175",
+   "signed": "2026-05-28",
+   "published": "2026-05-28",
+   "in_force": [
+    "2026-05-28"
+   ],
+   "base": [
+    "32024R0386"
+   ],
+   "corrections": {
+    "32026R1175R(01)": {
+     "published": "2026-06-16",
+     "languages": [
+      "EST"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1173"
+   ],
+   "decision": "32026D1173",
+   "decision_how": "named in the act"
+  },
+  "2026/1177": {
+   "celex": "32026R1177",
+   "signed": "2026-05-28",
+   "published": "2026-05-28",
+   "in_force": [
+    "2026-05-28"
+   ],
+   "base": [
+    "32020R1998"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1176"
+   ],
+   "decision": "32026D1176",
+   "decision_how": "the only one left"
+  },
+  "2026/1211": {
+   "celex": "32026R1211",
+   "signed": "2026-06-02",
+   "published": "2026-06-02",
+   "in_force": [
+    "2026-06-03"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/1225": {
+   "celex": "32026R1225",
+   "signed": "2026-06-08",
+   "published": "2026-06-08",
+   "in_force": [
+    "2026-06-08"
+   ],
+   "base": [
+    "32023R1529"
+   ],
+   "corrections": {
+    "32026R1225R(01)": {
+     "published": "2026-06-25",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1226"
+   ],
+   "decision": "32026D1226",
+   "decision_how": "the only one left"
+  },
+  "2026/1332": {
+   "celex": "32026R1332",
+   "signed": "2026-06-12",
+   "published": "2026-06-15",
+   "in_force": [
+    "2026-06-16"
+   ],
+   "base": [
+    "32016R0044"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1334"
+   ],
+   "decision": "32026D1334",
+   "decision_how": "named in the act"
+  },
+  "2026/1336": {
+   "celex": "32026R1336",
+   "signed": "2026-06-15",
+   "published": "2026-06-15",
+   "in_force": [
+    "2026-06-15"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {
+    "32026R1336R(01)": {
+     "published": "2026-10-23",
+     "languages": [
+      "CES"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1333",
+    "32026D1364"
+   ],
+   "decision": "32026D1333",
+   "decision_how": "named in the act"
+  },
+  "2026/1356": {
+   "celex": "32026R1356",
+   "signed": "2026-06-15",
+   "published": "2026-06-15",
+   "in_force": [
+    "2026-06-15"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1351"
+   ],
+   "decision": "32026D1351",
+   "decision_how": "the only one left"
+  },
+  "2026/1358": {
+   "celex": "32026R1358",
+   "signed": "2026-06-15",
+   "published": "2026-06-15",
+   "in_force": [
+    "2026-06-15"
+   ],
+   "base": [
+    "32023R0888"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1357"
+   ],
+   "decision": "32026D1357",
+   "decision_how": "the only one left"
+  },
+  "2026/1361": {
+   "celex": "32026R1361",
+   "signed": "2026-06-15",
+   "published": "2026-06-15",
+   "in_force": [
+    "2026-06-15"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1333",
+    "32026D1364"
+   ],
+   "decision": "32026D1364",
+   "decision_how": "the only one left"
+  },
+  "2026/1362": {
+   "celex": "32026R1362",
+   "signed": "2026-06-15",
+   "published": "2026-06-15",
+   "in_force": [
+    "2026-06-15"
+   ],
+   "base": [
+    "32024R1485"
+   ],
+   "corrections": {
+    "32026R1362R(01)": {
+     "published": "2026-07-09",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1363"
+   ],
+   "decision": "32026D1363",
+   "decision_how": "the only one left"
+  },
+  "2026/1393": {
+   "celex": "32026R1393",
+   "signed": "2026-06-22",
+   "published": "2026-06-22",
+   "in_force": [
+    "2026-06-22"
+   ],
+   "base": [
+    "32014R0747"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1390"
+   ],
+   "decision": "32026D1390",
+   "decision_how": "the only one left"
+  },
+  "2026/1394": {
+   "celex": "32026R1394",
+   "signed": "2026-06-22",
+   "published": "2026-06-22",
+   "in_force": [
+    "2026-06-23"
+   ],
+   "base": [
+    "32023R2147"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1396"
+   ],
+   "decision": "32026D1396",
+   "decision_how": "the only one left"
+  },
+  "2026/1402": {
+   "celex": "32026R1402",
+   "signed": "2026-06-22",
+   "published": "2026-06-23",
+   "in_force": [
+    "2026-06-24"
+   ],
+   "base": [
+    "32015R0735"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1401"
+   ],
+   "decision": "32026D1401",
+   "decision_how": "the only one left"
+  },
+  "2026/1541": {
+   "celex": "32026R1541",
+   "signed": "2026-07-03",
+   "published": "2026-07-03",
+   "in_force": [
+    "2026-07-03"
+   ],
+   "base": [
+    "32018R1542"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1542"
+   ],
+   "decision": "32026D1542",
+   "decision_how": "the only one left"
+  },
+  "2026/1708": {
+   "celex": "32026R1708",
+   "signed": "2026-07-13",
+   "published": "2026-07-13",
+   "in_force": [
+    "2026-07-13"
+   ],
+   "base": [
+    "32024R1485"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1709"
+   ],
+   "decision": "32026D1709",
+   "decision_how": "the only one left"
+  },
+  "2026/1710": {
+   "celex": "32026R1710",
+   "signed": "2026-07-13",
+   "published": "2026-07-13",
+   "in_force": [
+    "2026-07-13"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1707"
+   ],
+   "decision": "32026D1707",
+   "decision_how": "the only one left"
+  },
+  "2026/1714": {
+   "celex": "32026R1714",
+   "signed": "2026-07-13",
+   "published": "2026-07-13",
+   "in_force": [
+    "2026-07-13"
+   ],
+   "base": [
+    "32019R0796"
+   ],
+   "corrections": {
+    "32026R1714R(01)": {
+     "published": "2026-07-30",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    },
+    "32026R1714R(02)": {
+     "published": "2026-08-13",
+     "languages": [
+      "SLV"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1713"
+   ],
+   "decision": "32026D1713",
+   "decision_how": "the only one left"
+  },
+  "2026/1720": {
+   "celex": "32026R1720",
+   "signed": "2026-07-13",
+   "published": "2026-07-13",
+   "in_force": [
+    "2026-07-13"
+   ],
+   "base": [
+    "32020R1998"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1723"
+   ],
+   "decision": "32026D1723",
+   "decision_how": "the only one left"
+  },
+  "2026/1724": {
+   "celex": "32026R1724",
+   "signed": "2026-07-13",
+   "published": "2026-07-14",
+   "in_force": [
+    "2026-07-15"
+   ],
+   "base": [
+    "32023R2147"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1705"
+   ],
+   "decision": "32026D1705",
+   "decision_how": "named in the act"
+  },
+  "2026/1779": {
+   "celex": "32026R1779",
+   "signed": "2026-07-17",
+   "published": "2026-07-17",
+   "in_force": [
+    "2026-07-17"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1780"
+   ],
+   "decision": "32026D1780",
+   "decision_how": "the only one left"
+  },
+  "2026/1805": {
+   "celex": "32026R1805",
+   "signed": "2026-07-16",
+   "published": "2026-07-16",
+   "in_force": [
+    "2026-07-17"
+   ],
+   "base": [
+    "32014R0833"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1804"
+   ],
+   "decision": "32026D1804",
+   "decision_how": "named in the act"
+  },
+  "2026/1812": {
+   "celex": "32026R1812",
+   "signed": "2026-07-16",
+   "published": "2026-07-20",
+   "in_force": [
+    "2026-07-21"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/1817": {
+   "celex": "32026R1817",
+   "signed": "2026-07-23",
+   "published": "2026-07-23",
+   "in_force": [
+    "2026-07-23"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1816",
+    "32026D1847"
+   ],
+   "decision": "32026D1816",
+   "decision_how": "the only one left"
+  },
+  "2026/1838": {
+   "celex": "32026R1838",
+   "signed": "2026-07-24",
+   "published": "2026-07-27",
+   "in_force": [
+    "2026-07-28"
+   ],
+   "base": [
+    "32012R0267"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1836"
+   ],
+   "decision": "32026D1836",
+   "decision_how": "the only one left"
+  },
+  "2026/1843": {
+   "celex": "32026R1843",
+   "signed": "2026-07-23",
+   "published": "2026-07-23",
+   "in_force": [
+    "2026-07-23"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1845"
+   ],
+   "decision": "32026D1845",
+   "decision_how": "the only one left"
+  },
+  "2026/1844": {
+   "celex": "32026R1844",
+   "signed": "2026-07-23",
+   "published": "2026-07-23",
+   "in_force": [
+    "2026-07-23"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {
+    "32026R1844R(01)": {
+     "published": "2026-08-06",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    },
+    "32026R1844R(02)": {
+     "published": "2026-11-10",
+     "languages": [
+      "NLD"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1845"
+   ],
+   "decision": "32026D1845",
+   "decision_how": "named in the act"
+  },
+  "2026/1846": {
+   "celex": "32026R1846",
+   "signed": "2026-07-23",
+   "published": "2026-07-23",
+   "in_force": [
+    "2026-07-24"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1816",
+    "32026D1847"
+   ],
+   "decision": "32026D1847",
+   "decision_how": "named in the act"
+  },
+  "2026/1848": {
+   "celex": "32026R1848",
+   "signed": "2026-07-23",
+   "published": "2026-07-23",
+   "in_force": [
+    "2026-07-24"
+   ],
+   "base": [
+    "32014R0833"
+   ],
+   "corrections": {
+    "32026R1848R(03)": {
+     "published": "2026-11-10",
+     "languages": [
+      "NLD"
+     ]
+    },
+    "32026R1848R(02)": {
+     "published": "2026-09-08",
+     "languages": [
+      "EST"
+     ]
+    },
+    "32026R1848R(01)": {
+     "published": "2026-07-31",
+     "languages": [
+      "SPA"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D1849"
+   ],
+   "decision": "32026D1849",
+   "decision_how": "named in the act"
+  },
+  "2026/1851": {
+   "celex": "32026R1851",
+   "signed": "2026-07-24",
+   "published": "2026-07-24",
+   "in_force": [
+    "2026-07-24"
+   ],
+   "base": [
+    "32011R0359"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1850"
+   ],
+   "decision": "32026D1850",
+   "decision_how": "the only one left"
+  },
+  "2026/1853": {
+   "celex": "32026R1853",
+   "signed": "2026-07-24",
+   "published": "2026-07-27",
+   "in_force": [
+    "2026-07-28"
+   ],
+   "base": [
+    "32023R1529"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1837"
+   ],
+   "decision": "32026D1837",
+   "decision_how": "the only one left"
+  },
+  "2026/1867": {
+   "celex": "32026R1867",
+   "signed": "2026-07-30",
+   "published": "2026-07-31",
+   "in_force": [
+    "2026-08-01"
+   ],
+   "base": [
+    "32012R0267"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1866",
+    "32026D1885"
+   ],
+   "decision": "32026D1866",
+   "decision_how": "named in the act"
+  },
+  "2026/1878": {
+   "celex": "32026R1878",
+   "signed": "2026-07-30",
+   "published": "2026-07-30",
+   "in_force": [
+    "2026-07-31"
+   ],
+   "base": [
+    "32001R2580"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1882"
+   ],
+   "decision": "32026D1882",
+   "decision_how": "the only one left"
+  },
+  "2026/1880": {
+   "celex": "32026R1880",
+   "signed": "2026-07-28",
+   "published": "2026-07-28",
+   "in_force": [
+    "2026-07-28"
+   ],
+   "base": [
+    "32005R1183"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1877"
+   ],
+   "decision": "32026D1877",
+   "decision_how": "the only one left"
+  },
+  "2026/1883": {
+   "celex": "32026R1883",
+   "signed": "2026-07-30",
+   "published": "2026-07-30",
+   "in_force": [
+    "2026-07-30"
+   ],
+   "base": [
+    "32012R0267"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1866",
+    "32026D1885"
+   ],
+   "decision": "32026D1885",
+   "decision_how": "the only one left"
+  },
+  "2026/1891": {
+   "celex": "32026R1891",
+   "signed": "2026-07-30",
+   "published": "2026-07-31",
+   "in_force": [
+    "2026-08-01"
+   ],
+   "base": [
+    "32023R1529"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1892"
+   ],
+   "decision": "32026D1892",
+   "decision_how": "named in the act"
+  },
+  "2026/1895": {
+   "celex": "32026R1895",
+   "signed": "2026-07-30",
+   "published": "2026-07-30",
+   "in_force": [
+    "2026-07-30"
+   ],
+   "base": [
+    "32020R1998"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1896"
+   ],
+   "decision": "32026D1896",
+   "decision_how": "the only one left"
+  },
+  "2026/1940": {
+   "celex": "32026R1940",
+   "signed": "2026-08-07",
+   "published": "2026-08-07",
+   "in_force": [
+    "2026-08-07"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1939"
+   ],
+   "decision": "32026D1939",
+   "decision_how": "the only one left"
+  },
+  "2026/1941": {
+   "celex": "32026R1941",
+   "signed": "2026-08-07",
+   "published": "2026-08-07",
+   "in_force": [
+    "2026-08-07"
+   ],
+   "base": [
+    "32016R0044"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D1938"
+   ],
+   "decision": "32026D1938",
+   "decision_how": "the only one left"
+  },
+  "2026/1960": {
+   "celex": "32026R1960",
+   "signed": "2026-08-20",
+   "published": "2026-08-21",
+   "in_force": [
+    "2026-08-22"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/1965": {
+   "celex": "32026R1965",
+   "signed": "2026-08-26",
+   "published": "2026-08-27",
+   "in_force": [
+    "2026-08-28"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2138": {
+   "celex": "32026R2138",
+   "signed": "2026-09-22",
+   "published": "2026-09-23",
+   "in_force": [
+    "2026-09-24"
+   ],
+   "base": [
+    "32011R0753"
+   ],
+   "corrections": {
+    "32026R2138R(01)": {
+     "published": "2026-10-27",
+     "languages": [
+      "ENG"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D2137"
+   ],
+   "decision": "32026D2137",
+   "decision_how": "the only one left"
+  },
+  "2026/2143": {
+   "celex": "32026R2143",
+   "signed": "2026-09-18",
+   "published": "2026-09-21",
+   "in_force": [
+    "2026-09-22"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2160": {
+   "celex": "32026R2160",
+   "signed": "2026-09-22",
+   "published": "2026-09-22",
+   "in_force": [
+    "2026-09-22"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2161"
+   ],
+   "decision": "32026D2161",
+   "decision_how": "the only one left"
+  },
+  "2026/2165": {
+   "celex": "32026R2165",
+   "signed": "2026-09-24",
+   "published": "2026-09-24",
+   "in_force": [
+    "2026-09-24"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2164"
+   ],
+   "decision": "32026D2164",
+   "decision_how": "the only one left"
+  },
+  "2026/2184": {
+   "celex": "32026R2184",
+   "signed": "2026-09-28",
+   "published": "2026-09-28",
+   "in_force": [
+    "2026-09-28"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2185"
+   ],
+   "decision": "32026D2185",
+   "decision_how": "the only one left"
+  },
+  "2026/2191": {
+   "celex": "32026R2191",
+   "signed": "2026-09-28",
+   "published": "2026-09-29",
+   "in_force": [
+    "2026-09-30"
+   ],
+   "base": [
+    "32005R1183"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2172"
+   ],
+   "decision": "32026D2172",
+   "decision_how": "the only one left"
+  },
+  "2026/2193": {
+   "celex": "32026R2193",
+   "signed": "2026-09-28",
+   "published": "2026-09-28",
+   "in_force": [
+    "2026-09-28"
+   ],
+   "base": [
+    "32024R1485"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2192"
+   ],
+   "decision": "32026D2192",
+   "decision_how": "the only one left"
+  },
+  "2026/2257": {
+   "celex": "32026R2257",
+   "signed": "2026-10-08",
+   "published": "2026-10-08",
+   "in_force": [
+    "2026-10-09"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2258"
+   ],
+   "decision": "32026D2258",
+   "decision_how": "the only one left"
+  },
+  "2026/2259": {
+   "celex": "32026R2259",
+   "signed": "2026-10-09",
+   "published": "2026-10-12",
+   "in_force": [
+    "2026-10-13"
+   ],
+   "base": [
+    "32016R0044"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2242"
+   ],
+   "decision": "32026D2242",
+   "decision_how": "named in the act"
+  },
+  "2026/2262": {
+   "celex": "32026R2262",
+   "signed": "2026-10-09",
+   "published": "2026-10-09",
+   "in_force": [
+    "2026-10-10"
+   ],
+   "base": [
+    "32023R2147"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2261"
+   ],
+   "decision": "32026D2261",
+   "decision_how": "the only one left"
+  },
+  "2026/2263": {
+   "celex": "32026R2263",
+   "signed": "2026-10-08",
+   "published": "2026-10-08",
+   "in_force": [
+    "2026-10-08"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2264"
+   ],
+   "decision": "32026D2264",
+   "decision_how": "the only one left"
+  },
+  "2026/2271": {
+   "celex": "32026R2271",
+   "signed": "2026-10-09",
+   "published": "2026-10-12",
+   "in_force": [
+    "2026-10-13"
+   ],
+   "base": [
+    "32019R1716"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2272"
+   ],
+   "decision": "32026D2272",
+   "decision_how": "the only one left"
+  },
+  "2026/2278": {
+   "celex": "32026R2278",
+   "signed": "2026-10-12",
+   "published": "2026-10-12",
+   "in_force": [
+    "2026-10-12"
+   ],
+   "base": [
+    "32017R1509"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2283"
+   ],
+   "decision": "32026D2283",
+   "decision_how": "the only one left"
+  },
+  "2026/2281": {
+   "celex": "32026R2281",
+   "signed": "2026-10-12",
+   "published": "2026-10-12",
+   "in_force": [
+    "2026-10-12"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2279",
+    "32026D2291"
+   ],
+   "decision": "32026D2279",
+   "decision_how": "same annex"
+  },
+  "2026/2287": {
+   "celex": "32026R2287",
+   "signed": "2026-10-08",
+   "published": "2026-10-09",
+   "in_force": [
+    "2026-10-10"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2292": {
+   "celex": "32026R2292",
+   "signed": "2026-10-12",
+   "published": "2026-10-12",
+   "in_force": [
+    "2026-10-12"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2279",
+    "32026D2291"
+   ],
+   "decision": "32026D2291",
+   "decision_how": "same annex"
+  },
+  "2026/2313": {
+   "celex": "32026R2313",
+   "signed": "2026-10-13",
+   "published": "2026-10-14",
+   "in_force": [
+    "2026-10-15"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2312"
+   ],
+   "decision": "32026D2312",
+   "decision_how": "the only one left"
+  },
+  "2026/2318": {
+   "celex": "32026R2318",
+   "signed": "2026-10-13",
+   "published": "2026-10-14",
+   "in_force": [
+    "2026-10-15"
+   ],
+   "base": [
+    "32009R1284"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2317"
+   ],
+   "decision": "32026D2317",
+   "decision_how": "the only one left"
+  },
+  "2026/2333": {
+   "celex": "32026R2333",
+   "signed": "2026-10-15",
+   "published": "2026-10-15",
+   "in_force": [
+    "2026-10-15"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2332"
+   ],
+   "decision": "32026D2332",
+   "decision_how": "the only one left"
+  },
+  "2026/2374": {
+   "celex": "32026R2374",
+   "signed": "2026-10-26",
+   "published": "2026-10-27",
+   "in_force": [
+    "2026-10-28"
+   ],
+   "base": [
+    "32005R1183"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2372"
+   ],
+   "decision": "32026D2372",
+   "decision_how": "named in the act"
+  },
+  "2026/2384": {
+   "celex": "32026R2384",
+   "signed": "2026-10-21",
+   "published": "2026-10-22",
+   "in_force": [
+    "2026-10-23"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2388": {
+   "celex": "32026R2388",
+   "signed": "2026-10-21",
+   "published": "2026-10-23",
+   "in_force": [
+    "2026-10-24"
+   ],
+   "base": [
+    "32003R1210"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2490": {
+   "celex": "32026R2490",
+   "signed": "2026-11-03",
+   "published": "2026-11-04",
+   "in_force": [
+    "2026-11-05"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2550": {
+   "celex": "32026R2550",
+   "signed": "2026-11-16",
+   "published": "2026-11-16",
+   "in_force": [
+    "2026-11-16"
+   ],
+   "base": [
+    "32019R0796"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2546"
+   ],
+   "decision": "32026D2546",
+   "decision_how": "the only one left"
+  },
+  "2026/2558": {
+   "celex": "32026R2558",
+   "signed": "2026-11-16",
+   "published": "2026-11-16",
+   "in_force": [
+    "2026-11-16"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2556"
+   ],
+   "decision": "32026D2556",
+   "decision_how": "the only one left"
+  },
+  "2026/2568": {
+   "celex": "32026R2568",
+   "signed": "2026-11-16",
+   "published": "2026-11-16",
+   "in_force": [
+    "2026-11-16"
+   ],
+   "base": [
+    "32024R0386"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2570"
+   ],
+   "decision": "32026D2570",
+   "decision_how": "the only one left"
+  },
+  "2026/2569": {
+   "celex": "32026R2569",
+   "signed": "2026-11-16",
+   "published": "2026-11-16",
+   "in_force": [
+    "2026-11-16"
+   ],
+   "base": [
+    "32020R1998"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2571"
+   ],
+   "decision": "32026D2571",
+   "decision_how": "the only one left"
+  },
+  "2026/2574": {
+   "celex": "32026R2574",
+   "signed": "2026-11-16",
+   "published": "2026-11-16",
+   "in_force": [
+    "2026-11-16"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {
+    "32026R2574R(01)": {
+     "published": "2026-12-07",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D2575"
+   ],
+   "decision": "32026D2575",
+   "decision_how": "the only one left"
+  },
+  "2026/2616": {
+   "celex": "32026R2616",
+   "signed": "2026-11-23",
+   "published": "2026-11-23",
+   "in_force": [
+    "2026-11-23"
+   ],
+   "base": [
+    "32001R2580"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2605"
+   ],
+   "decision": "32026D2605",
+   "decision_how": "the only one left"
+  },
+  "2026/2632": {
+   "celex": "32026R2632",
+   "signed": "2026-11-25",
+   "published": "2026-11-26",
+   "in_force": [
+    "2026-11-27"
+   ],
+   "base": [
+    "32014R0833"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2622"
+   ],
+   "decision": "32026D2622",
+   "decision_how": "named in the act"
+  },
+  "2026/2665": {
+   "celex": "32026R2665",
+   "signed": "2026-12-01",
+   "published": "2026-12-02",
+   "in_force": [
+    "2026-12-03"
+   ],
+   "base": [
+    "32020R1998"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2664"
+   ],
+   "decision": "32026D2664",
+   "decision_how": "the only one left"
+  },
+  "2026/2730": {
+   "celex": "32026R2730",
+   "signed": "2026-12-10",
+   "published": "2026-12-11",
+   "in_force": [
+    "2026-12-11"
+   ],
+   "base": [
+    "32005R1183"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2729",
+    "32026D2731"
+   ],
+   "decision": "32026D2729",
+   "decision_how": "same annex"
+  },
+  "2026/2740": {
+   "celex": "32026R2740",
+   "signed": "2026-12-10",
+   "published": "2026-12-11",
+   "in_force": [
+    "2026-12-12"
+   ],
+   "base": [
+    "32017R1770"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2734"
+   ],
+   "decision": "32026D2734",
+   "decision_how": "the only one left"
+  }
+ },
+ "texts": {
+  "02001R2580-20260227": "3ef7b1e6f6c51c0e16c8a096d855c1d12c5c1fd0",
+  "02014R0269-20260928": "e7596b35b5afe6cf1525ad720221e025e07d39a1",
+  "32026D1105": "3ac37e4300baa6aa9fba972442696a69d1791d24",
+  "32026D1106": "76b583d7e12c298d24737f4a2660e78501ceaac1",
+  "32026D1333": "f86aeeddf0feecb038324760da7234290e31ac4f",
+  "32026D1364": "ce6d7748a124f0c41aa21446b3f35d0922226e17",
+  "32026D2279": "1dc7584151cb41d06b11bbc8aeae8c0617443434",
+  "32026D2291": "6b65d588bf7ff21dabf34fc45860f2a3e56c5027",
+  "32026D2729": "0a09b178a68067eec79ae3ba6b1fde2fb458ac68",
+  "32026D2731": "4a58ded4f95302774554adbb34cd0824e25d5b07",
+  "32026R0505": "20665c377bdfaebc4e747f4fc36c02f032f9aa0c",
+  "32026R0506": "d318512271273112d6b86be963679a20f5871675",
+  "32026R0506R(01)": "c5e2e6c4238ff8314f94e580909b16c4072f8d25",
+  "32026R0506R(03)": "228363da59feb16a7039ad66f381c6be6798f69d",
+  "32026R0509": "fc59db4bb422ee244ff439be9137913c6ff10ed0",
+  "32026R0511": "8213f9e5c59506dfe50ed7d579951fe71593f13e",
+  "32026R0513": "c23170f58900cb96fb43b207595098c6f36b3952",
+  "32026R0513R(01)": "8fa4781202acbf07590754ddf6c7470261096429",
+  "32026R0819": "5cbd86f684a59ea9a3640729f1fc4d2224f57d29",
+  "32026R0830": "b349479df1df5c54a751134f581e9e8f12f7c2ac",
+  "32026R0885": "c8a200436921fb87c36951aa5686c5345207ef38",
+  "32026R0887": "f97476a701a01a9a8f16b8252615a062a1744db0",
+  "32026R0898": "c82b35fcc97453e9c64801c1e1a3cbf650275bac",
+  "32026R0926": "57fd871bea1f6c59994d9d9233e1433c04d5ceca",
+  "32026R1051": "08fcec3081a49b5db1517f77e6db9e45976e4d68",
+  "32026R1055": "dc1effb867dbbc664face427ebf33f1997d109e7",
+  "32026R1055R(01)": "f55d459872c1d0bc3253d22f3f243825e0033d14",
+  "32026R1078": "5102e6012aadaf8d9c85fa066c963d3caf4ceb44",
+  "32026R1107": "912c166086dbdbaa2546565f02bfca79db25d762",
+  "32026R1147": "42f7bbaf156d6f0ab0a9b55708a3c7a58de76859",
+  "32026R1164": "2388c5ace6732da0c21e30e3f18897c84ffb5c8a",
+  "32026R1174": "286b0011a368a27f3bdb9a55eef9882d9b6581b3",
+  "32026R1175": "bc62a0370064ae197fbde8f4b96c3f4b2f3f3797",
+  "32026R1177": "a35526ebd1bbe8ee54af27074cf4be7a928b1e36",
+  "32026R1211": "cba4a0689a7e69f6978685ce2ee925e1f03b6f79",
+  "32026R1225": "882bf0ea4b44eae9276f35d491f6f19afab23c43",
+  "32026R1225R(01)": "abaf2e5659088f2f3e56bbe697bd7b354993dc26",
+  "32026R1332": "8530364a2ac5dcd8ffb283fe500d1bafadff276b",
+  "32026R1336": "1f99d2a370fe0575a46cdc599e667b106c8e3aeb",
+  "32026R1356": "b3f25b6d738ec57bb3ebeb6ec64b8b4835d4a5bc",
+  "32026R1358": "4479d50c3f1db58094deed61295d6aaeaaf613a2",
+  "32026R1361": "10a0cb83add0ca8432872799732743110f0e8dc1",
+  "32026R1362": "5952a1e00cfc931c446ffe4e776754a6c591c40c",
+  "32026R1362R(01)": "5a66d56497f816e3394e1fae7b9bd493484b8da2",
+  "32026R1393": "69e874c8e6ac415dd55bece25fcea11410349d02",
+  "32026R1394": "7bd481cbd5ad1c65d3cd46e619ab3854533d50d4",
+  "32026R1402": "4a95459f749219c35e43f1bef0aa44cba93ba1d4",
+  "32026R1541": "7d2430ce61551b3a51286c46ebb1925497da2e06",
+  "32026R1708": "389f22b6a910211214d0e65dfb53a9eba77270db",
+  "32026R1710": "7cd5085632d81708009437a7e950a847fae38b3b",
+  "32026R1714": "873fd7640eb287ad0d74549bbd1f49345b53237a",
+  "32026R1714R(01)": "9b3fe149a121683438bd5c9e7ce3614db3aaa21e",
+  "32026R1720": "82fb70fe69f0a5efdc3b7122f29a814968186ff1",
+  "32026R1724": "98c64da4418585979ae8661c4dd76e059ad4195e",
+  "32026R1779": "138486d587dbd99fba33391402317a0a3e9829c3",
+  "32026R1805": "804c2f35f6b0497314e2881fa274188dc9a6aa4f",
+  "32026R1812": "65dd73bace02065defafd85efb7bdcbfd9d7e8a1",
+  "32026R1817": "0dcbc61ee6669be7b4a962a0cdb005591d16eb9d",
+  "32026R1838": "c40b7e3ed867eec3a2270ad063ed1175fca5fe26",
+  "32026R1843": "9caa37885cfaca7acd24db01a46dfc7df1c4d35c",
+  "32026R1844": "c41ea55bb688ccd7a87da9c77d221a6ca2f705b5",
+  "32026R1844R(01)": "ff3ece682688e6eab3f03b55bcdf127ac6aa6c32",
+  "32026R1846": "f04c35f949a5397848c49c9fbb0bfe2836b71260",
+  "32026R1848": "2121348af6db1f7c323d05973cba34d22009fde1",
+  "32026R1851": "534b75531a803450f73e329f1f66a3ec447088f9",
+  "32026R1853": "65310258e7c16e7dedbe18bc1fe495b01278e815",
+  "32026R1867": "c6d7cd9b1d19714ded8c611d87229dcdf4c4ca3a",
+  "32026R1878": "3d79f2b69fcde3ead4395950537d2ba46e27f34c",
+  "32026R1880": "d19b46af8e731e0e20ebe757c5cc7f43b39c553f",
+  "32026R1883": "62e9b46c908a3775b303dcd69e795b27b398e903",
+  "32026R1891": "4a66c1ba89ce3622b83a2e6cb1ec5bf13e29a3ef",
+  "32026R1895": "87951199754e174fef6580a3b625d35317047dca",
+  "32026R1940": "cc7a92a31aadde0ab175bb4e4b51cce62858f7bf",
+  "32026R1941": "6389bb79c6aeee0ab0d39e0eb5e1efd2d2fe8f94",
+  "32026R1960": "10f44eb2cc127c581db1892bedb110210b23464b",
+  "32026R1965": "4d522440fabe44c3c43338ad629c4412febe953d",
+  "32026R2138": "b43d5aa4a890709028f38c5dd1a9c1daa9875500",
+  "32026R2138R(01)": "1cfe050ee6193f305db7caea8b33b9b72b842114",
+  "32026R2143": "f261aaaa56b39b40ba35f090f6f007fc6faa2fb1",
+  "32026R2160": "f890a36d1ac83db8325c2b8b0beba0a41d97fc9c",
+  "32026R2165": "844d4ac3e6f967b4c33e87458154c4a9def51582",
+  "32026R2184": "24db0911af91adcc1db61d86f5e98d59d56e482b",
+  "32026R2191": "4431f2d335864c9abfbfb20e68bbfcac70ccc523",
+  "32026R2193": "6a297815617277c6af5d897c3431371e49e8386f",
+  "32026R2257": "1f5c5fb4e7f713b1f87c3219278c0a350ae5a639",
+  "32026R2259": "dd6c4677acbc8b14b64428e475de412839e9f8de",
+  "32026R2262": "cc751ef48ce1646d5f70b5adc2e588e53fd59448",
+  "32026R2263": "76d4910bb18670b32fb544f3e65a8687aba3f7ef",
+  "32026R2271": "13b8bde071dc662a2a9bd01834567f7fc6ce7156",
+  "32026R2278": "18367d0bef80e759d1eee8879f85bfe7cafb95d0",
+  "32026R2281": "c265237f1e2e655b47557e974197c70d634cf4a8",
+  "32026R2287": "419d95a1bfe18c284a2fb89bb5d223d67d1c281a",
+  "32026R2292": "a8e116d2aedd13569cb1f11c67b857d2da73fc58",
+  "32026R2313": "39758f64debfda49484f49f6469aae2a40782102",
+  "32026R2318": "1dcc561f30a94d8c346b5f1157f7453599cdfb9b",
+  "32026R2333": "d843f5266449106d5d9f24231ca3bb3920fc8691",
+  "32026R2374": "a529e4e84b62dbf06b559d1632e71b682a888c01",
+  "32026R2384": "aeb011b8b1d5211111f60032135353468dd68c8e",
+  "32026R2388": "54e3d430e28aa983a6f8c6b1b2a01c572d096b78",
+  "32026R2490": "8dfd5b7beecfa6fb35614e04b8cc825b9718680c",
+  "32026R2550": "6470cdd6c9ab365f36b9cb53a01342654d0af833",
+  "32026R2558": "122fd396498729fb8e4219f677b7bb7861940d5b",
+  "32026R2568": "608ac9324f06e8f04c64536ac2d15a1236832f19",
+  "32026R2569": "cfbf1ec5abe72064a432f42133e865902dd22389",
+  "32026R2574": "523a1854b68482b7b8c7a7171fbc9829ae2bfc3a",
+  "32026R2574R(01)": "6cd0ffe2f925c0dab926fee7dfc4a77e79514dc3",
+  "32026R2616": "a213e5fa3f16b1e1785a9bd5631b0024e3be79b7",
+  "32026R2632": "e1da481d3fc910b7ee8d6fa4a784d35bc8816c5f",
+  "32026R2665": "a64849980bb509e91b69e987cb3bf94e1031f9db",
+  "32026R2730": "597a447d746fc2ada3bc2ae9fb46fba386026aa3",
+  "32026R2740": "c9bc6c3fc4764b76958945019b39159f495378eb"
+ }
+}

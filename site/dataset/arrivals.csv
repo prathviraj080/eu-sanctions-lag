@@ -1,0 +1,92 @@
+act,celex,programme,un,published,reading,new_listings,already_listed,awaited,arrived,possibly_listed,listed_elsewhere,in_list_before,first_arrived,last_arrived,days,days_from,at_least,status,stalled,age,as_of
+2026/819,32026R0819,TAQA,true,2026-04-01,new listings,2,0,2,2,0,0,2,2026-12-07,2026-12-07,250,,,complete,false,257,2026-12-14
+2026/830,32026R0830,TAQA,true,2026-04-08,new listings,1,1,0,0,0,0,0,,,,,,nothing new,false,250,2026-12-14
+2026/885,32026R0885,RUSDA,false,2026-04-21,new listings,2,0,2,0,0,1,0,,,,,237,not arrived,true,237,2026-12-14
+2026/887,32026R0887,SDNZ,false,2026-04-21,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,237,2026-12-14
+2026/898,32026R0898,MDA,false,2026-04-22,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,236,2026-12-14
+2026/505,32026R0505,BLR,false,2026-04-23,new listings,3,0,3,3,0,0,0,2026-04-24,2026-04-24,1,,,complete,false,235,2026-12-14
+2026/506,32026R0506,,false,2026-04-23,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,235,2026-12-14
+2026/509,32026R0509,UKR,false,2026-04-23,new listings,117,0,117,117,0,0,0,2026-04-24,2026-04-24,1,,,complete,false,235,2026-12-14
+2026/511,32026R0511,UKR,false,2026-04-23,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,235,2026-12-14
+2026/513,32026R0513,BLR,false,2026-04-23,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,235,2026-12-14
+2026/926,32026R0926,MMR,false,2026-04-28,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,230,2026-12-14
+2026/1051,32026R1051,SDN,true,2026-05-07,new listings,3,0,3,0,0,0,0,,,,,221,not arrived,true,221,2026-12-14
+2026/1055,32026R1055,UKR,false,2026-05-11,new listings,23,0,23,23,0,0,0,2026-07-20,2026-07-20,70,,,complete,false,217,2026-12-14
+2026/1078,32026R1078,CYB,false,2026-05-12,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,216,2026-12-14
+2026/1107,32026R1107,SYR,false,2026-05-19,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,209,2026-12-14
+2026/1147,32026R1147,RUS,false,2026-05-26,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,202,2026-12-14
+2026/1164,32026R1164,IRN,false,2026-05-26,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,202,2026-12-14
+2026/1174,32026R1174,HAM,false,2026-05-28,new listings,10,0,10,0,0,0,0,,,,,200,not arrived,true,200,2026-12-14
+2026/1175,32026R1175,HAM,false,2026-05-28,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,200,2026-12-14
+2026/1177,32026R1177,HR,false,2026-05-28,new listings,7,0,7,7,0,0,0,2026-09-22,2026-09-22,117,,,complete,false,200,2026-12-14
+2026/1211,32026R1211,TAQA,false,2026-06-02,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,195,2026-12-14
+2026/1225,32026R1225,IRN,false,2026-06-08,new listings,3,0,3,3,0,0,0,2026-08-05,2026-08-05,58,,,complete,false,189,2026-12-14
+2026/1332,32026R1332,LBY,false,2026-06-15,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,182,2026-12-14
+2026/1336,32026R1336,UKR,false,2026-06-15,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,182,2026-12-14
+2026/1356,32026R1356,RUSDA,false,2026-06-15,new listings,11,0,11,11,0,0,0,2026-10-23,2026-10-23,130,,,complete,false,182,2026-12-14
+2026/1358,32026R1358,MDA,false,2026-06-15,new listings,6,0,6,0,0,0,0,,,,,182,not arrived,true,182,2026-12-14
+2026/1361,32026R1361,UKR,false,2026-06-15,new listings,54,0,54,54,0,0,0,2026-12-07,2026-12-07,175,,,complete,false,182,2026-12-14
+2026/1362,32026R1362,RUS,false,2026-06-15,new listings,16,0,16,0,0,0,0,,,,,182,not arrived,true,182,2026-12-14
+2026/1393,32026R1393,SDN,true,2026-06-22,new listings,1,0,1,0,0,1,0,,,,,175,not arrived,false,175,2026-12-14
+2026/1394,32026R1394,SDNZ,false,2026-06-22,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,175,2026-12-14
+2026/1402,32026R1402,SSD,false,2026-06-23,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,174,2026-12-14
+2026/1541,32026R1541,CHEM,false,2026-07-03,new listings,6,0,6,0,3,0,0,,,,,164,not arrived,false,164,2026-12-14
+2026/1708,32026R1708,RUS,false,2026-07-13,new listings,16,0,16,13,0,0,0,2026-10-23,2026-10-23,,,154,part arrived,false,154,2026-12-14
+2026/1710,32026R1710,RUSDA,false,2026-07-13,new listings,1,0,1,0,0,0,0,,,,,154,not arrived,false,154,2026-12-14
+2026/1714,32026R1714,CYB,false,2026-07-13,new listings,12,0,12,0,0,0,0,,,,,154,not arrived,false,154,2026-12-14
+2026/1720,32026R1720,HR,false,2026-07-13,new listings,9,0,9,0,0,0,0,,,,,154,not arrived,false,154,2026-12-14
+2026/1724,32026R1724,SDNZ,false,2026-07-14,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,153,2026-12-14
+2026/1805,32026R1805,,false,2026-07-16,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,151,2026-12-14
+2026/1779,32026R1779,UKR,false,2026-07-17,new listings,6,0,6,6,0,0,0,2026-07-31,2026-07-31,14,,,complete,false,150,2026-12-14
+2026/1812,32026R1812,TAQA,false,2026-07-20,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,147,2026-12-14
+2026/1817,32026R1817,BLR,false,2026-07-23,new listings,2,0,2,2,0,0,0,2026-08-05,2026-08-05,13,,,complete,false,144,2026-12-14
+2026/1843,32026R1843,UKR,false,2026-07-23,new listings,216,0,216,216,0,0,0,2026-07-31,2026-07-31,8,,,complete,false,144,2026-12-14
+2026/1844,32026R1844,UKR,false,2026-07-23,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,144,2026-12-14
+2026/1846,32026R1846,BLR,false,2026-07-23,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,144,2026-12-14
+2026/1848,32026R1848,,false,2026-07-23,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,144,2026-12-14
+2026/1851,32026R1851,IRN,false,2026-07-24,new listings,6,0,6,0,0,0,0,,,,,143,not arrived,false,143,2026-12-14
+2026/1838,32026R1838,IRN,false,2026-07-27,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,140,2026-12-14
+2026/1853,32026R1853,IRN,false,2026-07-27,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,140,2026-12-14
+2026/1880,32026R1880,COD,true,2026-07-28,new listings,3,0,3,0,0,0,0,,,,,139,not arrived,false,139,2026-12-14
+2026/1878,32026R1878,TERR,false,2026-07-30,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,137,2026-12-14
+2026/1883,32026R1883,IRN,false,2026-07-30,new listings,2,0,2,2,0,0,0,2026-10-23,2026-10-23,85,,,complete,false,137,2026-12-14
+2026/1895,32026R1895,HR,false,2026-07-30,new listings,10,0,10,0,4,0,0,,,,,137,not arrived,false,137,2026-12-14
+2026/1867,32026R1867,IRN,false,2026-07-31,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,136,2026-12-14
+2026/1891,32026R1891,IRN,false,2026-07-31,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,136,2026-12-14
+2026/1940,32026R1940,UKR,false,2026-08-07,new listings,5,0,5,5,0,0,0,2026-11-20,2026-11-20,105,,,complete,false,129,2026-12-14
+2026/1941,32026R1941,LBY,false,2026-08-07,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,129,2026-12-14
+2026/1960,32026R1960,TAQA,false,2026-08-21,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,115,2026-12-14
+2026/1965,32026R1965,TAQA,false,2026-08-27,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,109,2026-12-14
+2026/2143,32026R2143,TAQA,false,2026-09-21,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,84,2026-12-14
+2026/2160,32026R2160,UKR,false,2026-09-22,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,83,2026-12-14
+2026/2138,32026R2138,AFG,false,2026-09-23,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,82,2026-12-14
+2026/2165,32026R2165,RUSDA,false,2026-09-24,new listings,1,0,1,0,0,0,0,,,,,81,not arrived,false,81,2026-12-14
+2026/2184,32026R2184,UKR,false,2026-09-28,new listings,27,0,27,27,0,0,0,2026-11-20,2026-11-20,53,,,complete,false,77,2026-12-14
+2026/2193,32026R2193,RUS,false,2026-09-28,new listings,10,0,10,0,0,0,0,,,,,77,not arrived,false,77,2026-12-14
+2026/2191,32026R2191,COD,true,2026-09-29,new listings,0,0,0,0,0,0,0,,,,,,nothing new,false,76,2026-12-14
+2026/2257,32026R2257,RUSDA,false,2026-10-08,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,67,2026-12-14
+2026/2263,32026R2263,UKR,false,2026-10-08,new listings,1,0,1,1,0,0,0,2026-11-20,2026-11-20,43,,,complete,false,67,2026-12-14
+2026/2262,32026R2262,SDNZ,false,2026-10-09,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,66,2026-12-14
+2026/2287,32026R2287,TAQA,false,2026-10-09,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,66,2026-12-14
+2026/2259,32026R2259,LBY,false,2026-10-12,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,63,2026-12-14
+2026/2271,32026R2271,NIC,false,2026-10-12,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,63,2026-12-14
+2026/2278,32026R2278,PRK,false,2026-10-12,new listings,7,0,7,0,0,0,0,,,,,63,not arrived,false,63,2026-12-14
+2026/2281,32026R2281,UKR,false,2026-10-12,new listings,1569,3,1566,0,10,0,0,,,,,63,not arrived,false,63,2026-12-14
+2026/2292,32026R2292,UKR,false,2026-10-12,new listings,77,0,77,77,0,0,0,2026-12-07,2026-12-07,56,,,complete,false,63,2026-12-14
+2026/2313,32026R2313,BLR,false,2026-10-14,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,61,2026-12-14
+2026/2318,32026R2318,GIN,false,2026-10-14,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,61,2026-12-14
+2026/2333,32026R2333,UKR,false,2026-10-15,new listings,12,0,12,0,0,0,0,,,,,60,not arrived,false,60,2026-12-14
+2026/2384,32026R2384,TAQA,false,2026-10-22,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,53,2026-12-14
+2026/2388,32026R2388,IRQ,false,2026-10-23,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,52,2026-12-14
+2026/2374,32026R2374,COD,false,2026-10-27,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,48,2026-12-14
+2026/2490,32026R2490,TAQA,false,2026-11-04,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,40,2026-12-14
+2026/2550,32026R2550,CYB,false,2026-11-16,new listings,1,0,1,1,0,0,0,2026-12-07,2026-12-07,21,,,complete,false,28,2026-12-14
+2026/2558,32026R2558,RUSDA,false,2026-11-16,new listings,31,0,31,0,0,0,0,,,,,28,not arrived,false,28,2026-12-14
+2026/2568,32026R2568,HAM,false,2026-11-16,new listings,2,0,2,2,0,0,0,2026-12-07,2026-12-07,21,,,complete,false,28,2026-12-14
+2026/2569,32026R2569,HR,false,2026-11-16,new listings,4,0,4,4,0,0,0,2026-12-07,2026-12-07,21,,,complete,false,28,2026-12-14
+2026/2574,32026R2574,UKR,false,2026-11-16,new listings,113,2,111,0,2,0,0,,,,,28,not arrived,false,28,2026-12-14
+2026/2616,32026R2616,TERR,false,2026-11-23,new listings,1,0,1,0,0,0,0,,,,,21,not arrived,false,21,2026-12-14
+2026/2632,32026R2632,,false,2026-11-26,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,18,2026-12-14
+2026/2665,32026R2665,HR,false,2026-12-02,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,12,2026-12-14
+2026/2730,32026R2730,COD,false,2026-12-11,new listings,1,0,1,0,0,0,0,,,,,3,not arrived,false,3,2026-12-14
+2026/2740,32026R2740,MLI,false,2026-12-11,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,3,2026-12-14

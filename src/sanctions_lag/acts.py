@@ -1,0 +1,302 @@
+"""Find every EU sanctions act since 1 April 2026 on EUR-Lex and save its official text.
+
+The register in data/acts.json holds act numbers, dates, links and checksums, never names. The texts
+are in data/raw/eurlex/, which Git ignores. A text that is saved already is never fetched again.
+
+    python -m sanctions_lag.acts sync
+    python -m sanctions_lag.acts save 02001R2580-20260227    (a consolidated text we need)
+    python -m sanctions_lag.acts verify
+"""
+
+import argparse
+import csv
+import hashlib
+import json
+import re
+import sys
+import urllib.parse
+from collections.abc import Callable
+from datetime import UTC, date, datetime, timedelta
+from html import unescape
+from pathlib import Path
+
+from sanctions_lag.archive import DATA, FIRST_DAY, ROOT, fetch
+
+SPARQL = "https://publications.europa.eu/webapi/rdf/sparql?"
+TEXT = "http://publications.europa.eu/resource/celex/"
+REFERENCE = ROOT / "reference"
+PREFIXES = """PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>
+PREFIX xsd: <http://www.w3.org/2001/XMLSchema#>
+PREFIX lang: <http://publications.europa.eu/resource/authority/language/>
+"""
+TITLE = re.compile(r"restrictive measures|Al-Qaida|Taliban|ISIL|freezing|terroris", re.I)
+SIGNED_EARLIER = timedelta(days=14)  # an act appears at most a few days after its signature
+BATCH = 12  # the service refuses long queries
+
+
+def bases() -> dict[str, dict]:
+    """The base regulations by CELEX number, each with its decision and list programme."""
+    with (REFERENCE / "base_regulation.csv").open() as handle:
+        return {row["celex"]: row for row in csv.DictReader(handle)}
+
+
+def short(celex: str) -> str:
+    """32026R2574 is written as 2026/2574."""
+    return f"{celex[1:5]}/{int(celex[6:10])}"
+
+
+# --- asking EUR-Lex ---------------------------------------------------------------------------
+
+
+def ask(where: str, get: Callable) -> list[dict]:
+    query = urllib.parse.urlencode({"query": f"{PREFIXES}SELECT DISTINCT * WHERE {{ {where} }}"})
+    body = get(SPARQL + query, {"Accept": "application/sparql-results+json"})
+    if body is None:
+        raise RuntimeError("EUR-Lex refused a query")
+    rows = json.loads(body)["results"]["bindings"]
+    return [{name: cell["value"] for name, cell in row.items()} for row in rows]
+
+
+def ask_about(celexes: list[str], where: str, get: Callable) -> list[dict]:
+    """Ask the same about many acts, a few at a time. The act is ?a and its number ?celex."""
+    rows = []
+    for i in range(0, len(celexes), BATCH):
+        values = " ".join(f'"{c}"^^xsd:string' for c in celexes[i : i + BATCH])
+        start = f"VALUES ?celex {{ {values} }} ?a cdm:resource_legal_id_celex ?celex . "
+        rows += ask(start + where, get)
+    return rows
+
+
+def titled(letter: str, since: date, today: date, get: Callable) -> dict[str, dict]:
+    """Every regulation (R) or decision (D) signed since a day, with dates and English title."""
+    found = {}
+    for year in range(since.year, today.year + 1):
+        rows = ask(
+            f"""?a cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?signed .
+            FILTER(?signed >= "{since}"^^xsd:date && STRSTARTS(STR(?celex), "3{year}{letter}"))
+            ?e cdm:expression_belongs_to_work ?a ; cdm:expression_title ?title ;
+               cdm:expression_uses_language lang:ENG .
+            OPTIONAL {{ ?a cdm:official-journal-act_date_publication ?published }}""",
+            get,
+        )
+        for row in rows:
+            known = found.setdefault(row["celex"], row)
+            if (known["signed"], known.get("published")) != (row["signed"], row.get("published")):
+                raise RuntimeError(f"{row['celex']} has two dates on EUR-Lex")
+    return found
+
+
+def select(regulations: dict[str, dict], linked: set[str], first: date) -> list[str]:
+    """The sanctions acts among all regulations: by title or by link, because each misses some."""
+    return sorted(
+        celex
+        for celex, row in regulations.items()
+        if re.fullmatch(r"3\d{4}R\d{4}", celex)
+        and (celex in linked or TITLE.search(row["title"]))
+        and row.get("published", row["signed"]) >= first.isoformat()
+    )
+
+
+# --- the parallel decision --------------------------------------------------------------------
+
+
+def plain(html: str) -> str:
+    return " ".join(unescape(re.sub(r"<[^>]+>", " ", html)).split())
+
+
+def cells(html: str) -> set[str]:
+    found = (plain(c) for c in re.findall(r"<td\b(?:(?!<td\b).)*?</td>", html, re.S))
+    return {c for c in found if len(c) > 5}
+
+
+def named_decision(html: str, possible: list[str]) -> str | None:
+    """The one possible twin that the act rests on ("Having regard to"), or names in a recital."""
+    recitals = plain(html).split("ADOPTED THIS")[0]
+    for part in (recitals.split("Whereas")[0], recitals):
+        numbers = re.findall(r"Decision \(CFSP\) (\d{4})/(\d+)", part)
+        named = {f"3{year}D{int(number):04d}" for year, number in numbers} & set(possible)
+        if len(named) == 1:
+            return named.pop()
+    return None
+
+
+def parallel(acts: dict[str, dict], decisions: dict[str, list[str]], text: Callable) -> None:
+    """Choose each act's twin: signed the same day, and changing the decision behind its base.
+
+    `decisions` gives the possible twins per act. An act that names its twin goes first. Of several
+    decisions, one that another act names is less likely. If two are left, the annexes decide.
+    """
+    taken = set()
+    for act in acts.values():
+        act["decisions"] = decisions[act["celex"]]
+        act["decision"] = named_decision(text(act["celex"]), act["decisions"])
+        act["decision_how"] = "named in the act" if act["decision"] else None
+        taken.add(act["decision"])
+    for act in acts.values():
+        if act["decision"] or not act["decisions"]:
+            continue
+        left = [d for d in act["decisions"] if d not in taken] or act["decisions"]
+        if len(left) == 1:
+            act["decision"], act["decision_how"] = left[0], "the only one left"
+            continue
+        mine = cells(text(act["celex"]))
+        shared = sorted(((len(mine & cells(text(d))), d) for d in left), reverse=True)
+        if len(shared) > 1 and shared[0][0] > 2 * shared[1][0]:
+            act["decision"], act["decision_how"] = shared[0][1], "same annex"
+
+
+# --- saving -----------------------------------------------------------------------------------
+
+
+def read_register(data: Path) -> dict:
+    path = data / "acts.json"
+    return json.loads(path.read_text()) if path.exists() else {"acts": {}, "texts": {}}
+
+
+def register_text(register: dict) -> str:
+    """The register exactly as it is written to `acts.json`."""
+    register["texts"] = dict(sorted(register["texts"].items()))
+    return json.dumps(register, indent=1, ensure_ascii=False) + "\n"
+
+
+def write_register(data: Path, register: dict) -> None:
+    (data / "acts.json").write_text(register_text(register))
+
+
+def entry(celex: str, regulation: dict) -> dict:
+    """An act's row in the register. The official title is used to find the act but never kept:
+    some titles name listed organisations (decision 47)."""
+    return {
+        "celex": celex,
+        "signed": regulation["signed"],
+        "published": regulation.get("published"),
+        "in_force": [],
+        "base": [],
+        "corrections": {},
+    }
+
+
+def saved_text(data: Path, texts: dict[str, str], celex: str, get: Callable = fetch) -> str:
+    """One official English text. Fetched once, then read from disk against its checksum."""
+    path = data / "raw" / "eurlex" / f"{celex}.html"
+    if path.exists():
+        body = path.read_bytes()
+    else:
+        accept = {"Accept": "application/xhtml+xml", "Accept-Language": "eng"}
+        body = get(TEXT + urllib.parse.quote(celex), accept)
+        if body is None or b"</html>" not in body:
+            raise RuntimeError(f"{celex}: EUR-Lex gives no text")
+    sha1 = hashlib.sha1(body).hexdigest()
+    if texts.setdefault(celex, sha1) != sha1:
+        raise RuntimeError(f"{celex}: the text differs from the one first saved")
+    if not path.exists():
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_bytes(body)
+    return body.decode("utf-8")
+
+
+def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True) -> dict:
+    """Find every act and save the texts. `fetch_old=False` (the daily job, P8.4) reads only the
+    texts of acts and corrections that the register doesn't have yet, and keeps the twin it chose
+    for each act it has."""
+    known, since = bases(), FIRST_DAY - SIGNED_EARLIER
+    register = read_register(data)
+    texts, old = register["texts"], register["acts"]
+
+    regulations = titled("R", since, today, get)
+    amending = """?x cdm:resource_legal_amends_resource_legal ?a ; cdm:work_date_document ?signed ;
+        cdm:resource_legal_id_celex ?celex2 . FILTER(?signed >= "%s"^^xsd:date)"""
+    linked = {row["celex2"] for row in ask_about(sorted(known), amending % since, get)}
+    chosen = select(regulations, linked, FIRST_DAY)
+    acts = {short(c): entry(c, regulations[c]) for c in chosen}
+
+    for row in ask_about(chosen, "?a cdm:resource_legal_date_entry-into-force ?day", get):
+        acts[short(row["celex"])]["in_force"].append(row["day"])
+    amends = "?a cdm:resource_legal_amends_resource_legal ?b . ?b cdm:resource_legal_id_celex ?base"
+    for row in ask_about(chosen, amends, get):
+        acts[short(row["celex"])]["base"].append(row["base"])
+
+    numbers = [f"{c}R({i:02d})" for c in chosen for i in range(1, 6)]
+    about = """?a cdm:work_date_document ?day . ?e cdm:expression_belongs_to_work ?a ;
+        cdm:expression_uses_language ?language"""
+    for row in ask_about(numbers, about, get):
+        corrections = acts[short(row["celex"])]["corrections"]
+        item = corrections.setdefault(row["celex"], {"published": row["day"], "languages": []})
+        item["languages"].append(row["language"].rsplit("/")[-1])
+
+    possible = {c: [] for c in chosen}
+    amended = {}
+    decisions = titled("D", since, today, get)
+    for row in ask_about(sorted(c for c in decisions if "R(" not in c), amends, get):
+        amended.setdefault(row["base"], []).append(row["celex"])
+    for act in acts.values():
+        for lst in (act["in_force"], act["base"]):
+            lst.sort()
+        for correction in act["corrections"].values():
+            correction["languages"].sort()
+        for base in act["base"]:
+            for decision in sorted(amended.get(known.get(base, {}).get("decision"), [])):
+                if decisions[decision]["signed"] == act["signed"]:
+                    possible[act["celex"]].append(decision)
+
+    def text(celex: str) -> str:
+        return saved_text(data, texts, celex, get)
+
+    fresh = {n: a for n, a in acts.items() if fetch_old or n not in old}
+    for celex in list(texts) if fetch_old else []:
+        text(celex)
+    for act in fresh.values():
+        text(act["celex"])
+    for name, act in acts.items():
+        for celex, correction in act["corrections"].items():
+            if "ENG" in correction["languages"] and (fetch_old or celex not in texts):
+                text(celex)
+        if name not in fresh:
+            act |= {k: old[name][k] for k in ("decisions", "decision", "decision_how")}
+    parallel(fresh, possible, text)
+
+    gone = set(register["acts"]) - set(acts)
+    if gone:
+        raise RuntimeError(f"EUR-Lex no longer gives these acts: {sorted(gone)}")
+    register = {"checked": today.isoformat(), "acts": acts, "texts": texts}
+    write_register(data, register)
+    return register
+
+
+def verify(data: Path) -> list[str]:
+    """Re-hash every saved text. Returns the problems found."""
+    problems = []
+    for celex, sha1 in read_register(data)["texts"].items():
+        path = data / "raw" / "eurlex" / f"{celex}.html"
+        if not path.exists():
+            problems.append(f"missing: {celex}")
+        elif hashlib.sha1(path.read_bytes()).hexdigest() != sha1:
+            problems.append(f"changed: {celex}")
+    return problems
+
+
+def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("command", choices=("sync", "save", "verify"))
+    parser.add_argument("celex", nargs="*")
+    args = parser.parse_args()
+    if args.command == "save":
+        register = read_register(DATA)
+        for celex in args.celex:
+            saved_text(DATA, register["texts"], celex)
+        write_register(DATA, register)
+        return 0
+    if args.command == "verify":
+        problems = verify(DATA)
+        print("\n".join(problems) or "every saved act matches its checksum")
+        return bool(problems)
+    register = sync(DATA, datetime.now(UTC).date())
+    acts = register["acts"].values()
+    print(f"{len(acts)} acts, {len(register['texts'])} texts")
+    print(f"{sum(bool(a['decision']) for a in acts)} acts with a parallel decision")
+    print(f"{sum(len(a['corrections']) for a in acts)} corrections")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

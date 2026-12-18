@@ -1,0 +1,31 @@
+name: Report a mistake
+description: A number, date or status on the page or in the dataset looks wrong.
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Please do not paste the name of a listed person or company: a row ID or a record ID is enough.
+        This project is research, not a screening tool.
+  - type: input
+    id: act
+    attributes:
+      label: Act number
+      placeholder: "for example 2026/2281"
+    validations:
+      required: true
+  - type: input
+    id: id
+    attributes:
+      label: Row ID or record ID
+      placeholder: "a row ID from rows.csv, or a record ID such as EU.123.45"
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Link to the official source (EUR-Lex or the Commission's file)

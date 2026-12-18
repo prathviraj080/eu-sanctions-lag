@@ -1,0 +1,183 @@
+rule,act,row_id,eu_id,evidence,checked,as_of
+act date,2018/1230,,EU.4027.49,"list: published 2017-09-14, before the year of its number",no,2026-12-14
+act date,2018/1231,,EU.4460.82,"list: published 2017-09-14, before the year of its number",no,2026-12-14
+act date,2026/1812,,EU.14280.47,"list: published 2026-07-20, in force 2026-07-16; Official Journal: published 2026-07-20, in force 2026-07-21",real,2026-12-14
+act date,2026/1960,,EU.2158.77,"list: published 2026-08-20, in force 2026-08-21; Official Journal: published 2026-08-21, in force 2026-08-22",real,2026-12-14
+act date,2026/1960,,EU.2913.65,"list: published 2026-08-20, in force 2026-08-21; Official Journal: published 2026-08-21, in force 2026-08-22",no,2026-12-14
+act date,2026/1960,,EU.3724.5,"list: published 2026-08-20, in force 2026-08-21; Official Journal: published 2026-08-21, in force 2026-08-22",no,2026-12-14
+act date,2026/1960,,EU.5121.69,"list: published 2026-08-20, in force 2026-08-21; Official Journal: published 2026-08-21, in force 2026-08-22",no,2026-12-14
+act date,2026/1960,,EU.521.38,"list: published 2026-08-20, in force 2026-08-21; Official Journal: published 2026-08-21, in force 2026-08-22",real,2026-12-14
+act date,2026/1960,,EU.785.28,"list: published 2026-08-20, in force 2026-08-21; Official Journal: published 2026-08-21, in force 2026-08-22",no,2026-12-14
+act date,2026/1965,,EU.1003.87,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.1006.79,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.1014.53,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",real,2026-12-14
+act date,2026/1965,,EU.1094.61,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.2154.23,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.2167.16,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.2568.35,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.266.94,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.2796.38,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",real,2026-12-14
+act date,2026/1965,,EU.2875.36,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.3025.21,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.3092.36,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.3403.46,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.3404.11,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",real,2026-12-14
+act date,2026/1965,,EU.3415.74,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.3438.68,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.4057.52,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.4066.88,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/1965,,EU.526.43,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",real,2026-12-14
+act date,2026/1965,,EU.994.91,"list: published 2026-08-26, in force 2026-08-27; Official Journal: published 2026-08-27, in force 2026-08-28",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2122,EU.16644,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2123,EU.16645,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2124,EU.16646,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2125,EU.16647,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2126,EU.16648,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2127,EU.16649,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2128,EU.16650,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2129,EU.16651,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2130,EU.16652,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2131,EU.16653,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2132,EU.16654,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2133,EU.16742,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2134,EU.16642,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2135,EU.16643,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2136,EU.16661,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2137,EU.16662,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2138,EU.16663,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2139,EU.16664,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2140,EU.16655,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2141,EU.16656,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2142,EU.16658,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2143,EU.16659,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2144,EU.16660,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2145,EU.16657,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2146,EU.16665,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2147,EU.16666,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2148,EU.16743,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2149,EU.16668,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2150,EU.16669,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2151,EU.16670,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2152,EU.16671,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2153,EU.16672,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2154,EU.16673,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2155,EU.16674,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2156,EU.16675,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2157,EU.16676,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2158,EU.16677,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2159,EU.16678,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2160,EU.16679,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2161,EU.16680,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2162,EU.16690,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2163,EU.16691,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2164,EU.16692,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2165,EU.16693,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2166,EU.16681,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2167,EU.16745,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2168,EU.16682,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2169,EU.16683,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2170,EU.16684,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2171,EU.16685,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2172,EU.16686,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2173,EU.16687,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2174,EU.16688,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2175,EU.16689,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2176,EU.16706,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2177,EU.16708,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2178,EU.16694,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2179,EU.16695,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2180,EU.16696,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2181,EU.16697,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2182,EU.16698,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2183,EU.16699,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2184,EU.16700,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2185,EU.16701,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2186,EU.16702,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2187,EU.16703,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2188,EU.16704,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2189,EU.16705,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2190,EU.16730,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2191,EU.16791,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2192,EU.16792,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2193,EU.16793,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2194,EU.16713,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2195,EU.16717,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2196,EU.16720,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+act date,2026/2292,2026/2292 I person 2197,EU.16723,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",real,2026-12-14
+act date,2026/2292,2026/2292 I person 2198,EU.16727,"list: published 2026-06-15, in force 2026-06-15; Official Journal: published 2026-10-12, in force 2026-10-12",no,2026-12-14
+listing date,2026/1843,2026/1843 I entity 882,EU.14695.47,designation date 2026-06-09; the row's date of listing 2026-07-23,real,2026-12-14
+listing date,2026/1843,2026/1843 I entity 916,EU.14571.7,designation date 2026-06-09; the row's date of listing 2026-07-23,real,2026-12-14
+listing date,2026/1843,2026/1843 I entity 931,EU.14625.70,designation date 2026-06-09; the row's date of listing 2026-07-23,real,2026-12-14
+listing date,2026/1843,2026/1843 I entity 974,EU.14739.44,designation date 2026-06-23; the row's date of listing 2026-07-23,real,2026-12-14
+listing date,2026/1843,2026/1843 I person 2074,EU.14502.29,designation date 2026-06-09; the row's date of listing 2026-07-23,real,2026-12-14
+kind,2026/1055,2026/1055 I entity 690,EU.14436.20,a row of the section entity arrived as person on 2026-07-20; enterprise as EU.14852.95 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 775,EU.19656,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19799.89 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 776,EU.19671,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19803.92 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 777,EU.19657,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19807.88 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 778,EU.19658,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19812.62 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 779,EU.19659,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19817.57 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 780,EU.19679,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19771.62 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 781,EU.19660,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19826.27 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 782,EU.19661,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19774.59 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 783,EU.19670,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19775.58 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 784,EU.19662,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19776.57 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 785,EU.19663,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19779.54 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 786,EU.19680,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19800.95 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 787,EU.19664,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19783.29 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 788,EU.19665,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19784.28 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 789,EU.19666,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19802.93 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 790,EU.19667,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19804.91 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 791,EU.19668,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19811.63 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 792,EU.19669,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19814.60 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 793,EU.19649,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19815.59 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 794,EU.19652,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19818.56 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 795,EU.19653,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19819.55 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 796,EU.19654,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19821.32 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 797,EU.19675,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19816.58 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 798,EU.19676,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19772.61 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 799,EU.19655,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19798.90 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 800,EU.19677,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19790.1 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 801,EU.19678,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19810.64 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 802,EU.19630,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19824.29 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 803,EU.19631,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19809.86 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 804,EU.19632,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19795.93 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 805,EU.19633,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19778.55 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 806,EU.19672,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19788.24 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 807,EU.19634,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19791.0 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 808,EU.19635,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19792.96 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 809,EU.19636,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19780.32 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 810,EU.19637,"a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19773.60, enterprise as EU.19825.28 now",real,2026-12-14
+kind,2026/1361,2026/1361 I entity 811,EU.19673,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19796.92 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 812,EU.19638,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19793.95 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 813,EU.19639,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19822.31 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 814,EU.19640,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19801.94 now,real,2026-12-14
+kind,2026/1361,2026/1361 I entity 815,EU.19641,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19808.87 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 816,EU.19674,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19781.31 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 817,EU.19642,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19823.30 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 818,EU.19643,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19813.61 now,no,2026-12-14
+kind,2026/1361,2026/1361 I entity 819,EU.19644,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19805.90 now,no,2026-12-14
+kind,2026/2568,2026/2568 I entity 4,EU.19700,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19782.30 now,real,2026-12-14
+kind,2026/2569,2026/2569 I entity 46,EU.17649,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19770.63 now,no,2026-12-14
+kind,2026/2569,2026/2569 I entity 47,EU.17650,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19769.85 now,no,2026-12-14
+kind,2026/2569,2026/2569 I entity 48,EU.17651,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19785.27 now,real,2026-12-14
+kind,2026/2569,2026/2569 I entity 49,EU.17652,a row of the section entity arrived as person on 2026-12-07; enterprise as EU.19797.91 now,real,2026-12-14
+duplicate,2017/993,,EU.3786.38,"may be the same party as EU.4086.90: 0 shared long numbers, 1 equal names, 1 equal birth dates",real,2026-12-14
+duplicate,2023/1765,,EU.269.0,"may be the same party as EU.7659.86: 0 shared long numbers, 3 equal names, 1 equal birth dates",real,2026-12-14
+duplicate,2023/2875,,EU.10937.15,"may be the same party as EU.3750.51: 0 shared long numbers, 1 equal names, 1 equal birth dates",real,2026-12-14
+duplicate,2023/571,,EU.7646.23,"may be the same party as EU.9238.89: 0 shared long numbers, 2 equal names, 1 equal birth dates",real,2026-12-14
+duplicate,2025/2035,2026/509 I entity 713,EU.13762.67,"may be the same party as EU.14016.46: 2 shared long numbers, 1 equal names, 0 equal birth dates",real,2026-12-14
+duplicate,2026/1361,2026/1361 I entity 810,EU.19773.60,"may be the same party as EU.19825.28: 2 shared long numbers, 3 equal names, 0 equal birth dates",real,2026-12-14
+duplicate,2026/1779,2026/1779 I person 2105,EU.14893.67,"may be the same party as EU.17659: 1 shared long numbers, 2 equal names, 1 equal birth dates",real,2026-12-14
+duplicate,2026/2184,2026/2184 I entity 998,EU.14964.71,"may be the same party as EU.14972.42: 2 shared long numbers, 3 equal names, 0 equal birth dates",real,2026-12-14
+reference,2005/611,,EU.1168.77,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.1516.2,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.1549.94,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.2726.31,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.2813.3,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.307.15,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.3090.9,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.3093.1,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.3311.55,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.3414.12,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2005/611,,EU.5021.60,"cited as 2005/611, its link names 2025/611",real,2026-12-14
+reference,2024/2055,,EU.12192.29,"cited as 2024/2055 or 2055/2024, its link names 2025/1578",real,2026-12-14

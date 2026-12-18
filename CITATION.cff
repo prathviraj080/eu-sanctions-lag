@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below. It is research data, not a screening tool."
+title: "Delay of new EU sanctions in the consolidated list"
+type: dataset
+version: "2026-12-14"
+date-released: "2026-12-14"
+license: CC-BY-4.0
+url: "https://prathviraj080.github.io/eu-sanctions-lag/"
+repository-code: "https://github.com/prathviraj080/eu-sanctions-lag"
+abstract: "How long a new EU sanction takes to reach the consolidated list, act by act, and what arrives
+  different. Numbers, dates, record IDs and fixed words only."
+authors:
+  - name: "sanctions-lag project"
+references:
+  - type: data
+    title: "Consolidated list of persons, groups and entities subject to EU financial sanctions"
+    authors:
+      - name: "European Commission"
+    notes: "Reused under CC BY 4.0, decision 2011/833/EU. All numbers here are ours."
+  - type: data
+    title: "EUR-Lex: acts of the Official Journal of the European Union"
+    authors:
+      - name: "Publications Office of the European Union"
+  - type: data
+    title: "OpenSanctions: archive of the Commission's file before 12 December 2026"
+    authors:
+      - name: "OpenSanctions"
+keywords:
+  - sanctions
+  - European Union
+  - consolidated list
+  - data quality

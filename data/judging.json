@@ -1,0 +1,1153 @@
+{
+ "answers": {
+  "judge-a": {
+   "p001": false,
+   "p002": false,
+   "p003": false,
+   "p004": false,
+   "p005": true,
+   "p006": false,
+   "p007": false,
+   "p008": false,
+   "p009": false,
+   "p010": true,
+   "p011": true,
+   "p012": null,
+   "p013": true,
+   "p014": false,
+   "p015": false,
+   "p016": false,
+   "p017": false,
+   "p018": false,
+   "p019": false,
+   "p020": false,
+   "p021": false,
+   "p022": false,
+   "p023": false,
+   "p024": false,
+   "p025": false,
+   "p026": true,
+   "p027": false,
+   "p028": false,
+   "p029": false,
+   "p030": false,
+   "p031": true,
+   "p032": false,
+   "p033": true,
+   "p034": true,
+   "p035": false,
+   "p036": false,
+   "p037": false,
+   "p038": false,
+   "p039": false,
+   "p040": false,
+   "p041": false,
+   "p042": false,
+   "p043": false,
+   "p044": true,
+   "p045": true,
+   "p046": false,
+   "p047": false,
+   "p048": false,
+   "p049": true,
+   "p050": false,
+   "p051": false,
+   "p052": false,
+   "p053": false,
+   "p054": true,
+   "p055": true,
+   "p056": true,
+   "p057": false,
+   "p058": false,
+   "p059": false,
+   "p060": false,
+   "p061": true,
+   "p062": false,
+   "p063": null,
+   "p064": false,
+   "p065": false,
+   "p066": false,
+   "p067": true,
+   "p068": true,
+   "p069": false,
+   "p070": false,
+   "p071": false,
+   "p072": false,
+   "p073": false,
+   "p074": true,
+   "p075": false,
+   "p076": false,
+   "p077": false,
+   "p078": true,
+   "p079": false,
+   "p080": false,
+   "p081": false,
+   "p082": true,
+   "p083": false,
+   "p084": true,
+   "p085": false,
+   "p086": false,
+   "p087": true,
+   "p088": false,
+   "p089": false,
+   "p090": true,
+   "p091": false,
+   "p092": false,
+   "p093": false,
+   "p094": true,
+   "p095": true,
+   "p096": false,
+   "p097": false,
+   "p098": false,
+   "p099": true,
+   "p100": false
+  },
+  "judge-b": {
+   "p001": false,
+   "p002": false,
+   "p003": false,
+   "p004": false,
+   "p005": true,
+   "p006": false,
+   "p007": false,
+   "p008": false,
+   "p009": false,
+   "p010": true,
+   "p011": true,
+   "p012": false,
+   "p013": true,
+   "p014": false,
+   "p015": false,
+   "p016": false,
+   "p017": false,
+   "p018": false,
+   "p019": false,
+   "p020": false,
+   "p021": false,
+   "p022": false,
+   "p023": null,
+   "p024": false,
+   "p025": false,
+   "p026": true,
+   "p027": false,
+   "p028": false,
+   "p029": false,
+   "p030": false,
+   "p031": true,
+   "p032": false,
+   "p033": true,
+   "p034": true,
+   "p035": false,
+   "p036": false,
+   "p037": false,
+   "p038": false,
+   "p039": false,
+   "p040": false,
+   "p041": false,
+   "p042": false,
+   "p043": false,
+   "p044": true,
+   "p045": true,
+   "p046": false,
+   "p047": false,
+   "p048": false,
+   "p049": true,
+   "p050": false,
+   "p051": false,
+   "p052": false,
+   "p053": false,
+   "p054": true,
+   "p055": true,
+   "p056": true,
+   "p057": false,
+   "p058": false,
+   "p059": false,
+   "p060": false,
+   "p061": true,
+   "p062": false,
+   "p063": false,
+   "p064": false,
+   "p065": false,
+   "p066": false,
+   "p067": true,
+   "p068": true,
+   "p069": false,
+   "p070": false,
+   "p071": false,
+   "p072": false,
+   "p073": false,
+   "p074": true,
+   "p075": false,
+   "p076": false,
+   "p077": false,
+   "p078": true,
+   "p079": false,
+   "p080": false,
+   "p081": false,
+   "p082": true,
+   "p083": false,
+   "p084": true,
+   "p085": false,
+   "p086": false,
+   "p087": true,
+   "p088": false,
+   "p089": false,
+   "p090": true,
+   "p091": false,
+   "p092": false,
+   "p093": false,
+   "p094": true,
+   "p095": true,
+   "p096": false,
+   "p097": false,
+   "p098": false,
+   "p099": true,
+   "p100": false
+  }
+ },
+ "cut_off": 0.8,
+ "newest_version": "29018ff85e6ea22bc229ce1f46bc95d4738005c3",
+ "pairs": [
+  {
+   "content_id": "56abfbe30242cee8",
+   "eu_id": "EU.9732.43",
+   "pair": "p001",
+   "row_id": "2026/2281 I entity 1460",
+   "score": 0.811,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "06ae805571d71a35",
+   "eu_id": "EU.14494.30",
+   "pair": "p002",
+   "row_id": "2026/1843 I entity 910",
+   "score": 0.275,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "4b1eb48f2965d8c1",
+   "eu_id": "EU.9881.92",
+   "pair": "p003",
+   "row_id": "2026/2281 I entity 1717",
+   "score": 0.675,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "48e16780cec1659d",
+   "eu_id": "EU.12603.61",
+   "pair": "p004",
+   "row_id": "2026/509 I entity 713",
+   "score": 0.905,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "c02f79c5ec2332d6",
+   "eu_id": "EU.14813.24",
+   "pair": "p005",
+   "row_id": "2026/1843 I entity 965",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "4c3b6cb53721052d",
+   "eu_id": "EU.14521.65",
+   "pair": "p006",
+   "row_id": "2026/1843 I entity 878",
+   "score": 0.803,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "5eb50cf8db49fa1d",
+   "eu_id": "EU.9199.87",
+   "pair": "p007",
+   "row_id": "2026/1225 III person 25",
+   "score": 0.682,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "22802fac972f986a",
+   "eu_id": "EU.14455.56",
+   "pair": "p008",
+   "row_id": "2026/2281 I person 2330",
+   "score": 0.636,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "497cb3329c3218d9",
+   "eu_id": "EU.11369.48",
+   "pair": "p009",
+   "row_id": "2026/2281 I entity 1345",
+   "score": 0.815,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "4268551f9e201898",
+   "eu_id": "EU.15010.40",
+   "pair": "p010",
+   "row_id": "2026/1708 IV person 98",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "same name, other birth date"
+  },
+  {
+   "content_id": "8d077128ed7623b2",
+   "eu_id": "EU.14527.59",
+   "pair": "p011",
+   "row_id": "2026/1843 I entity 871",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "0d4a21dc5d5ca06e",
+   "eu_id": "EU.14457.54",
+   "pair": "p012",
+   "row_id": "2026/1843 I person 2062",
+   "score": 0.561,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "6ea6c815ccf6f53f",
+   "eu_id": "EU.19655",
+   "pair": "p013",
+   "row_id": "2026/1361 I entity 799",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "e473403601bc8d95",
+   "eu_id": "EU.14057.18",
+   "pair": "p014",
+   "row_id": "2026/509 I entity 714",
+   "score": 0.411,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "d5759d9964908881",
+   "eu_id": "EU.11452.95",
+   "pair": "p015",
+   "row_id": "2026/2281 I entity 1326",
+   "score": 0.838,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "9af53a8eec4a94bf",
+   "eu_id": "EU.10910.84",
+   "pair": "p016",
+   "row_id": "2026/2281 I person 2908",
+   "score": 0.56,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "a66ad66c4606263c",
+   "eu_id": "EU.8358.48",
+   "pair": "p017",
+   "row_id": "2026/2281 I person 2483",
+   "score": 0.8,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "018e246bbf07c5c1",
+   "eu_id": "EU.12957.26",
+   "pair": "p018",
+   "row_id": "2026/1851 I person 281",
+   "score": 0.8,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "43182682484a0244",
+   "eu_id": "EU.19667",
+   "pair": "p019",
+   "row_id": "2026/1361 I entity 776",
+   "score": 0.889,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "2a7191e1a7cc05c2",
+   "eu_id": "EU.7936.81",
+   "pair": "p020",
+   "row_id": "2026/2281 I person 2594",
+   "score": 0.807,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "54a77c843eeae7aa",
+   "eu_id": "EU.11378.18",
+   "pair": "p021",
+   "row_id": "2026/1361 I entity 808",
+   "score": 0.835,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "4e924507487c3924",
+   "eu_id": "EU.11675.48",
+   "pair": "p022",
+   "row_id": "2026/2281 I entity 1311",
+   "score": 0.56,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "98d96b3dd18ae009",
+   "eu_id": "EU.13086.35",
+   "pair": "p023",
+   "row_id": "2026/2281 I entity 1731",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "c85cc5248fed2547",
+   "eu_id": "EU.7037.96",
+   "pair": "p024",
+   "row_id": "2026/2281 I person 2889",
+   "score": 0.556,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "c15e9f9154eb4762",
+   "eu_id": "EU.14373.84",
+   "pair": "p025",
+   "row_id": "2026/509 I entity 710",
+   "score": 0.411,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "8d94120bfb0cb421",
+   "eu_id": "EU.14124.26",
+   "pair": "p026",
+   "row_id": "2026/509 I entity 752",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "700cd5e778fda794",
+   "eu_id": "EU.4668.92",
+   "pair": "p027",
+   "row_id": "2026/2281 I entity 1582",
+   "score": 0.53,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "ec69c3f3cf4ddeb6",
+   "eu_id": "EU.7234.20",
+   "pair": "p028",
+   "row_id": "2026/2281 I person 2742",
+   "score": 0.669,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "20a388925d205961",
+   "eu_id": "EU.19660",
+   "pair": "p029",
+   "row_id": "2026/1361 I entity 782",
+   "score": 0.821,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "8b980758b1ecf75c",
+   "eu_id": "EU.10376.32",
+   "pair": "p030",
+   "row_id": "2026/2281 I entity 1788",
+   "score": 0.635,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "b6a0c9a86f424f61",
+   "eu_id": "EU.14013.49",
+   "pair": "p031",
+   "row_id": "2026/509 I entity 731",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "49366ce95ebdb18c",
+   "eu_id": "EU.13078.64",
+   "pair": "p032",
+   "row_id": "2026/509 I entity 720",
+   "score": 0.77,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "0c4ed7bcf882f555",
+   "eu_id": "EU.17627.32",
+   "pair": "p033",
+   "row_id": "2026/1843 I entity 981",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "84c28dcb32eb0143",
+   "eu_id": "EU.14615.4",
+   "pair": "p034",
+   "row_id": "2026/1843 I person 2094",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "25520ef71a480e2d",
+   "eu_id": "EU.14464.26",
+   "pair": "p035",
+   "row_id": "2026/2574 I entity 1858",
+   "score": 0.808,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "1ab86fe60d08437f",
+   "eu_id": "EU.3039.76",
+   "pair": "p036",
+   "row_id": "2026/2281 I person 2447",
+   "score": 0.833,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "f2b8eb7c1db7f120",
+   "eu_id": "EU.7559.77",
+   "pair": "p037",
+   "row_id": "2026/1055 I person 2035",
+   "score": 0.313,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "5e5134cb60c7a4d3",
+   "eu_id": "EU.14095.90",
+   "pair": "p038",
+   "row_id": "2026/2281 I person 2845",
+   "score": 0.563,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "5d7c8add994b89c8",
+   "eu_id": "EU.13763.66",
+   "pair": "p039",
+   "row_id": "2026/2281 I entity 1260",
+   "score": 0.807,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "8d94120bfb0cb421",
+   "eu_id": "EU.14124.26",
+   "pair": "p040",
+   "row_id": "2026/509 I entity 750",
+   "score": 0.919,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "3a11282808774102",
+   "eu_id": "EU.10970.92",
+   "pair": "p041",
+   "row_id": "2026/2281 I entity 1675",
+   "score": 0.55,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "2618daf0f4e5020c",
+   "eu_id": "EU.13398.29",
+   "pair": "p042",
+   "row_id": "2026/1361 I entity 781",
+   "score": 0.815,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "1aa4817d8dbfbc9a",
+   "eu_id": "EU.11385.87",
+   "pair": "p043",
+   "row_id": "2026/2281 I entity 1365",
+   "score": 0.87,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "5fbe5f737aeddc97",
+   "eu_id": "EU.15008.63",
+   "pair": "p044",
+   "row_id": "2026/1708 IV person 96",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "same name, other birth date"
+  },
+  {
+   "content_id": "dd5ae452611ba75f",
+   "eu_id": "EU.14482.63",
+   "pair": "p045",
+   "row_id": "2026/1843 I entity 835",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "0f07deb003c9954b",
+   "eu_id": "EU.14028.13",
+   "pair": "p046",
+   "row_id": "2026/509 I entity 748",
+   "score": 0.8,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "286f4e03059239be",
+   "eu_id": "EU.14965.70",
+   "pair": "p047",
+   "row_id": "2026/2574 I entity 1944",
+   "score": 0.655,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "1a4f5fb35b4c9dd3",
+   "eu_id": "EU.7383.69",
+   "pair": "p048",
+   "row_id": "2026/2281 I person 2656",
+   "score": 0.8,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "19f167d2d7c7f103",
+   "eu_id": "EU.14570.8",
+   "pair": "p049",
+   "row_id": "2026/1843 I entity 915",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "4b0153c4f244f6e4",
+   "eu_id": "EU.10375.33",
+   "pair": "p050",
+   "row_id": "2026/2281 I entity 1677",
+   "score": 0.721,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "c60d1ef7e494311a",
+   "eu_id": "EU.11004.18",
+   "pair": "p051",
+   "row_id": "2026/2281 I entity 1707",
+   "score": 0.768,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "1c22ea695024caba",
+   "eu_id": "EU.7057.34",
+   "pair": "p052",
+   "row_id": "2026/2281 I person 2936",
+   "score": 0.644,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "76caa83a4eedf7c4",
+   "eu_id": "EU.14565.34",
+   "pair": "p053",
+   "row_id": "2026/1843 I person 2067",
+   "score": 0.304,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "f0caf2824f17121a",
+   "eu_id": "EU.19657",
+   "pair": "p054",
+   "row_id": "2026/1361 I entity 777",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "39fc9d8307b0c6bb",
+   "eu_id": "EU.16699",
+   "pair": "p055",
+   "row_id": "2026/2292 I person 2183",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "26d3ae7389ed6dc8",
+   "eu_id": "EU.14333.14",
+   "pair": "p056",
+   "row_id": "2026/509 I entity 718",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "d193faa6f2362a23",
+   "eu_id": "EU.7054.37",
+   "pair": "p057",
+   "row_id": "2026/2281 I person 2283",
+   "score": 0.81,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "c20c726f2bcedfb3",
+   "eu_id": "EU.19774.59",
+   "pair": "p058",
+   "row_id": "2026/1361 I entity 793",
+   "score": 0.806,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "208f82a837498a5b",
+   "eu_id": "EU.11024.53",
+   "pair": "p059",
+   "row_id": "2026/2281 I entity 1321",
+   "score": 0.811,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "1d2e2c1974f9d609",
+   "eu_id": "EU.10269.51",
+   "pair": "p060",
+   "row_id": "2026/2281 I person 2406",
+   "score": 0.714,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "596ee83cb2977893",
+   "eu_id": "EU.15011.39",
+   "pair": "p061",
+   "row_id": "2026/1708 IV entity 3",
+   "score": 0.0,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "3e5b39c2137d7637",
+   "eu_id": "EU.10263.57",
+   "pair": "p062",
+   "row_id": "2026/1843 I person 2083",
+   "score": 0.815,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "f8a2c71d30440a82",
+   "eu_id": "EU.14458.53",
+   "pair": "p063",
+   "row_id": "2026/1843 I person 2061",
+   "score": 0.561,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "b46ac82920afc507",
+   "eu_id": "EU.7145.76",
+   "pair": "p064",
+   "row_id": "2026/2281 I person 2628",
+   "score": 0.698,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "de2c20c62e9e5858",
+   "eu_id": "EU.19815.59",
+   "pair": "p065",
+   "row_id": "2026/1361 I entity 782",
+   "score": 0.821,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "b9baeb60abb82819",
+   "eu_id": "EU.14062.89",
+   "pair": "p066",
+   "row_id": "2026/509 I entity 740",
+   "score": 0.8,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "d556697af148be97",
+   "eu_id": "EU.19668",
+   "pair": "p067",
+   "row_id": "2026/1361 I entity 791",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "3b8e8f4def468dd9",
+   "eu_id": "EU.19798.90",
+   "pair": "p068",
+   "row_id": "2026/1361 I entity 799",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "a1e8b0ba2d59fe8b",
+   "eu_id": "EU.14017.45",
+   "pair": "p069",
+   "row_id": "2026/509 I entity 710",
+   "score": 0.411,
+   "step": "number",
+   "stratum": "number"
+  },
+  {
+   "content_id": "ac5fc37a4536b784",
+   "eu_id": "EU.14636.38",
+   "pair": "p070",
+   "row_id": "2026/509 I entity 730",
+   "score": 0.856,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "c60d1ef7e494311a",
+   "eu_id": "EU.11004.18",
+   "pair": "p071",
+   "row_id": "2026/2281 I entity 1461",
+   "score": 0.701,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "b3393f19a3eddba3",
+   "eu_id": "EU.7616.19",
+   "pair": "p072",
+   "row_id": "2026/2281 I person 2751",
+   "score": 0.8,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "40894e9268884a57",
+   "eu_id": "EU.14634.40",
+   "pair": "p073",
+   "row_id": "2026/1843 I entity 941",
+   "score": 0.842,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "d89e240463fe8f46",
+   "eu_id": "EU.19677",
+   "pair": "p074",
+   "row_id": "2026/1361 I entity 800",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "f41544a76826e557",
+   "eu_id": "EU.14772.24",
+   "pair": "p075",
+   "row_id": "2026/2281 I person 2656",
+   "score": 0.81,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "5d7c8add994b89c8",
+   "eu_id": "EU.13763.66",
+   "pair": "p076",
+   "row_id": "2026/2281 I entity 1011",
+   "score": 0.857,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "15ff2ba2cf0c54e0",
+   "eu_id": "EU.13826.2",
+   "pair": "p077",
+   "row_id": "2026/2184 I entity 996",
+   "score": 0.622,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "7abc3fe1d6b90d49",
+   "eu_id": "EU.14737.46",
+   "pair": "p078",
+   "row_id": "2026/1843 I person 2103",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "c66bfd378e19a8dc",
+   "eu_id": "EU.10373.35",
+   "pair": "p079",
+   "row_id": "2026/2281 I entity 1789",
+   "score": 0.743,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "cbba22bef09749cd",
+   "eu_id": "EU.14061.90",
+   "pair": "p080",
+   "row_id": "2026/509 I entity 738",
+   "score": 0.816,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "943d1ddce81f7c56",
+   "eu_id": "EU.7728.92",
+   "pair": "p081",
+   "row_id": "2026/2281 I person 2381",
+   "score": 0.844,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "20a388925d205961",
+   "eu_id": "EU.19660",
+   "pair": "p082",
+   "row_id": "2026/1361 I entity 781",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "92051e6acf5ed11c",
+   "eu_id": "EU.9343.72",
+   "pair": "p083",
+   "row_id": "2026/2281 I person 2838",
+   "score": 0.562,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "110568bfeec083bd",
+   "eu_id": "EU.14080.29",
+   "pair": "p084",
+   "row_id": "2026/509 I entity 763",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "2b88869ac924b533",
+   "eu_id": "EU.13043.65",
+   "pair": "p085",
+   "row_id": "2026/2281 I person 2627",
+   "score": 0.833,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "6bcbc6b4ec16441d",
+   "eu_id": "EU.13097.3",
+   "pair": "p086",
+   "row_id": "2026/2281 I entity 1713",
+   "score": 0.817,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "3c12a19cdc53e7c4",
+   "eu_id": "EU.14484.61",
+   "pair": "p087",
+   "row_id": "2026/1843 I entity 837",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "b6ae747cbcde4e6c",
+   "eu_id": "EU.7624.87",
+   "pair": "p088",
+   "row_id": "2026/2281 I person 2478",
+   "score": 0.784,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "14bd9801601766fc",
+   "eu_id": "EU.17623.36",
+   "pair": "p089",
+   "row_id": "2026/2281 I entity 1288",
+   "score": 0.841,
+   "step": null,
+   "stratum": "alike, unconfirmed"
+  },
+  {
+   "content_id": "328a45477ad02da7",
+   "eu_id": "EU.14972.42",
+   "pair": "p090",
+   "row_id": "2026/2184 I entity 998",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "cd4bf8ba27916731",
+   "eu_id": "EU.14656.73",
+   "pair": "p091",
+   "row_id": "2026/1843 I person 2080",
+   "score": 0.833,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "33bd6474245f8003",
+   "eu_id": "EU.13767.62",
+   "pair": "p092",
+   "row_id": "2026/2281 I entity 1304",
+   "score": 0.672,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "fa9f7ad75f1891ee",
+   "eu_id": "EU.16651",
+   "pair": "p093",
+   "row_id": "2026/2281 I person 2236",
+   "score": 0.674,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "2b32b81dc59f9e14",
+   "eu_id": "EU.14463.27",
+   "pair": "p094",
+   "row_id": "2026/1843 I entity 820",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "a1e8b0ba2d59fe8b",
+   "eu_id": "EU.14017.45",
+   "pair": "p095",
+   "row_id": "2026/509 I entity 714",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  },
+  {
+   "content_id": "fb953879718fe04e",
+   "eu_id": "EU.7613.22",
+   "pair": "p096",
+   "row_id": "2026/2281 I person 2828",
+   "score": 0.569,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "content_id": "962d4f013232bb88",
+   "eu_id": "EU.7273.91",
+   "pair": "p097",
+   "row_id": "2026/2281 I person 2890",
+   "score": 0.656,
+   "step": null,
+   "stratum": "below the cut-off"
+  },
+  {
+   "content_id": "54d464cc30823d8f",
+   "eu_id": "EU.14503.28",
+   "pair": "p098",
+   "row_id": "2026/1843 I entity 985",
+   "score": 0.871,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "content_id": "4b339a1b3baf46eb",
+   "eu_id": "EU.14035.82",
+   "pair": "p099",
+   "row_id": "2026/509 I person 2008",
+   "score": 1.0,
+   "step": "exact",
+   "stratum": "exact"
+  },
+  {
+   "content_id": "fd6a042ce90ff424",
+   "eu_id": "EU.17660",
+   "pair": "p100",
+   "row_id": "2026/1779 I entity 991",
+   "score": 1.0,
+   "step": "normalised",
+   "stratum": "normalised"
+  }
+ ],
+ "seed": 20261216,
+ "sha256": {
+  "instructions.md": "59f6092ebb90191dda3195a54bc16549258bea070ea70c45e283a7a6cb9d68ea",
+  "judge-a.jsonl": "0055dd90a835d4d30d73a89056e86e103be81c6ef67f9645e88906469140ecdc",
+  "judge-b.jsonl": "f4552b4e14d00f056ab1acbe2399c483342a39e1ee8b5a3245d47b9c8f4256ed",
+  "pairs.jsonl": "89fec7245b828839c17327ca058bfca0b036db8e3b34252e8638b2f04fbd3825"
+ },
+ "strata": {
+  "alike, unconfirmed": {
+   "drawn": 25,
+   "universe": 1206
+  },
+  "below the cut-off": {
+   "drawn": 15,
+   "universe": 8720
+  },
+  "exact": {
+   "drawn": 12,
+   "universe": 562
+  },
+  "far": {
+   "drawn": 13,
+   "universe": 18700
+  },
+  "normalised": {
+   "drawn": 13,
+   "universe": 104
+  },
+  "number": {
+   "drawn": 8,
+   "universe": 8
+  },
+  "same name, other birth date": {
+   "drawn": 2,
+   "universe": 2
+  },
+  "similar": {
+   "drawn": 12,
+   "universe": 106
+  }
+ }
+}

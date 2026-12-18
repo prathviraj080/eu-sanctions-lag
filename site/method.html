@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Method</title>
+<link rel="stylesheet" href="style.css">
+<link rel="alternate" type="application/atom+xml" title="New and stalled acts" href="feed.xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header><nav aria-label="Site"><a href="index.html">Overview</a> <a href="method.html">Method</a> <a href="method.html#check">Data</a> <a href="dataset/index.html">Dataset</a> <a href="feed.xml">Feed</a> <a href="corrections.html">Corrections</a></nav></header>
+<main id="main">
+<h1>Method: what this shows, and what it doesn't</h1>
+<section aria-labelledby="proves"><h2 id="proves">What it shows</h2>
+<ul>
+<li><strong>Published</strong> is the day an act appeared in the Official Journal. Its annex rows,
+read from the official text on EUR-Lex, are the listings we wait for. Rows that only change or delete
+an entry, and annexes that don't feed the list, are left out.</li>
+<li><strong>Arrived</strong> is the first saved version of the EU's consolidated list with a record of
+the act's programme that cites the act or its parallel decision, or else carries its date, and that
+matches the row's name or long numbers. One record answers one row.</li>
+<li><strong>Days</strong> run from publication to the version where the last awaited listing was
+first seen. A list version is counted from the day it was in use; no day without a saved version
+falls between two different versions, so the days are exact.</li>
+<li>An act is <strong>complete</strong>, <strong>part arrived</strong> or <strong>not arrived</strong>.
+The answer on the front page counts EU acts at least 30 days old;
+acts that repeat UN listings are counted apart. Open acts are <strong>stalled</strong> from
+180 days. Both limits are our choice, so every act is shown with its
+own days.</li>
+<li>The counts are compared with the numbers in the acts' own recitals. For the October gap, 20
+rows drawn at random were also checked one by one against the official list.</li>
+</ul></section>
+<section aria-labelledby="not"><h2 id="not">What it doesn't show</h2>
+<ul>
+<li><strong>Why</strong> a listing is late or missing. "Not arrived" and "unexplained" describe the
+public list only. We don't call a gap an error of the EU.</li>
+<li>Whether banks get the names another way, for example from a supplier or a list behind a login.</li>
+<li>What happens between two saved versions, or after the last day checked (as of 14 December 2026).</li>
+<li>Whether a name is sanctioned. This is a measurement, not a screening tool: it never shows
+names, and it can't be used to check a person or a company.</li>
+<li>Matching is checked on 100 pairs judged by AI, not checked by a person. A spelling that shares
+no rarer word, number or birth date with its row would be missed.</li>
+</ul></section>
+<section aria-labelledby="check"><h2 id="check">How to check it</h2>
+<ul>
+<li>Every act page links to the official text on EUR-Lex. Count its annex rows and compare.</li>
+<li>Every number here is in the files <a href="data/summary.json">summary.json</a>,
+<a href="data/acts.json">acts.json</a> and <a href="data/versions.json">versions.json</a>, which hold
+only numbers, dates, act numbers, record IDs and fixed words.</li>
+<li>From 12 December 2026 the consolidated list is the Commission's own file, saved with its
+checksum. The 19 versions before that are the Commission's files as OpenSanctions archived them; 8 of
+the 19 are confirmed byte-identical to copies from the Internet Archive or the Commission, and the
+other 11 rest on OpenSanctions' copies alone. A quality hit or an
+arrival names a record ID, so it can be found in the official file. A record ID that is no longer in
+the newest file is in the saved file of the version where it stood; the act pages say which.</li>
+<li>The code rebuilds everything from the saved files: <code>make db</code>, <code>make arrivals</code>,
+<code>make quality</code>, then <code>make page</code>.</li>
+</ul></section>
+</main>
+<footer><p>This is a measurement, not a screening tool. It shows counts, record IDs and links to the official text, never names. Don't use it to check a person or a company. Data as of 14 December 2026.</p><p>Sources: the European Commission's consolidated list of persons, groups and entities subject to EU financial sanctions (reused under CC BY 4.0, decision 2011/833/EU), EUR-Lex (the acts of the Official Journal), and OpenSanctions, which archived the Commission's file before 12 December 2026. All numbers are ours.</p></footer>
+</body>
+</html>

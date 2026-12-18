@@ -1,0 +1,218 @@
+{
+ "answers": {
+  "judge-a": {
+   "t001": true,
+   "t002": false,
+   "t003": false,
+   "t004": false,
+   "t005": true,
+   "t006": false,
+   "t007": false,
+   "t008": false,
+   "t009": false,
+   "t010": false,
+   "t011": false,
+   "t012": false,
+   "t013": false,
+   "t014": false,
+   "t015": true
+  },
+  "judge-b": {
+   "t001": true,
+   "t002": false,
+   "t003": false,
+   "t004": false,
+   "t005": true,
+   "t006": false,
+   "t007": false,
+   "t008": false,
+   "t009": false,
+   "t010": false,
+   "t011": false,
+   "t012": false,
+   "t013": false,
+   "t014": false,
+   "t015": true
+  }
+ },
+ "cut_off": 0.8,
+ "newest_version": "29018ff85e6ea22bc229ce1f46bc95d4738005c3",
+ "pairs": [
+  {
+   "births": 1,
+   "content_id": "580d15608587dd20",
+   "eu_id": "EU.14253.40",
+   "numbers": 0,
+   "pair": "t001",
+   "row_id": "2026/819 I person p1",
+   "score": 0.993,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "births": 1,
+   "content_id": "743a9427f98c9ba9",
+   "eu_id": "EU.2913.65",
+   "numbers": 0,
+   "pair": "t002",
+   "row_id": "2026/819 I person p2",
+   "score": 0.648,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "674dd169f6fc0c2d",
+   "eu_id": "EU.9281.38",
+   "numbers": 0,
+   "pair": "t003",
+   "row_id": "2026/1843 I person 2099",
+   "score": 0.439,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "5da1bda6ee280232",
+   "eu_id": "EU.3538.33",
+   "numbers": 0,
+   "pair": "t004",
+   "row_id": "2026/509 I person 1989",
+   "score": 0.445,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 0,
+   "content_id": "31aa01706838efd7",
+   "eu_id": "EU.13762.67",
+   "numbers": 2,
+   "pair": "t005",
+   "row_id": "2026/509 I entity 713",
+   "score": 0.98,
+   "step": "similar",
+   "stratum": "similar"
+  },
+  {
+   "births": 1,
+   "content_id": "0a11b463b78fb6f9",
+   "eu_id": "EU.14073.57",
+   "numbers": 0,
+   "pair": "t006",
+   "row_id": "2026/509 I person 1998",
+   "score": 0.396,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "7ab6f15f177b4f56",
+   "eu_id": "EU.12642.35",
+   "numbers": 0,
+   "pair": "t007",
+   "row_id": "2026/509 I person 2007",
+   "score": 0.493,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "a091303024b8bf66",
+   "eu_id": "EU.7211.85",
+   "numbers": 0,
+   "pair": "t008",
+   "row_id": "2026/1843 I person 2086",
+   "score": 0.544,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "92a06a39fc42ef4a",
+   "eu_id": "EU.9691.43",
+   "numbers": 0,
+   "pair": "t009",
+   "row_id": "2026/509 I person 2003",
+   "score": 0.356,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "da8ef86e2fb4a339",
+   "eu_id": "EU.9419.71",
+   "numbers": 0,
+   "pair": "t010",
+   "row_id": "2026/1843 I person 2102",
+   "score": 0.429,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "d792604f8463a872",
+   "eu_id": "EU.11274.13",
+   "numbers": 0,
+   "pair": "t011",
+   "row_id": "2026/1779 I person 2105",
+   "score": 0.428,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "8e7512defe60ea0a",
+   "eu_id": "EU.7298.24",
+   "numbers": 0,
+   "pair": "t012",
+   "row_id": "2026/2574 I person 2956",
+   "score": 0.367,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "12740c519dc8c4fc",
+   "eu_id": "EU.7980.29",
+   "numbers": 0,
+   "pair": "t013",
+   "row_id": "2026/2292 I person 2150",
+   "score": 0.467,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 1,
+   "content_id": "433f81bc54601e88",
+   "eu_id": "EU.14044.52",
+   "numbers": 0,
+   "pair": "t014",
+   "row_id": "2026/509 I person 1995",
+   "score": 0.365,
+   "step": null,
+   "stratum": "far"
+  },
+  {
+   "births": 0,
+   "content_id": "e6f73a0a96bd6a4c",
+   "eu_id": "EU.14536.29",
+   "numbers": 1,
+   "pair": "t015",
+   "row_id": "2026/1843 I entity 844",
+   "score": 0.909,
+   "step": "similar",
+   "stratum": "similar"
+  }
+ ],
+ "seed": 20261217,
+ "sha256": {
+  "instructions.md": "ba459cd6dec5709773fbf667d4ead0ef89b82bb792fd983f33fdd4ed50e9bc88",
+  "judge-a.jsonl": "2ea56fbc1247204807658a8e95fd07e1df7bba990046e285bf9fd51499eeda35",
+  "judge-b.jsonl": "d05dc942665132a18b71696c1d4868837ba29a67616a9d48fc7698bc7d0b66e0",
+  "pairs.jsonl": "d2c6674ae1cf25512c101f3cacc92d73709b78cb1de24ae566c364b90b2415ff"
+ },
+ "strata": {
+  "far": 12,
+  "similar": 3
+ }
+}

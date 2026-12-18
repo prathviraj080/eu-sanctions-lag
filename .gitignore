@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+# Raw lists hold personal data and are CC BY-NC: never commit them.
+data/raw/
+data/work/
+data/*.duckdb
+data/*.duckdb.wal
+.claude/settings.local.json

@@ -1,0 +1,69 @@
+file,column,type,description
+arrivals.csv,act,string,"the EU regulation, such as 2026/2281"
+arrivals.csv,celex,string,"its EUR-Lex number, such as 32026R2281"
+arrivals.csv,programme,string,the list's code for the programme of its base regulation
+arrivals.csv,un,boolean,true if the act repeats UN listings; these are never in the headline
+arrivals.csv,published,date,the day of the Official Journal
+arrivals.csv,reading,string,"new listings, nothing new, not in scope or cannot tell"
+arrivals.csv,new_listings,integer,"rows the act adds to an annex that feeds the list, less rows it only moves"
+arrivals.csv,already_listed,integer,"of those, rows whose party was already on the same base regulation and got no new record"
+arrivals.csv,awaited,integer,new_listings minus already_listed
+arrivals.csv,arrived,integer,awaited rows with a record in the list
+arrivals.csv,possibly_listed,integer,awaited rows not arrived that share a name or one number with an earlier party: a note only
+arrivals.csv,listed_elsewhere,integer,awaited rows not arrived whose party is in the newest version under another programme: a note only
+arrivals.csv,in_list_before,integer,arrived rows whose record ID was in the list before the act
+arrivals.csv,first_arrived,date,the day of the version with the first arrival
+arrivals.csv,last_arrived,date,the day of the version with the last arrival
+arrivals.csv,days,integer,"complete acts: last_arrived minus published, in calendar days; the same day is 0"
+arrivals.csv,days_from,integer,the lower end if a version may have come out unseen on an unsaved day; empty means exact
+arrivals.csv,at_least,integer,part arrived and not arrived acts: as_of minus published; the lag is at least this
+arrivals.csv,status,string,"complete, part arrived, not arrived, nothing new or cannot tell"
+arrivals.csv,stalled,boolean,true for an act not complete at 180 days or more; it says nothing about the cause
+arrivals.csv,age,integer,"as_of minus published, in days"
+arrivals.csv,as_of,date,the last day on which we checked which list version was current
+gaps.csv,row_id,string,"the added row: act, annex, section and the row number first printed"
+gaps.csv,act,string,the act of the row
+gaps.csv,published,date,the act's day in the Official Journal
+gaps.csv,reason,string,"removed again, not an asset freeze, late, other spelling, not 30 days old or unexplained"
+gaps.csv,eu_id,string,for late rows: the record
+gaps.csv,day,date,for late rows: the day it arrived
+gaps.csv,days,integer,for late rows: the days after publication
+gaps.csv,at_least,integer,for rows not arrived: as_of minus published
+gaps.csv,evidence,string,"one fixed sentence per reason, with IDs, dates and counts only"
+gaps.csv,note,string,for rows whose party is in the list under another programme: where; empty otherwise
+gaps.csv,as_of,date,the last day on which we checked which list version was current
+quality.csv,rule,string,"act date, listing date, kind, duplicate or reference"
+quality.csv,act,string,"the act the hit is about: cited act, act of the row, or for a duplicate the act the first record cites"
+quality.csv,row_id,string,"the annex row the record answered, if any"
+quality.csv,eu_id,string,"the record; for a duplicate the first of the pair, the other is in the evidence"
+quality.csv,evidence,string,"one fixed sentence per rule, with dates, IDs and counts"
+quality.csv,checked,string,"no (possibly wrong), or the verdict against the official act: real or not real"
+quality.csv,as_of,date,the last day on which we checked which list version was current
+quality-check.csv,rule,string,"the hit's rule, as in quality.csv"
+quality-check.csv,act,string,"the EU regulation, such as 2026/2281"
+quality-check.csv,row_id,string,"the annex row, if any"
+quality-check.csv,eu_id,string,"the record's EU reference, such as EU.123.45"
+quality-check.csv,verdict,string,"real, not real or cannot tell"
+quality-check.csv,facts,string,"what the check found: counts of citations, dates, the section, shared numbers"
+quality-history.csv,version,string,the SHA-1 of the saved list version
+quality-history.csv,day,date,"the day it was generated, in Brussels"
+quality-history.csv,rule,string,one of the five quality rules
+quality-history.csv,hits,integer,"its hits in that version, with the arrivals up to it"
+quality-history.csv,new,integer,hits that were not there in the version before
+quality-history.csv,gone,integer,hits of the version before that are no longer there
+quality-history.csv,standing,integer,hits whose record still shows the problem in that version
+quality-history.csv,as_of,date,the last day on which we checked which list version was current
+details.csv,act,string,"the EU regulation, such as 2026/2281"
+details.csv,detail,string,"birth date, alias, or tax or registration number"
+details.csv,listings,integer,the act's awaited new listings; for a birth date only its people
+details.csv,published,integer,"of those, how many give the detail in the act"
+details.csv,arrived_listings,integer,"of listings, how many arrived"
+details.csv,arrived,integer,"of those, how many give the detail in the record they arrived as"
+details.csv,lost,integer,arrived listings that give it in the act and not in the record
+details.csv,gained,integer,arrived listings that give it in the record and not in the act
+details.csv,differs,integer,"birth date only: act and record both give a full birth date, none in common"
+details.csv,as_of,date,the last day on which we checked which list version was current
+listings.csv,eu_id,string,"the record's EU reference, such as EU.123.45"
+listings.csv,first_seen,date,"the first saved day with this record; empty if it was in the first saved version, so older"
+listings.csv,gone,date,the first saved day on which it was no longer in the list; empty if still listed
+listings.csv,as_of,date,the last day on which we checked which list version was current

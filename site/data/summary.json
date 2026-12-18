@@ -1,0 +1,122 @@
+{
+ "as_of": "2026-12-14",
+ "headline_days": 30,
+ "stalled_days": 180,
+ "headline": {
+  "acts": 31,
+  "complete": 15,
+  "part_arrived": 1,
+  "not_arrived": 15,
+  "complete_within_30_days": 5,
+  "younger": 7,
+  "nothing_new": 39,
+  "cannot_tell": 0
+ },
+ "headline_un": {
+  "acts": 4,
+  "complete": 1,
+  "part_arrived": 0,
+  "not_arrived": 3,
+  "complete_within_30_days": 0,
+  "younger": 0,
+  "nothing_new": 2,
+  "cannot_tell": 0
+ },
+ "listings": {
+  "new_listings": 2410,
+  "already_listed": 6,
+  "awaited": 2404,
+  "arrived": 576
+ },
+ "gaps": [
+  {
+   "reason": "removed again",
+   "rows": 0
+  },
+  {
+   "reason": "not an asset freeze",
+   "rows": 0
+  },
+  {
+   "reason": "late",
+   "rows": 223
+  },
+  {
+   "reason": "other spelling",
+   "rows": 0
+  },
+  {
+   "reason": "not 30 days old",
+   "rows": 144
+  },
+  {
+   "reason": "unexplained",
+   "rows": 1684
+  }
+ ],
+ "listed_elsewhere": 2,
+ "quality": [
+  {
+   "rule": "act date",
+   "hits": 106,
+   "standing": 106,
+   "acts": 6,
+   "drawn": 20,
+   "real": 20,
+   "repeats": 0
+  },
+  {
+   "rule": "listing date",
+   "hits": 5,
+   "standing": 4,
+   "acts": 1,
+   "drawn": 5,
+   "real": 5,
+   "repeats": 0
+  },
+  {
+   "rule": "kind",
+   "hits": 51,
+   "standing": 0,
+   "acts": 4,
+   "drawn": 20,
+   "real": 20,
+   "repeats": 0
+  },
+  {
+   "rule": "duplicate",
+   "hits": 8,
+   "standing": 8,
+   "acts": 8,
+   "drawn": 8,
+   "real": 5,
+   "repeats": 3
+  },
+  {
+   "rule": "reference",
+   "hits": 12,
+   "standing": 12,
+   "acts": 2,
+   "drawn": 12,
+   "real": 12,
+   "repeats": 0
+  }
+ ],
+ "latest": "2026/2730",
+ "october": [
+  "2026/2278",
+  "2026/2281",
+  "2026/2292"
+ ],
+ "stalled": [
+  "2026/885",
+  "2026/1051",
+  "2026/1174",
+  "2026/1358",
+  "2026/1362"
+ ],
+ "version": "29018ff85e6ea22bc229ce1f46bc95d4738005c3",
+ "version_day": "2026-12-10",
+ "versions": 19,
+ "first_day": "2026-04-01"
+}

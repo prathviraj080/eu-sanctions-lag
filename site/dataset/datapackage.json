@@ -1,0 +1,475 @@
+{
+ "name": "sanctions-lag",
+ "title": "Delay of new EU sanctions in the consolidated list",
+ "version": "2026-12-14",
+ "homepage": "https://prathviraj080.github.io/eu-sanctions-lag/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "description": "When the EU adds a listing in an act of the Official Journal, how long until it is in the consolidated list that banks load, and what arrives different. Research data, not a screening tool. Only numbers, dates, record IDs and fixed words: no names.",
+ "sources": [
+  {
+   "title": "Consolidated list of persons, groups and entities subject to EU financial sanctions",
+   "path": "https://webgate.ec.europa.eu/fsd/fsf",
+   "licenses": [
+    {
+     "name": "CC-BY-4.0"
+    }
+   ],
+   "note": "European Commission, decision 2011/833/EU"
+  },
+  {
+   "title": "EUR-Lex, Official Journal of the European Union",
+   "path": "https://eur-lex.europa.eu"
+  },
+  {
+   "title": "OpenSanctions, archive of the Commission's file before 12 December 2026",
+   "path": "https://www.opensanctions.org"
+  }
+ ],
+ "credit": "Sources: the European Commission's consolidated list of persons, groups and entities subject to EU financial sanctions (reused under CC BY 4.0, decision 2011/833/EU), EUR-Lex (the acts of the Official Journal), and OpenSanctions, which archived the Commission's file before 12 December 2026. All numbers are ours.",
+ "resources": [
+  {
+   "name": "arrivals",
+   "path": "arrivals.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per act: published, arrived, days late and status",
+   "bytes": 10360,
+   "hash": "sha256:0ede9307c9fc1724f02ff4420a7d5f67816252ece1cf014b330b9639f8e44a1d",
+   "rows": 91,
+   "schema": {
+    "fields": [
+     {
+      "name": "act",
+      "type": "string",
+      "description": "the EU regulation, such as 2026/2281"
+     },
+     {
+      "name": "celex",
+      "type": "string",
+      "description": "its EUR-Lex number, such as 32026R2281"
+     },
+     {
+      "name": "programme",
+      "type": "string",
+      "description": "the list's code for the programme of its base regulation"
+     },
+     {
+      "name": "un",
+      "type": "boolean",
+      "description": "true if the act repeats UN listings; these are never in the headline"
+     },
+     {
+      "name": "published",
+      "type": "date",
+      "description": "the day of the Official Journal"
+     },
+     {
+      "name": "reading",
+      "type": "string",
+      "description": "new listings, nothing new, not in scope or cannot tell"
+     },
+     {
+      "name": "new_listings",
+      "type": "integer",
+      "description": "rows the act adds to an annex that feeds the list, less rows it only moves"
+     },
+     {
+      "name": "already_listed",
+      "type": "integer",
+      "description": "of those, rows whose party was already on the same base regulation and got no new record"
+     },
+     {
+      "name": "awaited",
+      "type": "integer",
+      "description": "new_listings minus already_listed"
+     },
+     {
+      "name": "arrived",
+      "type": "integer",
+      "description": "awaited rows with a record in the list"
+     },
+     {
+      "name": "possibly_listed",
+      "type": "integer",
+      "description": "awaited rows not arrived that share a name or one number with an earlier party: a note only"
+     },
+     {
+      "name": "listed_elsewhere",
+      "type": "integer",
+      "description": "awaited rows not arrived whose party is in the newest version under another programme: a note only"
+     },
+     {
+      "name": "in_list_before",
+      "type": "integer",
+      "description": "arrived rows whose record ID was in the list before the act"
+     },
+     {
+      "name": "first_arrived",
+      "type": "date",
+      "description": "the day of the version with the first arrival"
+     },
+     {
+      "name": "last_arrived",
+      "type": "date",
+      "description": "the day of the version with the last arrival"
+     },
+     {
+      "name": "days",
+      "type": "integer",
+      "description": "complete acts: last_arrived minus published, in calendar days; the same day is 0"
+     },
+     {
+      "name": "days_from",
+      "type": "integer",
+      "description": "the lower end if a version may have come out unseen on an unsaved day; empty means exact"
+     },
+     {
+      "name": "at_least",
+      "type": "integer",
+      "description": "part arrived and not arrived acts: as_of minus published; the lag is at least this"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "complete, part arrived, not arrived, nothing new or cannot tell"
+     },
+     {
+      "name": "stalled",
+      "type": "boolean",
+      "description": "true for an act not complete at 180 days or more; it says nothing about the cause"
+     },
+     {
+      "name": "age",
+      "type": "integer",
+      "description": "as_of minus published, in days"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "the last day on which we checked which list version was current"
+     }
+    ]
+   }
+  },
+  {
+   "name": "gaps",
+   "path": "gaps.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per awaited row that has not arrived on time, with the reason",
+   "bytes": 279492,
+   "hash": "sha256:5c0fcc95858c70dc3aed862b98249d5be81bb654c2c454ef3e902e71d8c6b49d",
+   "rows": 2051,
+   "schema": {
+    "fields": [
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "the added row: act, annex, section and the row number first printed"
+     },
+     {
+      "name": "act",
+      "type": "string",
+      "description": "the act of the row"
+     },
+     {
+      "name": "published",
+      "type": "date",
+      "description": "the act's day in the Official Journal"
+     },
+     {
+      "name": "reason",
+      "type": "string",
+      "description": "removed again, not an asset freeze, late, other spelling, not 30 days old or unexplained"
+     },
+     {
+      "name": "eu_id",
+      "type": "string",
+      "description": "for late rows: the record"
+     },
+     {
+      "name": "day",
+      "type": "date",
+      "description": "for late rows: the day it arrived"
+     },
+     {
+      "name": "days",
+      "type": "integer",
+      "description": "for late rows: the days after publication"
+     },
+     {
+      "name": "at_least",
+      "type": "integer",
+      "description": "for rows not arrived: as_of minus published"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "one fixed sentence per reason, with IDs, dates and counts only"
+     },
+     {
+      "name": "note",
+      "type": "string",
+      "description": "for rows whose party is in the list under another programme: where; empty otherwise"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "the last day on which we checked which list version was current"
+     }
+    ]
+   }
+  },
+  {
+   "name": "quality",
+   "path": "quality.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per record that arrived with a difference from its act or the list's own rules",
+   "bytes": 29013,
+   "hash": "sha256:1bab1b4305fbd7c887081d1b16a4e6724f4be1dc634cfe1924d791de0391cd36",
+   "rows": 182,
+   "schema": {
+    "fields": [
+     {
+      "name": "rule",
+      "type": "string",
+      "description": "act date, listing date, kind, duplicate or reference"
+     },
+     {
+      "name": "act",
+      "type": "string",
+      "description": "the act the hit is about: cited act, act of the row, or for a duplicate the act the first record cites"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "the annex row the record answered, if any"
+     },
+     {
+      "name": "eu_id",
+      "type": "string",
+      "description": "the record; for a duplicate the first of the pair, the other is in the evidence"
+     },
+     {
+      "name": "evidence",
+      "type": "string",
+      "description": "one fixed sentence per rule, with dates, IDs and counts"
+     },
+     {
+      "name": "checked",
+      "type": "string",
+      "description": "no (possibly wrong), or the verdict against the official act: real or not real"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "the last day on which we checked which list version was current"
+     }
+    ]
+   }
+  },
+  {
+   "name": "quality-check",
+   "path": "quality-check.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per quality hit drawn and checked against the official act",
+   "bytes": 9871,
+   "hash": "sha256:2fef42c30dce26dc02f8797b10abef462f69294452fb919a42ce300051c48719",
+   "rows": 65,
+   "schema": {
+    "fields": [
+     {
+      "name": "rule",
+      "type": "string",
+      "description": "the hit's rule, as in quality.csv"
+     },
+     {
+      "name": "act",
+      "type": "string",
+      "description": "the EU regulation, such as 2026/2281"
+     },
+     {
+      "name": "row_id",
+      "type": "string",
+      "description": "the annex row, if any"
+     },
+     {
+      "name": "eu_id",
+      "type": "string",
+      "description": "the record's EU reference, such as EU.123.45"
+     },
+     {
+      "name": "verdict",
+      "type": "string",
+      "description": "real, not real or cannot tell"
+     },
+     {
+      "name": "facts",
+      "type": "string",
+      "description": "what the check found: counts of citations, dates, the section, shared numbers"
+     }
+    ]
+   }
+  },
+  {
+   "name": "quality-history",
+   "path": "quality-history.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per saved list version and quality rule",
+   "bytes": 7745,
+   "hash": "sha256:50f9378edfb7705b8748473c0adab3d0391b836db501fec70053eb591f0367f2",
+   "rows": 95,
+   "schema": {
+    "fields": [
+     {
+      "name": "version",
+      "type": "string",
+      "description": "the SHA-1 of the saved list version"
+     },
+     {
+      "name": "day",
+      "type": "date",
+      "description": "the day it was generated, in Brussels"
+     },
+     {
+      "name": "rule",
+      "type": "string",
+      "description": "one of the five quality rules"
+     },
+     {
+      "name": "hits",
+      "type": "integer",
+      "description": "its hits in that version, with the arrivals up to it"
+     },
+     {
+      "name": "new",
+      "type": "integer",
+      "description": "hits that were not there in the version before"
+     },
+     {
+      "name": "gone",
+      "type": "integer",
+      "description": "hits of the version before that are no longer there"
+     },
+     {
+      "name": "standing",
+      "type": "integer",
+      "description": "hits whose record still shows the problem in that version"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "the last day on which we checked which list version was current"
+     }
+    ]
+   }
+  },
+  {
+   "name": "details",
+   "path": "details.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per act and identifying detail: published, arrived, lost and gained",
+   "bytes": 6369,
+   "hash": "sha256:41180e2f71ad64459402baff1fa83b30674ee11ed66d44dae15283a97033c721",
+   "rows": 126,
+   "schema": {
+    "fields": [
+     {
+      "name": "act",
+      "type": "string",
+      "description": "the EU regulation, such as 2026/2281"
+     },
+     {
+      "name": "detail",
+      "type": "string",
+      "description": "birth date, alias, or tax or registration number"
+     },
+     {
+      "name": "listings",
+      "type": "integer",
+      "description": "the act's awaited new listings; for a birth date only its people"
+     },
+     {
+      "name": "published",
+      "type": "integer",
+      "description": "of those, how many give the detail in the act"
+     },
+     {
+      "name": "arrived_listings",
+      "type": "integer",
+      "description": "of listings, how many arrived"
+     },
+     {
+      "name": "arrived",
+      "type": "integer",
+      "description": "of those, how many give the detail in the record they arrived as"
+     },
+     {
+      "name": "lost",
+      "type": "integer",
+      "description": "arrived listings that give it in the act and not in the record"
+     },
+     {
+      "name": "gained",
+      "type": "integer",
+      "description": "arrived listings that give it in the record and not in the act"
+     },
+     {
+      "name": "differs",
+      "type": "integer",
+      "description": "birth date only: act and record both give a full birth date, none in common"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "the last day on which we checked which list version was current"
+     }
+    ]
+   }
+  },
+  {
+   "name": "listings",
+   "path": "listings.csv",
+   "format": "csv",
+   "mediatype": "text/csv",
+   "description": "one row per record ID in any saved list version, with the day we first saw it",
+   "bytes": 166796,
+   "hash": "sha256:131bd01db82ed38453141a29c8930302165db12aeb08d28c2d6a6265df816d3c",
+   "rows": 6558,
+   "schema": {
+    "fields": [
+     {
+      "name": "eu_id",
+      "type": "string",
+      "description": "the record's EU reference, such as EU.123.45"
+     },
+     {
+      "name": "first_seen",
+      "type": "date",
+      "description": "the first saved day with this record; empty if it was in the first saved version, so older"
+     },
+     {
+      "name": "gone",
+      "type": "date",
+      "description": "the first saved day on which it was no longer in the list; empty if still listed"
+     },
+     {
+      "name": "as_of",
+      "type": "date",
+      "description": "the last day on which we checked which list version was current"
+     }
+    ]
+   }
+  }
+ ]
+}
