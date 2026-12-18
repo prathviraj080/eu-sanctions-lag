@@ -154,6 +154,67 @@ def sync_official(data: Path, today: date, get: Callable = fetch) -> bool:
     return changed
 
 
+EXPORT = "{http://eu.europa.ec/fpi/fsd/export}export"
+LEAST_RECORDS = 1000  # the real file holds about 6,400 sanctionEntity elements, in 26 MB
+
+
+def newest_official(data: Path) -> datetime | None:
+    """The version time of the newest Commission list in the manifest."""
+    rows = [r for r in read_manifest(data) if r["dataset"] == OFFICIAL]
+    return datetime.fromisoformat(rows[-1]["version"]) if rows else None
+
+
+def check_official(
+    body: bytes, today: date, minimum: int = LEAST_RECORDS, newest: datetime | None = None
+) -> tuple[datetime, str]:
+    """Is this the Commission's full list? Returns its generation time (UTC) and SHA-1, or raises
+    ValueError. A message never holds a value of the file (a web page or a list holds names)."""
+    if body.lstrip()[:5].lower() in (b"<!doc", b"<html"):
+        raise ValueError("the file is a web page, not the list (not signed in?)")
+    if len(body) < minimum * 1000:  # at least 1 KB a record: 1 MB for the real list
+        raise ValueError("the file is too small to be the full list")
+    try:
+        root = ElementTree.fromstring(body)
+    except ElementTree.ParseError:
+        raise ValueError("the file is not valid XML") from None
+    if root.tag != EXPORT:
+        raise ValueError("the root element is not the Commission's export")
+    records = len(root.findall("{http://eu.europa.ec/fpi/fsd/export}sanctionEntity"))
+    if records < minimum:
+        raise ValueError(f"the file holds {records} records; the full list holds thousands")
+    try:
+        generated = datetime.fromisoformat(root.get("generationDate", "")).astimezone(UTC)
+    except ValueError:
+        raise ValueError("the file has no usable generation date") from None
+    if generated.date() > today + timedelta(days=1):
+        raise ValueError("the generation date is in the future")
+    if newest and generated < newest - timedelta(hours=1):  # the feed's time comes after generation
+        raise ValueError("the file is older than the newest saved version")
+    return generated, hashlib.sha1(body).hexdigest()
+
+
+def save_official(data: Path, today: date, body: bytes, minimum: int = LEAST_RECORDS) -> bool:
+    """Save a list that the owner downloaded by hand, as `sync_official` saves one from the feed.
+    Returns whether it is a new version. Raises ValueError for a file that is not the list or is
+    older than the newest one saved (see `check_official`)."""
+    generated, key = check_official(body, today, minimum, newest_official(data))
+    rows = [r for r in read_manifest(data) if r["dataset"] == OFFICIAL]
+    changed = not rows or rows[-1]["change_key"] != key
+    if not changed and rows[-1]["day"] == today.isoformat():
+        return False
+    data.mkdir(parents=True, exist_ok=True)
+    if changed:
+        files = [store(data, f"{OFFICIAL}/{generated:%Y-%m-%dT%H%M%S}", "source.xml", "", key,
+                       lambda _: body)]  # fmt: skip
+    else:
+        files = rows[-1]["files"]
+    row = {"dataset": OFFICIAL, "day": today.isoformat(), "version": generated.isoformat()}
+    record(
+        data, row | {"change_key": key, "changed": changed, "target_count": None, "files": files}
+    )
+    return changed
+
+
 def sync(
     data: Path, start: date, end: date, get: Callable = fetch, sources: tuple = SOURCES
 ) -> list[str]:

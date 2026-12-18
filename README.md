@@ -21,7 +21,7 @@ know why. The rest may simply be late: 59 days had passed, and six other acts to
 - **A feed** of new acts and stalled ones (`site/feed.xml`).
 - **A check of your own list** against ours, on your own computer, nothing uploaded:
   `make compare LIST=yours.csv` (plain Python 3.9, no installation).
-- **A daily job, paused for now** (see below; `.github/workflows/daily.yml`, `make daily-push`) that moves `data/rows.csv`, `data/arrivals.csv` and the feed forward
+- **A daily job, run by hand for now** (see below; `make update`, `.github/workflows/daily.yml`) that moves `data/rows.csv`, `data/arrivals.csv` and the feed forward
   one day, from the public files and the Commission's current list. It keeps no raw file.
 
 ## Try it
@@ -39,12 +39,28 @@ make check     # lint, tests and plan consistency
 
 ## Where the daily job runs
 
-**Paused.** On 18 December 2026 the Commission's feed and file links (`webgate.ec.europa.eu/fsd/fsf`) began to send every
-client, from GitHub's runners and from the owner's computer alike, to an EU Login page. EUR-Lex still answers. Without
-the Commission's current list the job cannot run, so the schedule is off and the page keeps the numbers of 14
-December. When the Commission's public link works again, `make daily-push` pulls, runs one day, commits and pushes
-(pushing `site/` publishes the page through `.github/workflows/pages.yml`), and the schedule can go back into
-`daily.yml`. The workflow `probe.yml` shows by hand which hosts answer GitHub.
+**Updated by hand; last update: see `data/last-updated.txt`.** On 18 December 2026 the Commission's feed and file
+links (`webgate.ec.europa.eu/fsd/fsf`) began to send every client, from GitHub's runners and from the owner's computer
+alike, to an EU Login page. EUR-Lex still answers. So the schedule in `daily.yml` is off, and the Commission's list is
+saved by a person. No number depends on OpenSanctions' copy. `probe.yml` shows by hand which hosts answer GitHub.
+
+### How to update
+
+1. Sign in with EU Login in a browser and open the Commission's consolidated list of financial sanctions (the full XML,
+   not the feed). Save the file anywhere, such as `~/Downloads/list.xml`.
+2. Run `make update FILE=~/Downloads/list.xml`. It refuses a file that is not the full list (a sign-in page, a wrong
+   root element, too few records, no or a future generation date, older than the newest one saved). It then runs the
+   same steps as the daily job, with the same checks on every value it writes, and refuses on any problem. Nothing is
+   written then. Output holds counts only.
+3. It lists the files it will commit, which can only be `data/rows.csv`, `days.csv`, `versions.csv`, `first-seen.csv`,
+   `acts.json`, `arrivals.csv`, `last-updated.txt` and `site/feed.xml`, and asks "Commit and push these files?". Answer
+   `y`, or start with `PUSH=1` to skip the question: `make update FILE=... PUSH=1`.
+4. The list is also saved in `data/raw/` (not committed) so a full rebuild can use it. The page `site/index.html` and
+   the dataset folder need the whole history: `make archive db arrivals quality page dataset state` on this computer,
+   then push `site/`. Until then the page keeps its "Data as of" date.
+
+When the Commission's public link works again, `make daily-push` does the same without a saved file, and the schedule
+can go back into `daily.yml`.
 
 ## What the daily job does not do
 

@@ -369,11 +369,12 @@ def test_replaying_every_saved_version_gives_the_database():
         assert daily.replay(con, live=True) == []
 
 
-def run_on_an_invented_day(tmp_path: Path, monkeypatch, plant=None):
+def run_on_an_invented_day(tmp_path: Path, monkeypatch, plant=None, xml=None):
     """`run` with the network and the database stubbed: an invented list of one awaited row and
     one record. `plant(texts)` changes what `outputs` returns, as a deployed bug would."""
     import duckdb
 
+    seen_feed: list = []
     data = tmp_path / "data"
     data.mkdir(parents=True)
     register = {"checked": "2026-05-02", "acts": {}, "texts": {}}
@@ -387,7 +388,7 @@ def run_on_an_invented_day(tmp_path: Path, monkeypatch, plant=None):
             con.execute(f"INSERT INTO list_version VALUES ('{sha}', '2026-05-03T10:00:00Z', 1)")
 
     monkeypatch.setattr(daily.acts_module, "sync", lambda *a, **k: register)
-    monkeypatch.setattr(daily.archive, "sync_official", lambda *a, **k: None)
+    monkeypatch.setattr(daily.archive, "sync_official", lambda *a, **k: seen_feed.append(1))
     monkeypatch.setattr(daily.database, "build", build)
     arrival = daily.arrival
     monkeypatch.setattr(
@@ -403,7 +404,9 @@ def run_on_an_invented_day(tmp_path: Path, monkeypatch, plant=None):
     if plant:
         real = daily.outputs
         monkeypatch.setattr(daily, "outputs", lambda *a: plant(real(*a)))
-    return data, daily.run(data, D3, get=lambda *a, **k: None)
+    code = daily.run(data, D3, get=lambda *a, **k: None, xml=xml)
+    assert bool(seen_feed) == (xml is None)  # the feed is asked only without a list by hand
+    return data, code
 
 
 def test_run_writes_nothing_and_prints_no_value_when_a_file_holds_a_planted_value(
@@ -438,3 +441,46 @@ def test_run_checks_the_register_it_writes(tmp_path: Path, monkeypatch, capsys):
     shown = capsys.readouterr()
     assert code == 1 and "refused" in shown.out and PLANT not in shown.out + shown.err
     assert not (tmp_path / "data" / "rows.csv").exists()
+
+
+def test_update_checks_the_file_first_and_saves_it_only_after_run_and_the_allowlist(
+    tmp_path: Path, monkeypatch, capsys
+):
+    """`make update` (B16, decision 51): a web page is refused before anything runs; a good file
+    is given to `run`, and goes into the archive only if `run` and `changed` both pass."""
+    from sanctions_lag import archive
+
+    data = tmp_path / "data"
+    data.mkdir()
+    page = tmp_path / "page.xml"
+    page.write_text("<html>" + "x" * 5000 + "</html>")
+    good = tmp_path / "list.xml"
+    good.write_text(
+        '<export xmlns="http://eu.europa.ec/fpi/fsd/export" '
+        'generationDate="2026-05-03T10:00:00+00:00">'
+        + "<sanctionEntity/>" * 1000
+        + f"<!--{'x' * 1_000_000}--></export>"
+    )
+    calls: list = []
+    monkeypatch.setattr(daily, "run", lambda *a, **k: calls.append(("run", k["xml"])) or 0)
+    monkeypatch.setattr(daily, "changed", lambda: calls.append("changed") or 0)
+    monkeypatch.setattr(archive, "save_official", lambda *a, **k: calls.append("saved"))
+    assert daily.update(page, data, D3) == 1
+    assert daily.update(tmp_path / "missing.xml", data, D3) == 1
+    assert calls == []
+    assert "web page" in capsys.readouterr().out
+    assert daily.update(good, data, D3) == 0
+    assert calls == [("run", good.read_bytes()), "changed", "saved"]
+    calls.clear()
+    monkeypatch.setattr(daily, "changed", lambda: 1)  # a file outside the allowlist
+    assert daily.update(good, data, D3) == 1
+    assert calls == [("run", good.read_bytes())]  # not saved
+
+
+def test_run_gives_a_list_saved_by_hand_to_the_archive_and_never_asks_the_feed(
+    tmp_path: Path, monkeypatch
+):
+    seen: list = []
+    monkeypatch.setattr(daily.archive, "save_official", lambda stage, day, body: seen.append(body))
+    data, code = run_on_an_invented_day(tmp_path, monkeypatch, xml=b"by hand")
+    assert code == 0 and seen == [b"by hand"]

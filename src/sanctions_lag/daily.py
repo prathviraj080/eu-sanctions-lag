@@ -4,6 +4,7 @@
     python -m sanctions_lag.daily replay    # replay every saved version: must equal the database
     python -m sanctions_lag.daily run       # one day: download, match in memory, write, delete
     python -m sanctions_lag.daily changed   # fail if anything outside the allowed files changed
+    python -m sanctions_lag.daily update F  # the same day from a list saved by hand (make update)
 
 The public state holds no names. `data/rows.csv` has one row per act, annex section and row number:
 status, first-seen date, record ID and list checksum. `days.csv` and `versions.csv` say which list
@@ -549,8 +550,11 @@ def list_history(state: dict, con: duckdb.DuckDBPyConnection, today: date) -> tu
     return days, versions
 
 
-def run(data: Path = DATA, today: date | None = None, get: Callable = fetch) -> int:
-    """One day. Writes the public files only if every check passes. Prints counts only."""
+def run(
+    data: Path = DATA, today: date | None = None, get: Callable = fetch, xml: bytes | None = None
+) -> int:
+    """One day. Writes the public files only if every check passes. Prints counts only. `xml` is
+    the Commission's list that the owner saved by hand (`update`); without it, the feed gives it."""
     today = today or datetime.now(UTC).date()
     state = read_state(data)
     with tempfile.TemporaryDirectory() as folder:
@@ -559,7 +563,10 @@ def run(data: Path = DATA, today: date | None = None, get: Callable = fetch) -> 
         full = acts_module.sync(stage, today, get, fetch_old=False)
         trimmed = full | {"acts": {n: full["acts"][n] for n in needed(full, state["rows"])}}
         write_register(stage, trimmed)
-        archive.sync_official(stage, today, get)
+        if xml is None:
+            archive.sync_official(stage, today, get)
+        else:
+            archive.save_official(stage, today, xml)
         database.build(stage / "day.duckdb", stage)
         with duckdb.connect(str(stage / "day.duckdb")) as con:
             rows, records, history = (
@@ -643,16 +650,40 @@ def changed() -> int:
     return 1 if odd else 0
 
 
+def update(file: Path, data: Path = DATA, today: date | None = None) -> int:
+    """The daily steps on a list that the owner saved by hand (B16, decision 51). The file is
+    checked first; the same `run` and the same allowlist follow; only then is the file saved in
+    the archive. Prints counts only."""
+    today = today or datetime.now(UTC).date()
+    try:
+        body = file.read_bytes()
+        generated, _ = archive.check_official(body, today, newest=archive.newest_official(data))
+    except (OSError, ValueError) as error:
+        print(f"refused: {error if isinstance(error, ValueError) else 'cannot read the file'}")
+        return 1
+    print(f"the file looks like the full list, generated {generated:%Y-%m-%d %H:%M} UTC")
+    if (code := run(data, today, xml=body)) or (code := changed()):
+        return code
+    archive.save_official(data, today, body)
+    print("saved in the archive")
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
-    parser.add_argument("command", choices=("export", "replay", "run", "changed"))
+    parser.add_argument("command", choices=("export", "replay", "run", "changed", "update"))
+    parser.add_argument(
+        "file", nargs="?", type=Path, help="update: the list saved from the browser"
+    )
     parser.add_argument("--live", action="store_true", help="replay: look back as the job does")
     args = parser.parse_args()
     if args.command == "changed":
         return changed()
-    if args.command == "run":
+    if args.command in ("run", "update"):
+        if args.command == "update" and not args.file:
+            parser.error("update needs the saved file")
         try:
-            return run()
+            return run() if args.command == "run" else update(args.file)
         except Exception as error:  # a message can quote a value, and values hold names
             where = [
                 f"{Path(f.filename).name}:{f.lineno}"

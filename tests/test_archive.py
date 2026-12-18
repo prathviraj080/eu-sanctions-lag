@@ -131,3 +131,55 @@ def test_official_file_that_differs_from_the_feed_is_refused(tmp_path):
     with pytest.raises(RuntimeError, match="no checksum"):
         archive.sync_official(tmp_path, date(2026, 12, 14), server)
     assert archive.read_manifest(tmp_path) == []
+
+
+NS = "http://eu.europa.ec/fpi/fsd/export"
+
+
+def invented_list(generated="2026-12-17T10:00:00.000+01:00", records=3, root="export") -> bytes:
+    entities = "".join(f'<sanctionEntity logicalId="{n}"/>' for n in range(records))
+    return (
+        f'<?xml version="1.0" encoding="UTF-8"?><{root} xmlns="{NS}" generationDate="{generated}">'
+        f"{entities}<!--{'x' * 2100}--></{root}>"  # the size floor is 1 KB a record
+    ).encode()
+
+
+TODAY = date(2026, 12, 18)
+
+
+def test_a_list_saved_by_hand_is_checked_and_saved_like_one_from_the_feed(tmp_path):
+    body = invented_list()
+    assert archive.save_official(tmp_path, TODAY, body, minimum=2) is True
+    (row,) = archive.read_manifest(tmp_path)
+    assert (row["dataset"], row["day"], row["version"]) == (
+        "eu_commission", "2026-12-18", "2026-12-17T09:00:00+00:00")  # fmt: skip
+    assert row["change_key"] == hashlib.sha1(body).hexdigest() == row["files"][0]["sha1"]
+    path = tmp_path / row["files"][0]["path"]
+    assert path.parts[-3:-1] == ("eu_commission", "2026-12-17T090000")
+    assert gzip.decompress(path.read_bytes()) == body
+    assert archive.save_official(tmp_path, TODAY, body, minimum=2) is False  # the same day again
+    assert len(archive.read_manifest(tmp_path)) == 1
+    later = date(2026, 12, 19)
+    assert archive.save_official(tmp_path, later, body, minimum=2) is False  # a day, no new file
+    assert [r["changed"] for r in archive.read_manifest(tmp_path)] == [True, False]
+
+
+@pytest.mark.parametrize(
+    "body, why",
+    [
+        (b"<html><body>EU Login " + b"x" * 5000 + b"</body></html>", "web page"),
+        (b"<export>", "too small"),
+        (b"<a>" + b"x" * 5000 + b"</a", "not valid XML"),
+        (invented_list(root="other"), "root element"),
+        (invented_list(records=1), "records"),
+        (invented_list(generated="soon"), "generation date"),
+        (invented_list(generated="2027-01-01T00:00:00+00:00"), "future"),
+        (invented_list(generated="2026-12-01T00:00:00+00:00"), "older"),
+    ],
+)
+def test_a_file_that_is_not_the_full_list_is_refused_without_a_value(tmp_path, body, why):
+    archive.save_official(tmp_path, TODAY, invented_list(), minimum=2)
+    with pytest.raises(ValueError, match=why) as error:
+        archive.save_official(tmp_path, TODAY, body, minimum=2)
+    assert "EU Login" not in str(error.value)  # a message holds no part of the file
+    assert len(archive.read_manifest(tmp_path)) == 1

@@ -1,4 +1,4 @@
-.PHONY: daily daily-push state dataset compare setup work architect review helper status archive acts annexes db arrivals quality page lookup verify test lint check october
+.PHONY: daily daily-push update state dataset compare setup work architect review helper status archive acts annexes db arrivals quality page lookup verify test lint check october
 setup:    ## install everything
 	uv sync
 work:     ## start or resume the run
@@ -48,6 +48,16 @@ daily-push: ## the daily job on this computer, then commit and push (paused: the
 	$(MAKE) daily
 	git add data/rows.csv data/days.csv data/versions.csv data/first-seen.csv data/acts.json data/arrivals.csv data/last-updated.txt site/feed.xml
 	git commit -m "Daily update: $$(date -u +%Y-%m-%d)"
+	git push
+update:   ## the daily steps on the Commission's list saved by hand from a browser (B16): FILE=saved.xml [PUSH=1]
+	@test -n "$(FILE)" || { echo "usage: make update FILE=path/to/saved.xml [PUSH=1]"; exit 1; }
+	git pull --rebase --autostash
+	uv run python -m sanctions_lag.daily update "$(FILE)"
+	git add data/rows.csv data/days.csv data/versions.csv data/first-seen.csv data/acts.json data/arrivals.csv data/last-updated.txt site/feed.xml
+	@git diff --cached --stat
+	@if [ "$(PUSH)" = 1 ]; then ok=y; else printf 'Commit and push these files? [y/N] '; read ok; fi; \
+	case "$$ok" in y|Y) ;; *) git reset -q; echo "not pushed; the files stay changed"; exit 1;; esac
+	git commit -m "Update by hand: $$(date -u +%Y-%m-%d)"
 	git push
 state:    ## write the state files from the database and prove that replaying every version equals it (P8.4)
 	uv run python -m sanctions_lag.daily export
