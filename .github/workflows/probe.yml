@@ -1,4 +1,5 @@
-# One-off check of which official hosts answer from GitHub (codes only). Deleted after use.
+# Which official hosts answer GitHub's runners (codes only, run by hand). On 18 December 2026 the Commission's
+# server answered 401 (to a client named "archiver"; others got an EU Login page) and the Publications Office 200; run this again before switching the daily schedule back on.
 name: probe
 on: workflow_dispatch
 permissions:

@@ -1,4 +1,4 @@
-.PHONY: daily state dataset compare setup work architect review helper status archive acts annexes db arrivals quality page lookup verify test lint check october
+.PHONY: daily daily-push state dataset compare setup work architect review helper status archive acts annexes db arrivals quality page lookup verify test lint check october
 setup:    ## install everything
 	uv sync
 work:     ## start or resume the run
@@ -43,6 +43,12 @@ compare:  ## check your own list against ours, on this computer, nothing uploade
 daily:    ## one day of the daily job from the public files and the current list (P8.4): rows.csv, arrivals.csv, feed
 	uv run python -m sanctions_lag.daily run
 	uv run python -m sanctions_lag.daily changed
+daily-push: ## the daily job on this computer, then commit and push (paused: the Commission's link needs EU Login, P8.8)
+	git pull --rebase
+	$(MAKE) daily
+	git add data/rows.csv data/days.csv data/versions.csv data/first-seen.csv data/acts.json data/arrivals.csv data/last-updated.txt site/feed.xml
+	git commit -m "Daily update: $$(date -u +%Y-%m-%d)"
+	git push
 state:    ## write the state files from the database and prove that replaying every version equals it (P8.4)
 	uv run python -m sanctions_lag.daily export
 	uv run python -m sanctions_lag.daily replay

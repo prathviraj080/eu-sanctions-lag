@@ -21,7 +21,7 @@ know why. The rest may simply be late: 59 days had passed, and six other acts to
 - **A feed** of new acts and stalled ones (`site/feed.xml`).
 - **A check of your own list** against ours, on your own computer, nothing uploaded:
   `make compare LIST=yours.csv` (plain Python 3.9, no installation).
-- **A daily job** (`.github/workflows/daily.yml`) that moves `data/rows.csv`, `data/arrivals.csv` and the feed forward
+- **A daily job, paused for now** (see below; `.github/workflows/daily.yml`, `make daily-push`) that moves `data/rows.csv`, `data/arrivals.csv` and the feed forward
   one day, from the public files and the Commission's current list. It keeps no raw file.
 
 ## Try it
@@ -36,6 +36,15 @@ make db        # rebuild the database from the saved files, and check it
 make state     # write the daily job's state files, and prove that replaying every version equals the database
 make check     # lint, tests and plan consistency
 ```
+
+## Where the daily job runs
+
+**Paused.** On 18 December 2026 the Commission's feed and file links (`webgate.ec.europa.eu/fsd/fsf`) began to send every
+client, from GitHub's runners and from the owner's computer alike, to an EU Login page. EUR-Lex still answers. Without
+the Commission's current list the job cannot run, so the schedule is off and the page keeps the numbers of 14
+December. When the Commission's public link works again, `make daily-push` pulls, runs one day, commits and pushes
+(pushing `site/` publishes the page through `.github/workflows/pages.yml`), and the schedule can go back into
+`daily.yml`. The workflow `probe.yml` shows by hand which hosts answer GitHub.
 
 ## What the daily job does not do
 
