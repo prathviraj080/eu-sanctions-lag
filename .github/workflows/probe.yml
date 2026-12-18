@@ -1,0 +1,18 @@
+# One-off check of which official hosts answer from GitHub (codes only). Deleted after use.
+name: probe
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          for u in \
+            "https://webgate.ec.europa.eu/fsd/fsf/public/rss" \
+            "https://webgate.ec.europa.eu/fsd/fsf/public/files/xmlFullSanctionsList_1_1/content?token=dG9rZW4tMjAxNw" \
+            "https://publications.europa.eu/webapi/rdf/sparql?query=ASK%7B%3Fs%20%3Fp%20%3Fo%7D" \
+            "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R0328" \
+            "http://publications.europa.eu/resource/celex/32022R0328"; do
+            echo "$(echo "$u" | cut -d/ -f3) $(curl -sS -m 60 -o /dev/null -w '%{http_code} %{redirect_url}' -A 'sanctions-lag-archiver/0.1' -L "$u" 2>&1 | cut -c1-120)"
+          done
