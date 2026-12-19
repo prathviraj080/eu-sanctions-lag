@@ -24,7 +24,7 @@ import duckdb
 
 from sanctions_lag.archive import DATA
 from sanctions_lag.database import DB
-from sanctions_lag.render import CREDIT, REPO
+from sanctions_lag.render import CREDIT, REPO, layout
 
 ROOT = Path(__file__).resolve().parents[2]
 PAGES = "https://prathviraj080.github.io/eu-sanctions-lag/"
@@ -264,20 +264,7 @@ def index_html(texts: dict[str, str], as_of: str) -> str:
         f'<td class="num">{texts[n].count(chr(10)) - 1}</td></tr>'
         for n in CSV_FILES
     )
-    return f"""<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="color-scheme" content="light dark">
-<title>Dataset</title>
-<link rel="stylesheet" href="../style.css">
-</head>
-<body>
-<header><nav aria-label="Site"><a href="../index.html">Overview</a> <a href="../method.html">Method</a>
-<a href="index.html">Dataset</a> <a href="../feed.xml">Feed</a></nav></header>
-<main id="main">
-<h1>Dataset</h1>
+    body = f"""<h1>Dataset</h1>
 <p>The files behind the page, as of {as_of}. They hold numbers, dates, record IDs and fixed words, no names.
 <a href="columns.csv">columns.csv</a> describes every column; <a href="datapackage.json">datapackage.json</a>
 does the same in the Data Package format, with a checksum per file. A dated copy of everything is kept for
@@ -287,13 +274,8 @@ each month (a folder named by its date), so a citation can name a version. Cite 
 <div class="scroll"><table><thead><tr><th scope="col">File</th><th scope="col">One row per</th>
 <th scope="col" class="num">Rows</th></tr></thead><tbody>
 {rows}
-</tbody></table></div>
-</main>
-<footer><p>This is a research project, not a screening tool. Always use the official sources for
-compliance.</p><p>{CREDIT}</p></footer>
-</body>
-</html>
-"""
+</tbody></table></div>"""
+    return layout("Dataset", body, depth=1, as_of=as_of, current="dataset/index.html")
 
 
 def files_of(texts: dict[str, str]) -> dict[str, str]:

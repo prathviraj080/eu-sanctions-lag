@@ -8,6 +8,7 @@ each part that needs it then says so instead of showing a number. No scripts, no
 import os
 from datetime import date
 from html import escape
+from pathlib import Path
 
 from sanctions_lag.quality import RULES
 
@@ -66,31 +67,89 @@ def missing(name: str) -> str:
             "wrong one.</p>")  # fmt: skip
 
 
-def layout(title: str, body: str, depth: int = 0, as_of: str | None = None) -> str:
+NAV = (("index.html", "Overview"), ("dashboard.html", "Dashboard"), ("method.html", "Method"),
+       ("dataset/index.html", "Dataset"), ("feed.html", "Feed"),
+       ("corrections.html", "Corrections"))  # fmt: skip
+PRIMER = "vendor/primer-21.5.1.css"  # GitHub's design system, kept in site/vendor/
+TEMPLATES = Path(__file__).resolve().parent / "templates"
+
+
+def layout(title: str, body: str, depth: int = 0, as_of: str | None = None, *,
+           current: str | None = None, wide: bool = False, styles: tuple[str, ...] = ("style.css",),
+           scripts: tuple[str, ...] = (), description: str | None = None) -> str:  # fmt: skip
+    """Every page in one shell: the same head, header, footer and colours, so the site reads as one
+    app. `current` is the NAV entry the page belongs to, `wide` the dashboard's wider column."""
     up = "../" * depth
     when = f" Data as of {day(as_of)}." if as_of else ""
+    here = ' aria-current="page"'
+    links = "\n".join(
+        f'    <a class="Header-link" href="{up}{href}"{here if href == current else ""}>{label}</a>'
+        for href, label in NAV
+    )
+    sheets = "".join(f'\n<link rel="stylesheet" href="{up}{s}">' for s in ("shell.css", *styles))
+    meta = f'\n<meta name="description" content="{escape(description)}">' if description else ""
+    tail = "".join(f'\n<script src="{up}{s}"></script>' for s in scripts)
+    width = "page--wide" if wide else "page--text"
     return f"""<!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-color-mode="auto" data-light-theme="light" data-dark-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>{escape(title)}</title>
-<link rel="stylesheet" href="{up}style.css">
+<title>{escape(title)}</title>{meta}
+<link rel="stylesheet" href="{up}{PRIMER}">{sheets}
 <link rel="alternate" type="application/atom+xml" title="New and stalled acts" href="{up}feed.xml">
 </head>
 <body>
-<a class="skip" href="#main">Skip to the content</a>
-<header><nav aria-label="Site"><a href="{up}index.html">Overview</a> <a href="{up}method.html">\
-Method</a> <a href="{up}method.html#check">Data</a> <a href="{up}dataset/index.html">Dataset</a> \
-<a href="{up}feed.xml">Feed</a> <a href="{up}corrections.html">Corrections</a></nav></header>
-<main id="main">
+<a class="skip-link" href="#main">Skip to the content</a>
+<header class="Header site-header px-3 px-md-4">
+  <div class="Header-item Header-item--full">
+    <a class="Header-link site-name" href="{up}index.html">EU sanctions lag</a>
+  </div>
+  <nav class="Header-item site-nav" aria-label="Site">
+{links}
+  </nav>
+</header>
+<main id="main" class="container-xl px-3 px-md-4 pb-6 page {width}">
 {body}
 </main>
-<footer><p>{NOT_A_TOOL}{when}</p><p>{CREDIT}</p></footer>
+<footer class="site-footer">
+<div class="container-xl px-3 px-md-4">
+<p>{NOT_A_TOOL}{when}</p>
+<p>{CREDIT} Built with <a href="{up}vendor/README.md">Primer CSS and Apache ECharts</a>. Found a mistake?
+See <a href="{up}corrections.html">corrections</a>.</p>
+</div>
+</footer>{tail}
 </body>
 </html>
 """
+
+
+def feed_page(files: dict) -> str:
+    """The feed inside the site: it reads feed.xml in the browser, so it is never older than the
+    file that feed readers get, which the daily job rewrites without rebuilding the pages."""
+    s = files.get("summary")
+    return layout(
+        "Feed: new EU sanctions acts and stalled ones",
+        (TEMPLATES / "feed.html").read_text().rstrip("\n"),
+        as_of=s["as_of"] if s else None, current="feed.html", wide=True,
+        styles=("feed.css",), scripts=("feed.js",),
+        description="An Atom feed of each new EU sanctions act that adds listings, and each act "
+        "still not complete 180 days later. Counts only, no names.",
+    )  # fmt: skip
+
+
+def dashboard(files: dict) -> str:
+    """The interactive dashboard: a fixed page that draws everything from site/data/*.json."""
+    s = files.get("summary")
+    return layout(
+        "Dashboard: how late do EU sanctions reach the consolidated list?",
+        (TEMPLATES / "dashboard.html").read_text().rstrip("\n"),
+        as_of=s["as_of"] if s else None, current="dashboard.html", wide=True,
+        styles=("dashboard.css",), scripts=("vendor/echarts-6.1.0.min.js", "dashboard.js"),
+        description="How long new EU sanctions listings take to reach the consolidated list, which "
+        "acts are still open, and what arrives different from the act. Counts only, no names.",
+    )  # fmt: skip
 
 
 def bar(counts: dict[str, int]) -> str:
@@ -210,11 +269,17 @@ def when(act: dict) -> str:
     return ""
 
 
+LABELS = {  # the status of an act as a Primer label, the same words and colours as the dashboard
+    "complete": ("Label--accent", "Arrived in full"), "part arrived": ("Label--attention", "Arrived in part"),
+    "not arrived": ("Label--done", "Not arrived"), "nothing new": ("Label--secondary", "Nothing new"),
+    "cannot tell": ("Label--secondary", "Cannot tell"),
+}  # fmt: skip
+
+
 def status_word(act: dict) -> str:
-    word = act["status"] + (", stalled" if act["stalled"] else "")
-    cls = COLOURS.get(act["status"])
-    swatch = f'<span class="swatch {cls}"></span>' if cls else ""
-    return f"{swatch}{escape(word)}"
+    cls, word = LABELS.get(act["status"], ("Label--secondary", act["status"]))
+    stalled = ' <span class="Label Label--severe">Stalled</span>' if act["stalled"] else ""
+    return f'<span class="Label {cls}">{escape(word)}</span>{stalled}'
 
 
 # --- the overview -------------------------------------------------------------------------------
@@ -237,6 +302,8 @@ are counted apart: {u["acts"]}, of which {u["complete"]} arrived in full and {u[
 These count acts, not names: all acts together awaited {n(s["listings"]["awaited"])} listings, of
 which {n(s["listings"]["arrived"])} had arrived. Measured on {s["versions"]} saved versions of the list, from {day(s["first_day"])} to the version of
 {day(s["version_day"])}.</p>
+<p><a href="dashboard.html">Open the interactive dashboard</a> to filter by programme and date, see which acts
+are still waiting and for how long, and download the table.</p>
 <p class="notice">{NOT_A_TOOL}</p>
 </section>"""
 
@@ -541,7 +608,12 @@ def overview(files: dict) -> str:
     parts.append(versions_part(files["versions"]) if "versions" in files else missing("versions"))
     parts.append(rules_part(s, files.get("versions", [])) if s else "")
     title = "How late do EU sanctions reach the consolidated list?"
-    return layout(title, "\n".join(p for p in parts if p), as_of=s["as_of"] if s else None)
+    return layout(
+        title,
+        "\n".join(p for p in parts if p),
+        as_of=s["as_of"] if s else None,
+        current="index.html",
+    )
 
 
 # --- a page per act -----------------------------------------------------------------------------
@@ -645,7 +717,7 @@ def act_page(act: dict, s: dict | None) -> str:
 <p class="lead">{"A UN listing repeated by the EU. " if act["un"] else ""}Programme:
 {programme(act["programme"])}. Published in the Official Journal on {day(act["published"])}.
 <a href="{EURLEX.format(act["celex"])}">The official text on EUR-Lex</a> ({act["celex"]}).</p>
-<p>{status_word(act)}. {state}</p>
+<p>{status_word(act)} {state}</p>
 {f"<ul>{note}</ul>" if note else ""}
 {facts}
 {chart(act, s)}
@@ -666,7 +738,17 @@ def act_page(act: dict, s: dict | None) -> str:
         )
     }
 <p><a href="../index.html#acts">Back to every act</a></p>"""
-    return layout(f"Act {act['act']}: arrival in the EU list", body, 1, s["as_of"] if s else None)
+    crumbs = (
+        f'<nav class="crumbs" aria-label="Breadcrumb"><a href="../dashboard.html">Dashboard'
+        f'</a> <span aria-hidden="true">/</span> Act {escape(act["act"])}</nav>\n'
+    )
+    return layout(
+        f"Act {act['act']}: arrival in the EU list",
+        crumbs + body,
+        1,
+        s["as_of"] if s else None,
+        current="dashboard.html",
+    )
 
 
 # --- the method ---------------------------------------------------------------------------------
@@ -721,29 +803,57 @@ the newest file is in the saved file of the version where it stood; the act page
 <li>The code rebuilds everything from the saved files: <code>make db</code>, <code>make arrivals</code>,
 <code>make quality</code>, then <code>make page</code>.</li>
 </ul></section>"""
-    return layout("Method", body, as_of=s["as_of"] if s else None)
+    return layout("Method", body, as_of=s["as_of"] if s else None, current="method.html")
 
 
-CSS = """:root{--bg:#fff;--fg:#191919;--muted:#5c5c5c;--line:#d9d9d9;--soft:#f4f4f4;--link:#1a5fb4;
---complete:#257de0;--part:#f2a600;--not:#6a4ce2;--focus:#1a5fb4}
-@media (prefers-color-scheme:dark){:root{--bg:#191919;--fg:#efefef;--muted:#a8a8a8;--line:#3a3a3a;
---soft:#242424;--link:#8ab8f5;--complete:#338ced;--part:#d28e05;--not:#9887ef;--focus:#8ab8f5}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",
-Roboto,sans-serif}
-header,main,footer{max-width:62rem;margin:0 auto;padding:0 1rem}
-header nav{display:flex;flex-wrap:wrap;gap:.25rem 1.25rem;padding:.75rem 0;border-bottom:1px solid var(--line)}
-a{color:var(--link)}
-a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:3px solid var(--focus);
+# The shell of every page, on top of Primer: header, footer, headings and the notice.
+SHELL_CSS = """.skip-link{position:absolute;left:-999px;top:.5rem;z-index:100;padding:.25rem .5rem;
+background:var(--bgColor-default);color:var(--fgColor-accent)}
+.skip-link:focus{left:1rem}
+.site-header{flex-wrap:wrap;row-gap:8px}
+.site-header .site-name{font-size:16px;font-weight:600}
+.site-nav{display:flex;flex-wrap:wrap;gap:4px 16px;margin-right:0}
+.site-nav .Header-link{font-weight:400}
+.site-nav .Header-link[aria-current=page]{font-weight:600;text-decoration:underline;
+text-decoration-thickness:2px;text-underline-offset:8px}
+.page--text>*{max-width:960px}
+.crumbs{margin:20px 0 -12px;font-size:14px;color:var(--fgColor-muted)}
+.page h1{font-size:28px;font-weight:600;line-height:1.25;margin:24px 0 8px}
+.page-head{margin:24px 0 16px;padding-bottom:8px;border-bottom:1px solid var(--borderColor-muted)}
+.page-head h1{margin:0 0 4px}
+.page-sub{margin:0;color:var(--fgColor-muted);font-size:14px}
+.notice,.missing{background:var(--bgColor-attention-muted);border:1px solid
+var(--borderColor-attention-muted);border-radius:6px;padding:12px 16px}
+.missing{background:var(--bgColor-muted);border-color:var(--borderColor-default)}
+.gap-1{gap:4px}.gap-2{gap:8px}.gap-3{gap:16px}
+.site-footer{margin-top:48px;padding:24px 0;border-top:1px solid var(--borderColor-muted);
+color:var(--fgColor-muted);font-size:12px}
+.site-footer p{margin:0 0 4px}
+@media (max-width:543px){.page h1{font-size:22px}}
+"""
+
+# The text pages (overview, method, corrections, acts, dataset): their content, in Primer's colours.
+CSS = """:root{--bg:var(--bgColor-default);--fg:var(--fgColor-default);--muted:var(--fgColor-muted);
+--line:var(--borderColor-default);--soft:var(--bgColor-muted);--link:var(--fgColor-accent);
+--focus:var(--focus-outlineColor,var(--fgColor-accent));--complete:#006edb;--part:#eb670f;--not:#894ceb}
+@media (prefers-color-scheme:dark){:root{--complete:#0576ff;--part:#eb670f;--not:#975bf1}}
+.page{font-size:16px;line-height:1.5}
+.page p{margin:0 0 16px}
+.page ul,.page ol{padding-left:2em;margin:0 0 16px}
+.page li+li{margin-top:4px}
+.page code{font-family:var(--fontStack-monospace,ui-monospace,monospace);font-size:85%;
+padding:.2em .4em;background:var(--bgColor-neutral-muted);border-radius:6px}
+a:focus-visible,summary:focus-visible,.scroll:focus-visible{outline:2px solid var(--focus);
 outline-offset:2px}
-.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:.5rem;background:var(--bg);padding:.25rem}
-h1{font-size:1.6rem;line-height:1.25;margin:1.5rem 0 .75rem}
-h2{font-size:1.25rem;margin:2.25rem 0 .5rem}
-.lead{font-size:1.15rem}
-.notice,.missing{border-left:4px solid var(--muted);background:var(--soft);padding:.5rem .75rem}
+.page h2{font-size:20px;font-weight:600;margin:40px 0 8px;padding-bottom:6px;
+border-bottom:1px solid var(--borderColor-muted)}
+.page h3{font-size:16px;font-weight:600;margin:24px 0 8px}
+.lead{font-size:18px}
 .bar{display:flex;gap:2px;height:28px;margin:1rem 0 .5rem}
 .bar span{display:block;height:100%;border-radius:4px}
-.key{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;padding:0;margin:0 0 1rem}
+.page .key{display:flex;flex-wrap:wrap;gap:.5rem 1.25rem;list-style:none;padding:0;margin:0 0 1rem;
+font-size:14px;color:var(--muted)}
+.page .key li+li{margin-top:0}
 .swatch{display:inline-block;width:.8em;height:.8em;border-radius:2px;margin-right:.35em;
 vertical-align:-.05em}
 .c-complete{background:var(--complete);fill:var(--complete)}
@@ -757,17 +867,20 @@ svg text{fill:var(--muted);font-size:12px}
 svg circle{stroke:var(--bg);stroke-width:2}
 .spark{display:block}
 .chart{width:100%;height:auto;max-width:640px}
-figure{margin:1rem 0}figcaption{color:var(--muted);margin-bottom:.25rem}
-.scroll{overflow-x:auto;margin:.5rem 0 1rem}
-table{border-collapse:collapse;font-size:.95rem}
-th,td{text-align:left;padding:.35rem .45rem;border-bottom:1px solid var(--line);vertical-align:middle}
-thead th{color:var(--muted);font-weight:600;white-space:nowrap}
-tbody th{font-weight:600;white-space:nowrap}
+figure{margin:1rem 0}figcaption{color:var(--muted);margin-bottom:.25rem;font-size:14px}
+.scroll{overflow-x:auto;margin:.5rem 0 1rem;border:1px solid var(--borderColor-default);border-radius:6px}
+.page table{border-collapse:collapse;font-size:14px;width:100%}
+.page th,.page td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--borderColor-muted);
+vertical-align:middle}
+.page tbody tr:last-child th,.page tbody tr:last-child td{border-bottom:0}
+.page thead th{color:var(--muted);font-weight:600;font-size:12px;white-space:nowrap;
+background:var(--bgColor-muted)}
+.page tbody th{font-weight:600;white-space:nowrap}
+.page tbody tr:hover{background:var(--bgColor-muted)}
 .acts td,.acts th,.day td,.day th{white-space:nowrap}
 .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 details{margin:1rem 0}summary{cursor:pointer}
-footer{margin-top:3rem;padding:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem}
-@media (max-width:40rem){h1{font-size:1.35rem}.lead{font-size:1.05rem}}
+@media (max-width:40rem){.lead{font-size:16px}}
 """
 
 
@@ -801,7 +914,7 @@ says which text is right: we don't know the cause. We plan to send the confirmed
 the Commission and to record its answer here.</p></section>
 <section aria-labelledby="not-a-tool"><h2 id="not-a-tool">This is not a screening tool</h2>
 <p>Always use the official sources for compliance.</p></section>"""
-    return layout("Corrections", body, as_of=s["as_of"] if s else None)
+    return layout("Corrections", body, as_of=s["as_of"] if s else None, current="corrections.html")
 
 
 def pages(files: dict) -> dict[str, str]:
@@ -810,7 +923,10 @@ def pages(files: dict) -> dict[str, str]:
         "index.html": overview(files),
         "method.html": method(files),
         "corrections.html": corrections(files),
+        "dashboard.html": dashboard(files),
+        "feed.html": feed_page(files),
         "style.css": CSS,
+        "shell.css": SHELL_CSS,
     }
     for act in files.get("acts", []):
         result[f"acts/{slug(act['act'])}.html"] = act_page(act, files.get("summary"))

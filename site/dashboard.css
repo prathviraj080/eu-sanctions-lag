@@ -1,0 +1,108 @@
+/* The dashboard: Primer CSS does the components, this file only the layout and the chart pieces. */
+
+.filters label{font-weight:400;color:var(--fgColor-muted)}
+.filters{z-index:10;box-shadow:var(--shadow-resting-small,0 1px 0 rgba(31,35,40,.04))}
+
+@media (min-width:768px){.filters{position:sticky;top:0}}
+
+/* key figures */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:16px}
+.kpi{padding:16px;display:flex;flex-direction:column;gap:4px}
+.kpi-label{font-size:14px;color:var(--fgColor-muted);margin:0}
+.kpi-value{font-size:32px;font-weight:600;line-height:1.15;margin:0}
+.kpi--hero{grid-column:span 2}
+.kpi--hero .kpi-value{font-size:48px}
+.kpi-sub{font-size:12px;color:var(--fgColor-muted);margin:0}
+.kpi-meter{display:flex;gap:2px;height:8px;margin:6px 0 2px}
+.kpi-meter span{display:block;height:100%;border-radius:4px}
+@media (max-width:543px){.kpi--hero{grid-column:auto}}
+
+/* cards */
+.dash-grid{display:grid;gap:16px;grid-template-columns:repeat(12,minmax(0,1fr))}
+.dash-grid>.Box{min-width:0}
+.span-12{grid-column:span 12}.span-7{grid-column:span 7}.span-6{grid-column:span 6}.span-5{grid-column:span 5}
+@media (max-width:1011px){.dash-grid>.Box{grid-column:span 12}}
+.Box-header .Box-title{font-size:16px}
+.takeaway{margin:4px 0 0;color:var(--fgColor-muted);font-size:14px}
+.takeaway strong{color:var(--fgColor-default)}
+.chart{width:100%;min-height:120px}
+.chart.is-empty{min-height:0}
+.note{margin:8px 0 0;font-size:12px;color:var(--fgColor-muted)}
+.empty{padding:24px 0;text-align:center;color:var(--fgColor-muted)}
+
+/* legends: the mark beside the text carries the colour, the text stays in text colours */
+.legend{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;padding:0;margin:0 0 4px;font-size:12px;
+  color:var(--fgColor-muted)}
+.legend li{display:flex;align-items:center}
+.swatch{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;flex:none}
+.swatch--faded{opacity:.35}
+.swatch--line{height:2px;width:14px;border-radius:1px}
+.swatch--dash{height:0;width:14px;border-top:2px dashed var(--fgColor-muted);background:none!important}
+.swatch--tick{width:2px;height:10px;border-radius:1px}
+
+/* tall segmented bar */
+.segbar{display:flex;gap:2px;height:28px;margin:8px 0 12px}
+.segbar span{display:block;height:100%;border-radius:4px;font-size:12px;font-weight:600;line-height:28px;
+  padding:0 6px;white-space:nowrap;overflow:visible;min-width:2px}
+.segbar span.no-label{font-size:0;padding:0}
+.outcomes{list-style:none;margin:0;padding:0}
+.outcomes li{display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:baseline;padding:8px 0;
+  border-top:1px solid var(--borderColor-muted)}
+.outcomes li:first-child{border-top:0}
+.outcomes .swatch{align-self:center}
+.outcomes .what{font-size:14px}
+.outcomes .what small{display:block;color:var(--fgColor-muted);font-size:12px}
+.outcomes .count{font-weight:600;font-variant-numeric:tabular-nums;text-align:right}
+.outcomes .count small{display:block;font-weight:400;color:var(--fgColor-muted);font-size:12px}
+
+/* tooltips (ECharts puts them in the page, so Primer tokens apply) */
+.tip{font-size:12px;line-height:1.5;min-width:180px;max-width:280px;white-space:normal}
+.tip-title{font-weight:600;font-size:13px;margin-bottom:2px}
+.tip-sub{color:var(--fgColor-muted);margin-bottom:4px}
+.tip-row{display:flex;align-items:center;gap:6px}
+.tip-row strong{font-variant-numeric:tabular-nums}
+.tip-row span.tip-label{color:var(--fgColor-muted)}
+.tip-key{display:inline-block;width:12px;height:2px;border-radius:1px;flex:none}
+.tip-hint{margin-top:4px;color:var(--fgColor-muted)}
+
+/* quality rules */
+.rules{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:12px 0 0;font-size:12px}
+.rules dt{font-weight:600}
+.rules dd{margin:0;color:var(--fgColor-muted)}
+
+/* tables */
+.table-view summary{cursor:pointer;font-size:12px;color:var(--fgColor-muted)}
+.table-view[open] summary{margin-bottom:8px}
+.table-scroll,.table-view>div{overflow-x:auto}
+table.data{width:100%;border-collapse:collapse;font-size:13px}
+table.data th,table.data td{padding:6px 8px;border-bottom:1px solid var(--borderColor-muted);text-align:left;
+  white-space:nowrap;vertical-align:middle}
+table.data thead th{color:var(--fgColor-muted);font-weight:600;font-size:12px;position:sticky;top:0;
+  background:var(--bgColor-default)}
+table.data .num{text-align:right;font-variant-numeric:tabular-nums}
+table.data tbody tr:hover{background:var(--bgColor-muted)}
+table.data th button{all:unset;cursor:pointer;display:inline-flex;gap:4px;align-items:center}
+table.data th button:focus-visible{outline:2px solid var(--focus-outlineColor,var(--fgColor-accent));outline-offset:2px}
+table.data th[aria-sort] button::after{content:"";width:0;height:0;border:4px solid transparent}
+table.data th[aria-sort=ascending] button::after{border-bottom-color:currentColor;margin-top:-4px}
+table.data th[aria-sort=descending] button::after{border-top-color:currentColor;margin-top:4px}
+.table-scroll{max-height:640px;overflow:auto}
+.mono{font-family:var(--fontStack-monospace,ui-monospace,monospace);font-size:12px}
+.mini{display:inline-flex;gap:1px;width:64px;height:6px;vertical-align:middle;margin-right:6px;
+  background:var(--bgColor-neutral-muted,#eee);border-radius:3px;overflow:hidden}
+.mini span{display:block;height:100%}
+
+.terms{display:grid;grid-template-columns:minmax(140px,max-content) 1fr;gap:6px 16px;font-size:14px;margin:0 0 12px}
+.terms dt{font-weight:600}.terms dd{margin:0;color:var(--fgColor-muted)}
+@media (max-width:543px){.terms{grid-template-columns:1fr}.terms dd{margin-bottom:8px}}
+
+.is-loading .chart{opacity:.5}
+
+/* where the missing listings are */
+.where{margin:16px 0 0}
+.where h3{font-size:12px;font-weight:600;color:var(--fgColor-muted);margin:0 0 6px}
+.where ol{list-style:none;margin:0;padding:0}
+.where li{display:grid;grid-template-columns:86px 1fr 52px;gap:8px;align-items:center;font-size:12px;padding:3px 0}
+.where .track{height:8px;border-radius:4px;background:var(--bgColor-neutral-muted,rgba(175,184,193,.2));overflow:hidden}
+.where .track span{display:block;height:100%;border-radius:4px}
+.where .count{text-align:right;font-variant-numeric:tabular-nums}

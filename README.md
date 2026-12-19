@@ -3,7 +3,8 @@
 When the EU sanctions someone, how long until that listing reaches the consolidated list that banks load, and what
 arrives different from the legal act?
 
-**Page:** <https://prathviraj080.github.io/eu-sanctions-lag/> · **Dataset:**
+**Page:** <https://prathviraj080.github.io/eu-sanctions-lag/> · **Dashboard:**
+<https://prathviraj080.github.io/eu-sanctions-lag/dashboard.html> · **Dataset:**
 <https://prathviraj080.github.io/eu-sanctions-lag/dataset/> · **Data as of:** 14 December 2026
 
 > This is research data, not a screening tool. Don't use it to check a person or a company. For compliance, always

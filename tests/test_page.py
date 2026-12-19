@@ -112,7 +112,15 @@ def test_each_part_without_its_data_says_so_and_shows_no_number():
     }  # fmt: skip
     assert page.valid(summary, page.SCHEMA["summary"]) == []
     empty = render.pages({})
-    assert set(empty) == {"index.html", "method.html", "corrections.html", "style.css"}
+    assert set(empty) == {
+        "index.html",
+        "method.html",
+        "corrections.html",
+        "dashboard.html",
+        "feed.html",
+        "style.css",
+        "shell.css",
+    }
     assert empty["index.html"].count('class="missing"') == 3
     assert 'class="lead"' not in empty["index.html"]
     only_acts = render.pages({"acts": [act]})
@@ -158,3 +166,22 @@ def test_what_stands_is_shown_apart_from_what_arrived_wrong():
     assert "2 of 2 drawn differ from the act" in text
     assert "Duplicate" not in text and "Same in the act" not in text
     assert "no, replaced" in render.act_page(invented_act(), None)
+
+
+def test_every_page_has_the_same_shell():
+    """One app: every page, the dashboard and the dataset page included, has the same header."""
+    from sanctions_lag import dataset
+
+    def header(html: str) -> str:
+        part = html[html.index('<header class="Header') : html.index("</header>")]
+        return re.sub(r' aria-current="page"|(\.\./)+', "", part)
+
+    built = render.pages({"acts": [invented_act()]})
+    pages = {k: v for k, v in built.items() if k.endswith(".html")}
+    empty = dict.fromkeys(dataset.CSV_FILES, "a\n")
+    pages["dataset/index.html"] = dataset.index_html(empty, "2026-02-11")
+    shells = {header(html) for html in pages.values()}
+    assert len(shells) == 1, sorted(pages)
+    for path, html in pages.items():
+        assert html.count('aria-current="page"') <= 1, path
+        assert 'href="' + "../" * path.count("/") + 'vendor/primer-21.5.1.css"' in html, path

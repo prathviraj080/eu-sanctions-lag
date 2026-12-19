@@ -1,0 +1,36 @@
+<div class="page-head">
+  <h1>Feed: new acts and stalled ones</h1>
+  <p class="page-sub" id="feed-updated">Loading the feed…</p>
+</div>
+
+<div class="feed-layout">
+  <section class="Box feed-subscribe" aria-labelledby="h-subscribe">
+    <div class="Box-header"><h2 class="Box-title" id="h-subscribe">Subscribe</h2></div>
+    <div class="Box-body">
+      <p>Get an alert when the EU publishes an act that adds names, and when an act is still not complete
+        180 days later. Paste this address into any feed reader:</p>
+      <div class="feed-url">
+        <input class="form-control input-sm input-block mono" id="feed-url" type="text" readonly
+          value="feed.xml" aria-label="Address of the feed">
+        <button type="button" class="btn btn-sm" id="feed-copy">Copy</button>
+      </div>
+      <p class="mt-2 mb-0"><a href="feed.xml">Open the Atom file</a> · Each entry holds an act number, a
+        programme code and counts, never a name.</p>
+    </div>
+  </section>
+
+  <section class="Box feed-entries" aria-labelledby="h-entries">
+    <div class="Box-header d-flex flex-wrap flex-items-center gap-2">
+      <h2 class="Box-title flex-auto" id="h-entries">Announcements <span class="Counter" id="feed-count"></span></h2>
+      <div class="BtnGroup" role="group" aria-label="Which announcements">
+        <button type="button" class="BtnGroup-item btn btn-sm selected" data-kind="all" aria-pressed="true">All</button>
+        <button type="button" class="BtnGroup-item btn btn-sm" data-kind="new" aria-pressed="false">New acts</button>
+        <button type="button" class="BtnGroup-item btn btn-sm" data-kind="stalled" aria-pressed="false">Stalled</button>
+      </div>
+    </div>
+    <ol class="feed-list" id="feed-list" aria-live="polite">
+      <li class="Box-row color-fg-muted">Loading…</li>
+    </ol>
+    <noscript><div class="Box-row">This list needs JavaScript. <a href="feed.xml">Read the feed file</a> instead.</div></noscript>
+  </section>
+</div>
