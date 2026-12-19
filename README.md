@@ -42,7 +42,8 @@ make check     # lint, tests and plan consistency
 **Updated by hand; last update: see `data/last-updated.txt`.** On 18 December 2026 the Commission's feed and file
 links (`webgate.ec.europa.eu/fsd/fsf`) began to send every client, from GitHub's runners and from the owner's computer
 alike, to an EU Login page. EUR-Lex still answers. So the schedule in `daily.yml` is off, and the Commission's list is
-saved by a person. No number depends on OpenSanctions' copy. `probe.yml` shows by hand which hosts answer GitHub.
+saved by a person. No number depends on OpenSanctions' copy. The schedule must never be switched back on with OpenSanctions as
+the source (decision 52). `probe.yml` shows by hand which hosts answer GitHub.
 
 ### How to update
 

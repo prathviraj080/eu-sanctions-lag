@@ -9,6 +9,7 @@ name: daily
 # EUR-Lex (publications.europa.eu) answers. When the Commission's link works again, add under `on:`
 #   schedule: [{cron: "23 6 * * *"}]
 # after checking with the probe workflow and one manual run.
+# Never switch it on with OpenSanctions as the source, even while EU Login blocks the Commission (decision 52).
 on:
   workflow_dispatch:
 
