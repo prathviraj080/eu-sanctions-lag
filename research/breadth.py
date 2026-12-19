@@ -1,6 +1,7 @@
 """Is October an exception? Look for the new names of every EU sanctions act since 1 April 2026.
 
-A first look, not the full measurement: Phase 4 does that with written definitions. For each act it
+A first look, not the full measurement: src/sanctions_lag/arrival.py does that with written
+definitions. For each act it
 
 1. reads the annex rows that stand under an instruction to add entries,
 2. compares that number with the one in the act's own recitals, where the recitals give one,

@@ -67,7 +67,7 @@ def records(found):
     return sorted({(kind, eu_id, new_id) for kind, eu_id, new_id, *_ in found})
 
 
-# --- noise (P3.2) -------------------------------------------------------------------------------
+# --- noise --------------------------------------------------------------------------------------
 
 
 def test_moved_items_spelling_and_word_order_are_noise_and_the_rest_is_real():
@@ -95,7 +95,7 @@ def test_a_single_word_never_counts_as_word_order():
     assert changes.noise(rows) == ["real", "real"]
 
 
-# --- changes (P3.1) and the check ---------------------------------------------------------------
+# --- changes and the check ----------------------------------------------------------------------
 
 
 def test_changes_name_every_record_and_field(db):
@@ -149,7 +149,7 @@ def test_the_check_fails_when_a_change_is_missing_or_wrong(db, monkeypatch):
     assert changes.check(db)[1]  # a query that misses fields that appear or go is caught
 
 
-# --- history (P3.3) and lookup (P3.4) -----------------------------------------------------------
+# --- history and lookup -------------------------------------------------------------------------
 
 
 def test_history_gives_first_seen_last_changed_and_gone(db):

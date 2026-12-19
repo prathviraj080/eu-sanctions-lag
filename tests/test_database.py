@@ -32,7 +32,7 @@ def entity(xml):
     return ElementTree.fromstring(EXPORT.format(when="x", body=xml))[0]
 
 
-# --- fields and content ------------------------------------------------------------------------
+# --- fields and content -------------------------------------------------------------------------
 
 
 def test_order_and_spaces_do_not_change_the_content():
@@ -118,7 +118,7 @@ def test_a_copy_that_disappears_is_merged_into_the_record_that_stays():
     assert database.link(versions) == [("EU.2", "EU.1", "merged", "number", "v3")]
 
 
-# --- building and checking ---------------------------------------------------------------------
+# --- building and checking ----------------------------------------------------------------------
 
 
 def save(data, day, source, xml, manifest):

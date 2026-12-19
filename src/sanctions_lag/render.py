@@ -1,4 +1,4 @@
-"""HTML for the page (Phase 7), from the JSON files of `page` alone.
+"""HTML for the page, from the JSON files of `page` alone.
 
 `pages(files)` gives every file of the site as text: the overview, a page per act, the method
 and the style sheet. A JSON file that is missing or fails its schema is left out of `files`, and
@@ -217,7 +217,7 @@ def status_word(act: dict) -> str:
     return f"{swatch}{escape(word)}"
 
 
-# --- the overview --------------------------------------------------------------------------------
+# --- the overview -------------------------------------------------------------------------------
 
 
 def answer(s: dict) -> str:
@@ -464,7 +464,7 @@ def checked_text(q: dict) -> str:
 
 
 def gone_text(s: dict, versions: list[dict]) -> str:
-    """For each rule with hits that no longer stand: what happened to them (B8)."""
+    """For each rule with hits that no longer stand: what happened to them."""
     items = ""
     for q in s["quality"]:
         if q["standing"] >= q["hits"]:
@@ -544,7 +544,7 @@ def overview(files: dict) -> str:
     return layout(title, "\n".join(p for p in parts if p), as_of=s["as_of"] if s else None)
 
 
-# --- a page per act ------------------------------------------------------------------------------
+# --- a page per act -----------------------------------------------------------------------------
 
 
 DETAILS_TEXT = (
@@ -669,7 +669,7 @@ def act_page(act: dict, s: dict | None) -> str:
     return layout(f"Act {act['act']}: arrival in the EU list", body, 1, s["as_of"] if s else None)
 
 
-# --- the method ----------------------------------------------------------------------------------
+# --- the method ---------------------------------------------------------------------------------
 
 
 def method(files: dict) -> str:

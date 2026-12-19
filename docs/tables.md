@@ -1,7 +1,7 @@
 # Tables
 
-Decided on 14 December 2026 after the architect's review (decision 28). It follows [definitions.md](definitions.md). P2.6
-built it in `src/sanctions_lag/database.py` (decision 31).
+Fixed on 14 December 2026. It follows [definitions.md](definitions.md) and is built by
+`src/sanctions_lag/database.py`.
 
 One DuckDB file, `data/work/sanctions.duckdb`. It holds names, so Git ignores it. `make db` deletes it, builds it again
 from the saved files in about 25 seconds, and runs the checks below. Nothing is ever edited by hand inside it.
@@ -19,15 +19,15 @@ from the saved files in about 25 seconds, and runs the checks below. Nothing is 
 
 - **Why split content from versions:** 19 versions have 117,007 records, but only 6,598 differ once the order
   of the elements and extra spaces are ignored. Without that step, 1,266 to 4,422 records seem to change in most
-  versions. With it, 40 changed in all 19. So Phase 3 compares two `content_id`s and then only their fields.
-- **`record_field` is long and narrow,** so that Phase 3 can name any changed field without a list of columns.
+  versions. With it, 40 changed in all 19. So the comparison of versions compares two `content_id`s and then only their fields.
+- **`record_field` is long and narrow,** so that the comparison of versions can name any changed field without a list of columns.
   - `element` is the full path, such as `nameAlias/remark`.
   - `item_id` is the EU's own `logicalId` of the nearest parent that has one. Without it, a remark or contact detail would
     lose the name, birth date or address that it belongs to.
   - `place` numbers repeated children, after sorting them by value.
 - **Views give it normal columns again:** `record_name`, `record_birth` and `record_number`.
 - **The view `listing`** gives each EU ID its `listing_id`, through the "reissued" links only: the first EU ID of the
-  listing. It serves Phase 3 and the lookup, never an arrival.
+  listing. It serves the comparison of versions and the lookup, never an arrival.
 - **`list_day`** takes the Commission's own file where a day has both sources. **`content_id`** is the start of the SHA-1 of
   the record's sorted fields, so the same content always gets the same ID.
 - **"unclear"** links keep what a disappeared record shared a name with when nothing else settled it. They join no listing.
@@ -47,20 +47,20 @@ from the saved files in about 25 seconds, and runs the checks below. Nothing is 
   `row_printed` must be unique together as well.
 - **`base` is a column,** because every act so far has one base regulation. An act with two is "cannot tell" until handled.
 - **`action`** is added, replaced or deleted. It is in `row_id` because an act may delete entry 5 and add a new one.
-  Published listings are the rows with "added", so for them act, annex, section and row number are unique, as P2.6 asks.
+  Published listings are the rows with "added", so for them act, annex, section and row number are unique.
 - **`section`** is `person` or `entity`, taken from the heading. The annex is needed too: 2026/2278 adds people to two annexes.
 - **`row_printed`** is the number in the first text. Acts without numbers get `p1`, `p2` and so on, by place.
 - **`source`** in `annex_field` is the act or the correction, so both spellings stay.
 - **`moved_from`** is the row that the same act deletes under the same name, as in 2026/2191. Such a row is no new listing.
-- **`repeat_of` and deleted on stay empty** until Phase 4 fills them.
+- **`repeat_of` and deleted on stay empty** until the arrival step fills them.
 - **Two tables are kept by hand,** in Git and without names. `reference/annex_feed.csv` becomes `annex_feed`, and
   `reference/base_regulation.csv` gives each base regulation its decision and its programme in the list. An annex that isn't
   in the first makes an act "cannot tell".
 - **Everything else about the acts** comes from `data/acts.json` and `annexes.read_all`, which gives the rows and fields as below.
 
-`row_id` holds no personal details, so P8.4 can publish it.
+`row_id` holds no personal details, so the daily job can publish it.
 
-## Added by Phase 3
+## Changes between versions
 
 | View or function | One row per | Holds |
 |---|---|---|
@@ -72,15 +72,14 @@ from the saved files in about 25 seconds, and runs the checks below. Nothing is 
   day of the version whose content differs from the one before; it is empty for a record that never changed.
 - **Kinds:** added, removed, changed, and reissued, which follows the view `listing` (reissued links only). A merged,
   split or unclear record shows as removed or added.
-- **Labels:** real, or the noise "moved", "spelling" or "word order" (decision 32).
+- **Labels:** real, or the noise "moved", "spelling" or "word order".
 - `python -m sanctions_lag.changes check` (in `make db`) applies the changes to each version and must get the next one.
   `make lookup ID=... DAY=...` answers U2.
 
-## Added by Phase 4
+## Arrivals
 
 `python -m sanctions_lag.arrival` (run by `make db` and `make arrivals`) fills the table `arrival` and writes
-`data/arrivals.csv`. `... arrival check` checks both. The rules are in [definitions.md](definitions.md), the choices
-in decision 33.
+`data/arrivals.csv`. `... arrival check` checks both. The rules are in [definitions.md](definitions.md).
 
 | Table | One row per | Key | Holds |
 |---|---|---|---|
@@ -91,7 +90,7 @@ in decision 33.
   `normalised`, `similar` or `number`, see definitions), and `number` if a long number is shared as well. **`kind`** is the record's `subjectType` on arrival, so a company that arrived as a person shows.
 - **`note`:** for already listed or awaited rows, the earlier party: "in the list before the act as EU.x" or
   "repeats row X". For arrived rows, "in the list before the act" if that EU ID was there before, as UN listings can be.
-- It uses no listing ID, so P8.4 can run from the current list alone. The check confirms that leaving out the newest
+- It uses no listing ID, so the daily job can run from the current list alone. The check confirms that leaving out the newest
   version changes no earlier arrival.
 
 ### `data/arrivals.csv`, one row per act (U1)
@@ -123,9 +122,9 @@ value and on any full name of the newest list.
 | `age` | `as_of` minus `published`, in days |
 | `as_of` | the last day on which we checked which list version was current |
 
-## Added by Phase 5
+## Judged pairs and gaps
 
-`python -m sanctions_lag.judging` (decision 35) draws the pairs for judging, freezes the answers and compares them.
+`python -m sanctions_lag.judging` draws the pairs for judging, freezes the answers and compares them.
 
 | File | Committed | Holds |
 |---|---|---|
@@ -133,11 +132,11 @@ value and on any full name of the newest list.
 | `data/work/judging/judge-a.jsonl`, `judge-b.jsonl` | no | per pair: `pair`, `same` (true, false or null), `why` |
 | `data/work/judging-key.json` | no | seed, newest version, cut-off, strata sizes, and per pair its `row_id`, `eu_id`, `content_id`, stratum, step and score |
 | `data/judging.json` | yes | the key, both judges' `same` per pair, and the SHA-256 of the four judging files |
-| `data/work/judging-tune/`, `data/work/judging-tune-key.json`, `data/judging-tune.json` | as above | the same for the 15 tuning pairs t001 to t015 (decision 37); the key also gives each pair's shared `births` and `numbers` |
+| `data/work/judging-tune/`, `data/work/judging-tune-key.json`, `data/judging-tune.json` | as above | the same for the 15 tuning pairs t001 to t015; the key also gives each pair's shared `births` and `numbers` |
 
-`... judging measure` reads both freezes and prints the cut-off, precision and recall per step (P5.3, decision 38).
+`... judging measure` reads both freezes and prints the cut-off, precision and recall per step.
 
-### `data/gaps.csv`, one row per gap (P5.4, decision 39)
+### `data/gaps.csv`, one row per gap
 
 Published. Written by `python -m sanctions_lag.arrival` next to `data/arrivals.csv` and checked by `... arrival check`.
 It holds row IDs, act numbers, EU IDs, dates, counts and fixed words only; `tests/test_arrival.py` fails on any other
@@ -155,7 +154,7 @@ value, on evidence that fits no template, and on any full name of the newest lis
 | `note` | for rows not arrived whose party is in the list under another programme: "in the list under P as EU ID", and for a move made by two acts ", an entry that act deleted on day". Empty otherwise |
 | `as_of` | the last day on which we checked which list version was current |
 
-## Checks in P2.7
+## Database checks
 
 1. Every key above is unique, and every row that points to another table finds it.
 2. `list_record` has as many rows per version as the XML has records, and the fields of each version give back its names.
@@ -168,11 +167,11 @@ value, on evidence that fits no template, and on any full name of the newest lis
 
 `make db` runs them on the real files, and `tests/test_database.py` on invented ones, including a broken copy.
 
-## Added by Phase 6
+## Quality
 
-`python -m sanctions_lag.quality` (`make quality`) writes the hits of the quality rules (decision 40, definitions
+`python -m sanctions_lag.quality` (`make quality`) writes the hits of the quality rules (definitions,
 "Quality rules"); `... quality check` fails if the file is out of date, and `... quality sample` gives the hits drawn
-for P6.3.
+for checking by hand.
 
 ### `data/quality.csv`, one row per hit
 
@@ -186,13 +185,13 @@ any other value, on evidence that fits no template, and on any full name of the 
 | `row_id` | the annex row the record answered, if it answered one |
 | `eu_id` | the record. For a duplicate the first of the pair; the other is in the evidence |
 | `evidence` | one fixed sentence per rule, with dates, IDs and counts |
-| `checked` | `no` (possibly wrong), or the verdict of P6.3 against the official act: `real` or `not real` |
+| `checked` | `no` (possibly wrong), or the verdict by hand against the official act: `real` or `not real` |
 | `as_of` | the last day on which we checked which list version was current |
 
-### `data/quality-check.csv`, one row per hit drawn for P6.3
+### `data/quality-check.csv`, one row per hit checked by hand
 
 Written by `uv run python research/quality_check.py`, which checks each drawn hit against the official act without the
-rules' code (decision 40). Published. `tests/test_quality.py` allows only the template words in `facts`.
+rules' code. Published. `tests/test_quality.py` allows only the template words in `facts`.
 
 | Column | Meaning |
 |---|---|
@@ -200,10 +199,10 @@ rules' code (decision 40). Published. `tests/test_quality.py` allows only the te
 | `verdict` | real, not real or cannot tell |
 | `facts` | what the check found: counts of citations, dates of the text and the list, the section, shared numbers and names counted, entries of the consolidated text |
 
-### `data/details.csv`, one row per act and detail (P6.4)
+### `data/details.csv`, one row per act and detail
 
 Written by `make quality`. Published. Act numbers, fixed words, counts and a date only; `tests/test_quality.py` fails on
-any other value. Definitions in `docs/definitions.md`, "Identifying details per act"; decision 41. A share is `published`
+any other value. Definitions in `docs/definitions.md`, "Identifying details per act". A share is `published`
 / `listings` or `arrived` / `arrived_listings`.
 
 | Column | Meaning |
@@ -216,10 +215,10 @@ any other value. Definitions in `docs/definitions.md`, "Identifying details per 
 | `arrived` | of those, how many give the detail in the record they arrived as |
 | `lost` | arrived listings that give it in the act and not in the record |
 | `gained` | arrived listings that give it in the record and not in the act |
-| `differs` | birth date only: arrived listings whose act and record both give a full birth date, with none in common (B6). Empty for the other details, which aren't compared by value |
+| `differs` | birth date only: arrived listings whose act and record both give a full birth date, with none in common. Empty for the other details, which aren't compared by value |
 | `as_of` | the last day on which we checked which list version was current |
 
-### `data/quality-history.csv`, one row per saved version and rule (P6.5)
+### `data/quality-history.csv`, one row per saved version and rule
 
 Written by `make quality`. Published. SHA-1s, days, rules and counts only. Decision 41.
 
@@ -233,20 +232,20 @@ Written by `make quality`. Published. SHA-1s, days, rules and counts only. Decis
 | `standing` | hits whose record still shows the problem in that version; for kind and listing date, those not yet fixed |
 | `as_of` | the last day on which we checked which list version was current |
 
-## Added by Phase 7: the page
+## The page
 
 `make page` writes `site/data/*.json` and the site. The schema with every key is `SCHEMA` in
 `src/sanctions_lag/page.py`; `python -m sanctions_lag.page check` says whether the files are current and valid.
 
 | File | Holds |
 |---|---|
-| `summary.json` | as of, the headline for EU and UN acts (decision 28), listings, gaps per reason, hits per rule with how many were drawn and real, the latest act with awaited rows, the October acts, stalled acts, the newest version |
+| `summary.json` | as of, the headline for EU and UN acts, listings, gaps per reason, hits per rule with how many were drawn and real, the latest act with awaited rows, the October acts, stalled acts, the newest version |
 | `acts.json` | one object per act: the columns of `arrivals.csv` (without `days_from`, `as_of`), arrivals as a running count per version day, gaps per reason, quality hits (rule, record ID, row ID, checked) and the rows of `details.csv` |
 | `versions.json` | one object per list version: first day in use, records, added, removed, reissued and changed records against the version before (changed includes noise only), awaited listings first seen in it, and the hits of each rule (`quality-history.csv`) |
 
 Quality hits on acts we don't track (19 of 182 on 14 December: 2 act dates, 5 duplicates of older acts, 12 references) count in `summary.json` only.
 
-## Added by Phase 8: the package
+## The dataset package
 
 `make dataset` (`sanctions_lag.dataset`, `sanctions_lag.feed`) writes what is published for reuse; `make compare` is for
 other people's computers. Decision 45. The columns of every CSV file are described in `DESCRIBED` in
@@ -260,14 +259,14 @@ other people's computers. Decision 45. The columns of every CSV file are describ
 | `site/dataset/YYYY-MM-DD/` | the same without `index.html`, kept for the first run of a month |
 | `site/feed.xml`, `CITATION.cff` | the Atom feed, and how to cite |
 
-## Added by P8.4: the daily state
+## The daily state
 
 Decision 46. `make state` writes these from the database and proves that replaying every saved version equals it. The
 daily job (`sanctions_lag.daily run`) then moves them one day at a time. No file holds a name.
 
 | File | One row per | Holds |
 |---|---|---|
-| `data/rows.csv` | added annex row (act, annex, section, row number) | `row_id`, `act`, `annex`, `section`, `row_number`, `status` (arrived, already listed, awaited, moved, not a new listing), `first_seen` (the day of the list version that answered it), `record_id`, `list_checksum` (SHA-1 of that version), `how`, `kind`, `note` (a record ID or row ID, in fixed words; on an awaited row "in the list before the act" is only a possible link, by a name or one number, never confirmed, decision 33; `gaps.csv` says "possibly"), `as_of` |
+| `data/rows.csv` | added annex row (act, annex, section, row number) | `row_id`, `act`, `annex`, `section`, `row_number`, `status` (arrived, already listed, awaited, moved, not a new listing), `first_seen` (the day of the list version that answered it), `record_id`, `list_checksum` (SHA-1 of that version), `how`, `kind`, `note` (a record ID or row ID, in fixed words; on an awaited row "in the list before the act" is only a possible link, by a name or one number, never confirmed; `gaps.csv` says "possibly"), `as_of` |
 | `data/days.csv` | day on which the list was checked | `day`, `version`, `source` |
 | `data/versions.csv` | list version | `version` (SHA-1), `generated_at`, `records` |
 | `data/first-seen.csv` | record ID ever seen | `record_id`, `first_seen` (generated day of the first version; 1 April 2026 means "on or before") |

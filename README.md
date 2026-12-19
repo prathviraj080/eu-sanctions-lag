@@ -1,103 +1,135 @@
-# sanctions-lag
+# EU sanctions lag
 
-When the EU sanctions someone, how long until that name is in the list banks load, and what arrives
-wrong?
+When the EU sanctions someone, how long until that listing reaches the consolidated list that banks load, and what
+arrives different from the legal act?
 
-**Status:** public. Page: <https://prathviraj080.github.io/eu-sanctions-lag/>. Repository: <https://github.com/prathviraj080/eu-sanctions-lag>.
+**Page:** <https://prathviraj080.github.io/eu-sanctions-lag/> · **Dataset:**
+<https://prathviraj080.github.io/eu-sanctions-lag/dataset/> · **Data as of:** 14 December 2026
 
-On 12 October 2026 the EU announced 1,569 new listings linked to Russia's arms industry. Two months
-later, we could find 7 of those names in the EU's public list, and those look like older listings or namesakes. We don't
-know why. The rest may simply be late: 59 days had passed, and six other acts took 70 to 175 days. The
-[findings](docs/findings.md) hold the evidence, which passed an independent review.
+> This is research data, not a screening tool. Don't use it to check a person or a company. For compliance, always
+> use the official sources.
 
-> This is a research project, not a screening tool. Always use the official sources for compliance.
+## Findings
 
-## What you get
+Of the 31 EU acts that added new listings and were at least 30 days old on 11 December 2026:
 
-- **A page** with one line per EU act: when it was published, when its listings reached the consolidated list that
-  banks load, and what arrived different from the act (`site/index.html`; built by `make page`).
-- **An open dataset** in `site/dataset/`: CSV files with column descriptions, a Data Package and `CITATION.cff`.
-  It holds counts, dates, act numbers, row IDs and record IDs. **It holds no names.**
-- **A feed** of new acts and stalled ones (`site/feed.xml`).
-- **A check of your own list** against ours, on your own computer, nothing uploaded:
-  `make compare LIST=yours.csv` (plain Python 3.9, no installation).
-- **A daily job, run by hand for now** (see below; `make update`, `.github/workflows/daily.yml`) that moves `data/rows.csv`, `data/arrivals.csv` and the feed forward
-  one day, from the public files and the Commission's current list. It keeps no raw file.
+- **15 had arrived in full, 1 in part and 15 not at all.** Only 5 were complete within 30 days.
+- **Complete acts took 1 to 175 days** to arrive.
+- **On 12 October 2026 the EU announced 1,569 listings** linked to Russia's arms industry (act 2026/2281). Two months
+  later, 7 matching names could be found in the public list, and those look like older listings or namesakes. The
+  cause is unknown; the act may simply be late, since six other acts took 70 to 175 days.
+- **Of 576 listings that arrived, some arrived wrong:** 51 companies came in as people, 106 records carry an act date
+  that differs from the Official Journal, and 8 parties have two records. Each difference was checked against the
+  official text.
 
-## Try it
+A difference between the list and an act is not called an error until the Commission says which text is right.
+[docs/findings.md](docs/findings.md) has the evidence for each point, how sure we are, and the ideas that turned out
+wrong.
 
-You need [uv](https://docs.astral.sh/uv/).
+## The data
+
+Everything published holds counts, dates, act numbers, row IDs and the EU's record IDs. **It holds no names.**
+
+| File | One row per |
+|---|---|
+| `arrivals.csv` | act: published, arrived, days and status |
+| `gaps.csv` | awaited listing not in the list 30 days after its act, with the reason |
+| `quality.csv` | record that arrived different from its act, or from the list's own rules |
+| `quality-check.csv` | quality hit drawn and checked by hand against the official act |
+| `quality-history.csv` | saved list version and quality rule |
+| `details.csv` | act and identifying detail (birth date, alias, number): given in the act, kept in the list |
+| `listings.csv` | EU record ID, with the day it first appeared in a saved version |
+| `columns.csv` | column of every file, with its description |
+
+They are in [`site/dataset/`](site/dataset/), with a [Data Package](site/dataset/datapackage.json) descriptor. Each
+release is also kept in a dated folder, such as `site/dataset/2026-12-14/`, that is never overwritten, so a citation
+can name a version. Cite it with [CITATION.cff](CITATION.cff). The page also offers an Atom feed of new and stalled
+acts: [`site/feed.xml`](site/feed.xml).
+
+The terms used (arrived, awaited, stalled, already listed, the matching steps and the quality rules) are defined in
+[docs/definitions.md](docs/definitions.md). The tables and files are described in [docs/tables.md](docs/tables.md),
+the sources in [docs/data-sources.md](docs/data-sources.md).
+
+### Check your own list
+
+Compare a list you hold with ours on your own computer; nothing is uploaded. It needs plain Python 3.9 or later.
 
 ```sh
-make setup     # install
-make archive   # download the list history; the first run takes a while
-make october   # reproduce the finding above
-make db        # rebuild the database from the saved files, and check it
-make state     # write the daily job's state files, and prove that replaying every version equals the database
-make check     # lint, tests and plan consistency
+make compare LIST=yours.csv            # or DAY=2026-12-14 for an earlier version
 ```
 
-## Where the daily job runs
+## How it works
 
-**Updated by hand; last update: see `data/last-updated.txt`.** On 18 December 2026 the Commission's feed and file
-links (`webgate.ec.europa.eu/fsd/fsf`) began to send every client, from GitHub's runners and from the owner's computer
-alike, to an EU Login page. EUR-Lex still answers. So the schedule in `daily.yml` is off, and the Commission's list is
-saved by a person. No number depends on OpenSanctions' copy. The schedule must never be switched back on with OpenSanctions as
-the source (decision 52). `probe.yml` shows by hand which hosts answer GitHub.
+1. **Acts.** Every EU sanctions act since 1 April 2026 is found on EUR-Lex, and each annex row that adds a listing is
+   read from the official text.
+2. **List versions.** Every version of the Commission's consolidated list is archived with its checksum.
+3. **Arrival.** For each new listing, the first list version with a record of the same programme that matches its name
+   or long number and cites the act. One matcher, with four steps (exact, normalised, similar, number), measured on
+   judged pairs.
+4. **Quality.** Five rules look for records that arrive with a wrong act date, listing date, kind, a duplicate or a
+   wrong reference; drawn hits are checked against the official act.
+5. **Output.** The CSV files, the page and the feed are built from these, and checked for names before they are
+   written.
 
-### How to update
+The page explains the method in plain words: [method](https://prathviraj080.github.io/eu-sanctions-lag/method.html).
 
-1. Sign in with EU Login in a browser and open the Commission's consolidated list of financial sanctions (the full XML,
-   not the feed). Save the file anywhere, such as `~/Downloads/list.xml`.
-2. Run `make update FILE=~/Downloads/list.xml`. It refuses a file that is not the full list (a sign-in page, a wrong
-   root element, too few records, no or a future generation date, older than the newest one saved). It then runs the
-   same steps as the daily job, with the same checks on every value it writes, and refuses on any problem. Nothing is
-   written then. Output holds counts only.
-3. It lists the files it will commit, which can only be `data/rows.csv`, `days.csv`, `versions.csv`, `first-seen.csv`,
-   `acts.json`, `arrivals.csv`, `last-updated.txt` and `site/feed.xml`, and asks "Commit and push these files?". Answer
-   `y`, or start with `PUSH=1` to skip the question: `make update FILE=... PUSH=1`.
-4. The list is also saved in `data/raw/` (not committed) so a full rebuild can use it. The page `site/index.html` and
-   the dataset folder need the whole history: `make archive db arrivals quality page dataset state` on this computer,
-   then push `site/`. Until then the page keeps its "Data as of" date.
+## Reproduce it
 
-When the Commission's public link works again, `make daily-push` does the same without a saved file, and the schedule
-can go back into `daily.yml`.
+You need [uv](https://docs.astral.sh/uv/) and Python 3.13. Run `make help` for every target.
 
-## What the daily job does not do
+```sh
+make setup      # install
+make archive    # download the list history into data/raw/ (not committed); the first run takes a while
+make acts       # find and save the acts from EUR-Lex
+make db         # build the database from the saved files and check it
+make arrivals   # data/arrivals.csv and data/gaps.csv
+make quality    # data/quality.csv, details.csv, quality-history.csv
+make page dataset   # the page, the dataset folder and the feed
+make october    # reproduce the October finding from the official files alone
+make check      # lint and tests (on invented data only)
+```
 
-The job works from a clean copy, so it has no history of list versions. Each day it downloads the current list and the
-texts of the acts it needs, matches in memory, writes the rows and deletes the files. What needs every saved version
-(the changes between versions, the quality rules, the reasons for gaps, the page and the dataset folder) is rebuilt
-on a computer that holds the archive: `make archive db arrivals quality page dataset`. Until then the page shows the
-date of its last full build.
+Scripts in [`research/`](research/) each reproduce one finding; [docs/findings.md](docs/findings.md) names the
+script for each.
+
+### Updates
+
+Since 18 December 2026 the Commission's download links send every client to an EU Login page, so the scheduled daily
+job in [`.github/workflows/daily.yml`](.github/workflows/daily.yml) is off and updates are made by hand:
+
+1. Sign in with EU Login and save the full XML of the consolidated list of financial sanctions.
+2. Run `make update FILE=path/to/list.xml`. It refuses anything that is not a complete, newer list, runs the daily
+   steps with the same checks, and shows the files it will commit before asking to push.
+
+This moves `data/rows.csv`, `data/arrivals.csv` and the feed forward. The page and the dataset folder need the full
+archive and are rebuilt with `make archive db arrivals quality page dataset state`. Until then the page keeps its
+"Data as of" date. No published number depends on OpenSanctions' own data, and the daily job never uses it.
+
+## Repository layout
+
+| Path | What's in it |
+|---|---|
+| `src/sanctions_lag/` | the pipeline: fetching, reading acts, the database, matching, quality, page, dataset, feed |
+| `research/` | one script per finding |
+| `tests/` | tests on small invented lists, never real records |
+| `data/` | the pipeline's state: per-row results, record first-seen days, the archive manifest (checksums), judged pairs |
+| `reference/` | hand-checked tables: base regulations per programme, and which annexes the list covers |
+| `site/` | the static page, the dataset folder and the feed, served by GitHub Pages |
+| `docs/` | findings, definitions, tables and data sources |
 
 ## Corrections
 
-Found a mistake? See [the corrections page](site/corrections.html): give the act number and a row ID or record ID, and
-a link to the official source. **Please don't paste names.** A difference between the list and an act is not an error
-until the Commission says which text is right.
+Found a mistake? Use the [corrections page](https://prathviraj080.github.io/eu-sanctions-lag/corrections.html) or
+[open an issue](https://github.com/prathviraj080/eu-sanctions-lag/issues/new/choose). Give the act number, a row ID or
+record ID, and a link to the official source. **Please don't paste names.**
 
 ## Licence and sources
 
-The code is under the MIT licence ([LICENSE](LICENSE)). Our data and the page text are under CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)); [docs/terms.md](docs/terms.md) reads the terms of every source. The data comes from the European Commission's consolidated list and the English texts on EUR-Lex.
-OpenSanctions (CC BY-NC 4.0) saved earlier versions of the list; no published number depends on its own data.
+- **Code:** MIT ([LICENSE](LICENSE)).
+- **Data and page text:** CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)).
+- **Sources:** the European Commission's consolidated list of persons, groups and entities subject to EU financial
+  sanctions (reused under Commission Decision 2011/833/EU), and the acts of the Official Journal on EUR-Lex. Versions
+  of the list before 12 December 2026 were archived by [OpenSanctions](https://www.opensanctions.org) (CC BY-NC 4.0),
+  which also served to check our work. All numbers are ours.
 
-## Find your way
-
-| File | What's in it |
-|---|---|
-| [PLAN.md](PLAN.md) | every phase and its tasks |
-| [PROGRESS.md](PROGRESS.md) | what is done, unfinished or blocking |
-| [AGENTS.md](AGENTS.md) | how people and LLMs should work here |
-| [notes/](notes/README.md) | what each phase left behind for the next one |
-| [docs/findings.md](docs/findings.md) | what we know, and how sure we are |
-| [docs/data-sources.md](docs/data-sources.md) | where the data comes from |
-| [docs/terms.md](docs/terms.md) | the terms of every source, and the licences |
-| [docs/commission-note.md](docs/commission-note.md) | a draft note to the Commission, not sent |
-| [docs/decisions.md](docs/decisions.md) | choices made, and why |
-
-## Credits
-
-- List data: the European Commission's consolidated list, and acts from EUR-Lex. Earlier list versions were saved by
-  [OpenSanctions](https://www.opensanctions.org) (CC BY-NC 4.0), which also helped us check our work.
-- Inspiration: [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) by Ruben de Groot.
+Inspired by [lean-dutch-law](https://github.com/degrootruben/lean-dutch-law) by Ruben de Groot.

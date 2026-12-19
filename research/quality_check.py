@@ -1,4 +1,4 @@
-"""P6.3: check the hits drawn from each quality rule against the official act, record by record.
+"""Check the hits drawn from each quality rule against the official act, record by record.
 
     uv run python research/quality_check.py
 
@@ -48,7 +48,7 @@ def to_date(match):
     return date(int(match[3]), int(match[2]), int(match[1]))
 
 
-# --- the list, from the saved XML -----------------------------------------------------------------
+# --- the list, from the saved XML ---------------------------------------------------------------
 
 
 @cache
@@ -114,7 +114,7 @@ def births(entity) -> set[str]:
     }
 
 
-# --- the official texts ---------------------------------------------------------------------------
+# --- the official texts -------------------------------------------------------------------------
 
 
 @cache
@@ -188,7 +188,7 @@ def same_party(row: dict, entity) -> str:
     return f"a name in the row {named}, {len(row['numbers'] & numbers(entity))} shared numbers"
 
 
-# --- per rule -------------------------------------------------------------------------------------
+# --- per rule -----------------------------------------------------------------------------------
 
 
 def check_act_date(hit, newest):

@@ -1,4 +1,4 @@
-"""Quality rules (Phase 6), each on small invented records, rows and citations."""
+"""Quality rules, each on small invented records, rows and citations."""
 
 import csv
 import gzip
@@ -134,7 +134,7 @@ def test_later_follows_reissued_and_split_ids():
 
 
 def test_details_of_an_annex_row_as_published():
-    """P6.4: a full birth date, an alias and a tax or registration number, from invented rows."""
+    """A full birth date, an alias and a tax or registration number, from invented rows."""
     row = [
         ("name", "Ivan Inventov"),
         ("name", "Russian: Иван Инвентов"),  # another script is no alias
@@ -186,7 +186,7 @@ def test_details_of_a_list_record():
 
 
 def test_an_arrived_birth_date_is_compared_by_value():
-    """B6: a record whose full birth date isn't the act's differs, even though both give one."""
+    """A record whose full birth date isn't the act's differs, even though both give one."""
     row = [("birth", "1970-01-02"), ("details", "Passport number: 1234567890")]
     dotted = [("details", "D.O.B.: 2.1.1970")]  # the same date, written as the reader misses it
     assert quality.row_births(row) == quality.row_births(dotted) == {"1970-01-02"}
@@ -204,7 +204,7 @@ def test_an_arrived_birth_date_is_compared_by_value():
 
 
 def test_a_hit_stands_while_its_record_keeps_the_wrong_kind_or_date():
-    """P6.5: a hit on an arrival stands in a version while the record, or an ID that replaced
+    """A hit on an arrival stands in a version while the record, or an ID that replaced
     it, still has the kind or date the hit describes."""
     rows = {"r1": {"section": "entity"}, "r2": {"section": "person"}}
     records = {
@@ -288,7 +288,7 @@ def test_quality_files_hold_no_list_name():
 
 
 def test_details_and_history_hold_acts_versions_fixed_words_and_counts():
-    """P6.4 and P6.5 files: act numbers, SHA-1s, days, fixed words and counts, nothing else."""
+    """Details and history: act numbers, SHA-1s, days, fixed words and counts, nothing else."""
     day, count = r"\d{4}-\d\d-\d\d", r"\d+"
     allowed = {
         quality.DETAILS_CSV: {
@@ -320,7 +320,7 @@ def test_details_and_history_hold_acts_versions_fixed_words_and_counts():
 
 
 def test_quality_check_csv_holds_verdicts_ids_and_counts():
-    """The P6.3 verdicts: one per drawn hit, with facts in fixed words, IDs, dates and counts."""
+    """The verdicts by hand: one per drawn hit, with facts in fixed words, IDs, dates and counts."""
     if not quality.CHECKED.exists():
         pytest.skip("no data/quality-check.csv yet")
     with quality.CHECKED.open() as handle:

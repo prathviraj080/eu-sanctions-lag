@@ -2,7 +2,7 @@
 
 `build` deletes the database and loads every list version and every act again. Nothing in it is
 edited by hand. It holds names, so it lives in data/work/, which Git ignores. `check` runs the
-checks of P2.7, including a second build that must give the same tables. Both print counts and
+database checks, including a second build that must give the same tables. Both print counts and
 checksums, never names.
 
     python -m sanctions_lag.database build
@@ -452,7 +452,7 @@ def checksums(con: duckdb.DuckDBPyConnection) -> dict[str, str]:
     return found
 
 
-# --- checking (P2.7) ----------------------------------------------------------------------------
+# --- checking -----------------------------------------------------------------------------------
 
 ORPHANS = {  # rows that must find their parent: child table and column, parent table and column
     "list_day.version": ("list_day", "version", "list_version", "version"),
@@ -652,7 +652,7 @@ def older(data: Path, register: dict, base: str, section: str, holes: set[int]) 
 
 
 def check(path: Path, data: Path = DATA) -> list[str]:
-    """All checks of P2.7. The last one builds a second copy and compares every table."""
+    """All database checks. The last one builds a second copy and compares every table."""
     with duckdb.connect(str(path), read_only=True) as con:
         problems = check_keys(con) + check_list(con, data) + check_acts(con, data)
         first = checksums(con)

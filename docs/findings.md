@@ -1,7 +1,7 @@
-# What we know so far
+# Findings
 
-Each point says how sure we are. Update this file when that changes, and keep wrong ideas in the
-last section so nobody repeats them.
+What the data shows, with the evidence for each point and how sure we are. Counts are as of 14 December 2026 unless
+a section says otherwise. Ideas that turned out wrong are kept in the last section, so nobody repeats them.
 
 ## 1. The October gap (confirmed with official files and reviewed)
 
@@ -109,17 +109,17 @@ all" means under 1%, because two of the 1,569 October names match a newer record
   7, have no record at all. It isn't a matter of spelling.
 - **Three of the 17 were corrected later, which changes no count.** The correction to 2026/1362 (9 July) changes the names in
   one entry, and the one to 2026/1714 (30 July) the details in one entry. The one to 2026/2574 (7 December) renumbers 101
-  companies. The reviewer also searched for the corrected names and didn't find them.
+  companies. An independent review also searched for the corrected names and didn't find them.
 - **Where the recitals give a number, our row count matches it.** Nine of the 36 acts give none that our script can read.
 
 **Now read as well:** the 11 acts that our first script couldn't read. Seven add 16 entries: six acts on UN lists (2026/819, 830,
 1051, 1393, 1880 and 2191) and 2026/2616 on terrorism, of 23 November. Only 11 of the 16 are new names: 2026/2191 moves five
 from the EU's own annex to the UN's, so they were already sanctioned. One only changes entries and three are out of
 scope. So since 1 April, 44 acts added 2,415 entries, with these five moves and some names that appear twice. Each of the 44 says
-in its recitals how many, and our count is the same. Run `make annexes`. Whether these seven arrived, and the days for every act, is for Phase 4.
+in its recitals how many, and our count is the same. Run `make annexes`. Section 8 says whether these seven arrived, and gives the days for every act.
 
-The architect's separate prototype gave the same 18, 1 and 17, but it reads the same files in a similar way. Phase 4's
-general method gives them again, with no rule for any act: see section 8.
+A separate prototype gave the same 18, 1 and 17, but it reads the same files in a similar way. The general method of
+section 8 gives them again, with no rule for any act: see section 8.
 
 ## 3. A wrong date in the official file (seen directly, one case)
 
@@ -127,7 +127,7 @@ Act 2026/2292 is dated 12 October 2026 on EUR-Lex. The consolidated file gives i
 entry-into-force dates as **15 June 2026**. The 77 records themselves carry the right
 `designationDate`. Anyone measuring delay from the act's date would be wrong by four months.
 
-A second oddity: act 2018/1231 is listed with a 2017 publication date. Checked in Phase 6: EUR-Lex dates the act 13
+A second oddity: act 2018/1231 is listed with a 2017 publication date. Checked on EUR-Lex: it dates the act 13
 September 2018, so the list is a year off, and the same holds for 2018/1230. Section 9 has every wrong date found.
 
 ## 4. The list changes in bursts, and the 1,158 "changes" were mostly not the EU's (official files)
@@ -153,14 +153,14 @@ gives exactly 1,158 records with another display name or other details. Each fal
 - **So 1,131 are no change at all.** OpenSanctions picks one of a record's names to show, and it picked another one. For
   686 the EU's file didn't change, so that choice is OpenSanctions' own.
 - **The EU's file did reorder a lot:** 1,754 records differ byte for byte, but 1,728 only in the order of their elements.
-  Our database ignores that order and extra spaces (P2.6), so they never count as a change.
+  Our database ignores that order and extra spaces, so they never count as a change.
 - **The 26 real changes are all in the Al-Qaida programme,** 17 people and 9 entities. All now cite act 2026/1960 (6) or
   2026/1965 (20), of 21 and 27 August, which replace 7 and 21 entries. In 25 the names cite the new act too. On their
   names, 17 got a function, 16 a remark and 6 a new, changed or removed alias. 9 got a designation date, 6 an address,
   5 a birth date, 3 an identification number and 1 a citizenship. The acts replace 28 entries and 26 records changed;
   the other two aren't checked yet.
 
-**Noise inside a changed record** (P3.2): a value that only moves to another item, because the EU renumbered it, is
+**Noise inside a changed record:** a value that only moves to another item, because the EU renumbered it, is
 "moved". One that differs only in case, spaces or punctuation is "spelling", and only in word order "word order". Of the
 26, none changes in noise alone: 117 changed fields are moved, 921 are real.
 
@@ -178,7 +178,7 @@ separate alias. That may be faithful to the source, so it is a limitation and no
 2024/753, and not the base regulation, such as 269/2014. Only 81 directly match a regulation cited in
 Dutch sanctions rules, so a direct join to Dutch law doesn't work.
 
-## 7. Broken EU links in Dutch law (solid, separate from the main project)
+## 7. Broken EU links in Dutch law (solid, separate from the main question)
 
 [lean-dutch-law][ruben] by Ruben de Groot found 2,524 malformed EU links in Dutch legislation data.
 We found the cause for 2,513 of them: year and number are swapped, 1900 is added, or both. For
@@ -191,9 +191,9 @@ example, Regulation 2021/1275 became `33175R2021` instead of `32021R1275`.
 Run `uv run python research/celex_pattern.py <path to lean-dutch-law>` for the main counts. The 31 and
 the 89 came from one-off queries and aren't in that script yet.
 
-## 8. Arrival per act (Phase 4, general method; not yet reviewed)
+## 8. Arrival per act (general method, reviewed)
 
-**Headline, decision 28:** of the 31 EU acts that were at least 30 days old on 11 December and added names we wait for,
+**Headline:** of the 31 EU acts that were at least 30 days old on 11 December and added names we wait for,
 **15 had arrived in full, 1 in part and 15 not at all. 5 were complete within 30 days.** 7 younger acts and 39 with nothing
 new come next to it; none is "cannot tell". The same holds on 14 December, the last day checked. Every act is in
 `data/arrivals.csv`, described in `docs/tables.md`.
@@ -201,13 +201,13 @@ new come next to it; none is "cannot tell". The same holds on 14 December, the l
 - **The rule** is the one in `docs/definitions.md`: the first version with a record of the act's programme that matches a
   name or long number and cites the act or its parallel decision, one record per row. 576 of 2,410 new listings arrived:
   360 through a record that cites the act and 216 its twin; none needed the date alone.
-- **By matching step (P5.1, decisions 34 and 36):** 503 of the 576 have the same name character for character, 70 the
+- **By matching step:** 503 of the 576 have the same name character for character, 70 the
   same words, 2 a similar name with a shared birth date or number, and 1 two shared long numbers.
-- **What the judges said (P5.2, judged by AI, not checked by a person):** two judges agree on 97 of 100 pairs. All 23
+- **What the judges said (judged by AI, not checked by a person):** two judges agree on 97 of 100 pairs. All 23
   judged pairs that are arrivals, the number arrival among them, are the same party for both. But a similar name
   confirmed only by a citation of the act was another party every time (12 of 12), and one shared number was not
-  the same party in 7 of 7. So both no longer count (decision 36); no arrival changed.
-- **How often each step is right (P5.3, decision 38, judged by AI, not checked by a person).** A pair is "same" only if
+  the same party in 7 of 7. So both no longer count; no arrival changed.
+- **How often each step is right (judged by AI, not checked by a person).** A pair is "same" only if
   both judges say so. Intervals are 95% exact intervals; with samples this small they are wide.
 
   | Step | Judged pairs among the 100 that pass it | Same | 95% interval |
@@ -229,9 +229,9 @@ new come next to it; none is "cannot tell". The same holds on 14 December, the l
     exact catches about 86% of them and normalised 13%. But that rests on 29 pairs, and the pairs without a step were
     sampled thinly: 0 of 25 drawn from 1,206 "alike, unconfirmed" pairs were the same, yet up to 14% of them (about 165)
     still could be. Two unsettled pairs have no step; if they were the same, 2 of 31 would be missed. And recall counts only
-    inside the universe (decision 35): a spelling that shares no rarer word, number or birth date is never a pair.
+    inside the universe: a spelling that shares no rarer word, number or birth date is never a pair.
   - Reproduce: `uv run python -m sanctions_lag.judging measure`.
-- **It agrees with Phase 1** on the same 36 acts: 18, 1 and 17, all 216 rows of 2026/1843 and 13 of 16 of 2026/1708
+- **It agrees with the first count of section 2** on the same 36 acts: 18, 1 and 17, all 216 rows of 2026/1843 and 13 of 16 of 2026/1708
   (`research/arrival_check.py`). The first run gave 17 complete, because a code name of 2026/2550 was split at its
   brackets. That was fixed in the name reader.
 - **Days of the 19 complete acts,** exact to the day because no unsaved day hides a version: 1 (2026/505, 509) to 175
@@ -244,14 +244,14 @@ new come next to it; none is "cannot tell". The same holds on 14 December, the l
 - **Counting by date alone agrees** wherever nothing arrived: no record has the programme and date of any act that didn't
   arrive. Where both count, the differences are reissued IDs, records with another date, and two second records of a
   party that had arrived. It can't tell 2026/2281 from 2292, which share programme and day.
-- **Why each gap is there (P5.4, decision 39), as of 14 December.** A gap is an awaited row not in the list 30 days after
+- **Why each gap is there, as of 14 December.** A gap is an awaited row not in the list 30 days after
   its act. `data/gaps.csv` has 2,051 rows: 1,907 gaps and 144 rows not 30 days old yet. **223 are late:** they arrived after 43 to 175 days, most of them 2026/2292 (77), 1361 (54) and
   2184 (27). **The other 1,828 haven't arrived: 1,684 are unexplained and 144 are not
   30 days old yet.** None was deleted by a later act, all are on annexes that freeze funds, and no record of their programme that cites their act or its twin, or has only its date,
   is left over: each such record answered another row. So no other spelling is waiting in the list either. 1,566 of them
-  are of 2026/2281; the 144 young ones are of 2026/2558, 2574, 2616 and 2730 (reason "not 30 days old", since S6.1),
+  are of 2026/2281; the 144 young ones are of 2026/2558, 2574, 2616 and 2730 (reason "not 30 days old"),
   and 19 carry a note that they may repeat an earlier party. "Unexplained" means only that the list gives no reason; it says nothing of the cause.
-  **2 of the 1,828 are in the list under another programme** (column `note`, B7): row 19 of 2026/885 as EU.10347.27
+  **2 of the 1,828 are in the list under another programme** (column `note`): row 19 of 2026/885 as EU.10347.27
   under UKR (one shared number, a name 0.957 alike), and row 14 of the UN act 2026/1393 as EU.13993.88 under SDNZ, the
   EU's own entry that 2026/1394 deleted the same day, citing 2026/1393. So the list still holds both parties, the
   second under an entry that was deleted on 22 June. Both stay awaited: their own regime hasn't listed them. The UN
@@ -262,10 +262,10 @@ new come next to it; none is "cannot tell". The same holds on 14 December, the l
 
 Reproduce: `make db`, or `make arrivals` for this section only.
 
-## 9. What arrives wrong (Phase 6; checked against the acts, not yet reviewed)
+## 9. What arrives wrong (checked against the acts, reviewed)
 
 **Five rules look for records that arrived, or stand in the list, in a form that may be wrong** (definitions, "Quality
-rules"; decision 40). On the newest version, of 10 December, current to 14 December, they find 182 hits. Drawn hits
+rules"). On the newest version, of 10 December, current to 14 December, they find 182 hits. Drawn hits
 were checked record by record against the official act, and every one shows the same difference there. That makes it a
 difference between the list and the act, confirmed in the official text; it says nothing of its cause.
 
@@ -294,18 +294,18 @@ difference between the list and the act, confirmed in the official text; it says
   row 713 of 2026/509 does with an entry of 2025.
 - **References.** 11 records cite "2005/611" with a link to 2025/611; on EUR-Lex 2005/611 is another act, not on
   sanctions. One record cites 2024/2055 and links to 2025/1578, two different sanctions acts.
-- **Over time (P6.5).** Across the 19 saved versions the hits grew in steps: act dates from 2 (2018/1230, 1231, since
+- **Over time.** Across the 19 saved versions the hits grew in steps: act dates from 2 (2018/1230, 1231, since
   March) to 28 on 23 October (2026/1960, 1965) and 106 on 7 December (2026/2292, 1812); listing dates 5 from 31 July;
   kind 1 on 20 July, fixed a week later, and 50 more on 7 December, all fixed by 10 December. Every hit of the newest
   version has stood without a break since it first appeared, and no record that has an act date or reference hit now
   cited that act correctly in an earlier version. One listing date stopped showing on 26 November: its record (row 974
   of 2026/1843) was reissued without any designation date, not with the right one.
-  Three hits of older versions are gone, none checked against the act by P6.3: one reference (a record citing
+  Three hits of older versions are gone, none checked against the act by hand: one reference (a record citing
   2005/611 with a link to 2025/611, like the 11 that remain; the record left the list between 8 May and 5 June), and two duplicate pairs
   of 2026/1843 that stood in the version of 26 November only, when two companies got new records next to their old
   ones; the next day the old two left the list, merged into the new (section 8). The kind 1 of July, the 50 of December
   and these two are the only problems we saw the EU correct.
-- **Birth dates (B6, P6.4's column `differs`, not one of the five rules).** Two people of 2026/1708, rows 96 and 98 of
+- **Birth dates (column `differs` of `data/details.csv`, not one of the five rules).** Two people of 2026/1708, rows 96 and 98 of
   Annex IV, arrived on 23 October as EU.15008.63 and EU.15010.40 with a year of birth whose third digit differs from
   the act's, so the year is a decade or more off. Checked against the official text: the regulation as saved from
   EUR-Lex and its parallel Decision (CFSP) 2026/1709 give the same dates as each other, and the records give another,
@@ -319,10 +319,10 @@ difference between the list and the act, confirmed in the official text; it says
 Reproduce: `make quality` (writes `data/quality.csv` and `data/quality-history.csv`) and `uv run python research/quality_check.py` (the check, writes
 `data/quality-check.csv`).
 
-## 10. What new listings give to match on (Phase 6, P6.4; not yet reviewed)
+## 10. What new listings give to match on (reviewed)
 
 **For each act, how many awaited new listings give a full birth date, an alias, and a tax or registration number, in
-the act and in the list record they arrived as** (definitions, "Identifying details per act"; decision 41;
+the act and in the list record they arrived as** (definitions, "Identifying details per act";
 `data/details.csv`). Over all 42 acts with awaited listings, as of 14 December:
 
 | Detail | In the act | Arrived listings: in the list | Lost on the way | Gained | Another value |
@@ -335,7 +335,7 @@ the act and in the list record they arrived as** (definitions, "Identifying deta
   number but no birth date, and none has arrived. Without it, 275 of 368 people in the acts have a full birth date. 13
   more give only a year (or a month and year), which counts as none.
 - **What arrives keeps most of what the act gives, not all of it.** Of the 576 arrived listings, a birth date reached
-  the list for every one that had it, but for 2 of the 184 people it is another date than the act's (B6, section 9);
+  the list for every one that had it, but for 2 of the 184 people it is another date than the act's (section 9);
   182 have the act's date. 7 tax or registration numbers didn't arrive: 3 people of 2026/2292 whose act gives a tax number and whose record
   has no identification at all, 2 of 2026/509 and 1 of 2026/1361 likewise, and 1 of 2026/1843 typed "other" without a
   label. 36 more numbers arrived typed "other identification number", with the label (INN, OGRN, TIN) only in a remark.
@@ -360,7 +360,7 @@ Reproduce: `make quality` (writes `data/details.csv`).
 - **"2026/1708 has 12 of 16, and the rest may be spelling."** One was: it matches by number. The other three have no record.
 - **"Two records that share two long numbers are one party."** Not across kinds: a person's record often names a
   company it controls, with that company's numbers. The first duplicate rule gave 12 pairs and 4 were a person and a
-  company (P6.3). The rule now asks for one kind.
+  company when checked by hand. The rule now asks for one kind.
 - **"The Sanctions Map confirms it."** It only repeats an old copy of the same list. See section 1.
 - **"October is the exception."** It is only the largest case. See section 2.
 - **"98 of 1,500 names arrived."** This compared two weekly versions and included unrelated changes.

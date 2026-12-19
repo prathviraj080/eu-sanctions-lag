@@ -1,4 +1,4 @@
-"""The feed (P8.2): an Atom feed that announces each new act and each stalled one.
+"""The feed: an Atom feed that announces each new act and each stalled one.
 
     python -m sanctions_lag.feed           # write site/feed.xml from data/arrivals.csv
     python -m sanctions_lag.feed check     # is it current?
@@ -7,7 +7,7 @@ One entry for every act that adds new listings, dated by its day in the Official
 for every stalled act (not complete 180 days after publication), dated by the 180th day. An entry
 holds an act number, a programme code and counts, never a name or an act title. Its text doesn't
 change from day to day; the link leads to the act's page for what has arrived. Links are relative
-to the feed until `SITE_URL` is set (P8.8)."""
+to the feed until `SITE_URL` is set."""
 
 import argparse
 import csv

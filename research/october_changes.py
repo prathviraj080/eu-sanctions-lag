@@ -1,4 +1,4 @@
-"""Explain the 1,158 changes between 16 and 23 October 2026 (P3.3).
+"""Explain the 1,158 changes between 16 and 23 October 2026.
 
 The figure came from comparing two OpenSanctions exports. This compares the official XML files
 of the same weeks (15 and 23 October; the 16th had the same file as the 15th), then shows which
@@ -51,7 +51,7 @@ def official() -> tuple[set, set]:
 
 
 def fields_changed() -> tuple[set, list]:
-    """The changes between the two versions, as P3.1 gives them, counted per field."""
+    """The changes between the two versions, per sanctions_lag.changes, counted per field."""
     with duckdb.connect(str(DB), read_only=True) as con:
         v = dict(
             con.execute(
@@ -72,7 +72,10 @@ def fields_changed() -> tuple[set, list]:
     kinds = Counter()
     for kind, *_ in {r[:3]: r for r in found}.values():
         kinds[kind] += 1
-    print("P3.1 on the same versions: " + ", ".join(f"{n} {k}" for k, n in sorted(kinds.items())))
+    print(
+        "sanctions_lag.changes on the same versions: "
+        + ", ".join(f"{n} {k}" for k, n in sorted(kinds.items()))
+    )
     print("  the changed records now cite: " + ", ".join(f"{act} ({p}) {n}" for act, p, n in acts))
 
     per_element = defaultdict(set)
@@ -155,7 +158,7 @@ def opensanctions(reordered: set, changed: set, reissued: list) -> None:
 def main() -> None:
     reordered, real = official()
     changed, reissued = fields_changed()
-    assert changed == real, "P3.1 and the XML disagree on which records changed"
+    assert changed == real, "sanctions_lag.changes and the XML disagree on which records changed"
     print("  reissued: " + ", ".join(f"{o} became {n}" for o, n in reissued))
     opensanctions(reordered, changed, reissued)
 

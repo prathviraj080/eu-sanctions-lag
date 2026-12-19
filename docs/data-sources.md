@@ -24,8 +24,9 @@ Useful fields in `source.xml`:
 ### EU consolidated list, from the Commission itself
 
 - **What:** the same file, without OpenSanctions in between.
-- **Where:** the [feed][feed] links to five formats: XML 1.0 and 1.1, CSV 1.0 and 1.1, and PDF. No account is needed,
-  because the links carry a public token.
+- **Where:** the [feed][feed] links to five formats: XML 1.0 and 1.1, CSV 1.0 and 1.1, and PDF. Until 17 December 2026 no account was
+  needed, because the links carry a public token. Since 18 December 2026 the feed and the file links send every client
+  to an EU Login page, so the file is saved from a signed-in browser and read with `make update FILE=...`.
 - **Detecting changes:** the feed gives the SHA-1 and time of each file. Only the current version is available.
 - **Saved by `make archive`,** as dataset `eu_commission` in the manifest, whenever the checksum in the feed is new. Run it
   daily: a version that comes and goes between two runs is lost. The OpenSanctions history runs on next to it.
@@ -85,12 +86,9 @@ SELECT DISTINCT ?celex ?date WHERE {
 } ORDER BY DESC(?date)
 ```
 
-## To add
+## Not covered
 
-| Source | Phase | Known so far |
-|---|---|---|
-| UN, US, UK and Swiss lists | 9 | Latest versions download from OpenSanctions |
-| Dutch national terrorism list | 9 | Same, with 109 entries on 12 December 2026 |
+Only the EU's list is measured. The UN, US, UK and Swiss lists and the Dutch national terrorism list are not.
 
 ## How long history lasts
 

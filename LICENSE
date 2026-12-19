@@ -2,7 +2,7 @@ MIT License
 
 Copyright (c) 2026 the sanctions-lag project
 
-Applies to the code: src/, tools/, tests/, research/, Makefile and the workflow files.
+Applies to the code: src/, tests/, research/, Makefile and the workflow files.
 The data (data/*.csv, data/*.json, site/dataset/ and the page text) is under CC BY 4.0: see LICENSE-DATA.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy

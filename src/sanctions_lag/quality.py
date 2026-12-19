@@ -1,14 +1,14 @@
-"""Quality rules: records that arrive, but arrive wrong (Phase 6).
+"""Quality rules: records that arrive, but arrive wrong.
 
 Each rule reports hits and never changes or merges a record. A hit is "possibly wrong" until it is
-checked against the official act (P6.3, `data/quality-check.csv`). The rules, in plain words, are
+checked against the official act (`data/quality-check.csv`). The rules, in plain words, are
 in RULES and in docs/definitions.md, "Quality rules". It writes `data/quality.csv` (the hits of
 the newest version), `data/details.csv` (birth dates, aliases and tax or registration numbers per
-act, P6.4) and `data/quality-history.csv` (each rule in every saved version, P6.5).
+act) and `data/quality-history.csv` (each rule in every saved version).
 
     python -m sanctions_lag.quality            # write the three files below, print a summary
     python -m sanctions_lag.quality check      # are they current?
-    python -m sanctions_lag.quality sample     # the hits drawn for P6.3, IDs only
+    python -m sanctions_lag.quality sample     # the hits drawn for checking by hand, IDs only
 
 Values hold names, so nothing here prints one: only rules, act numbers, row IDs, EU IDs, dates and
 counts. Shared numbers are counted, never shown.
@@ -33,9 +33,9 @@ from sanctions_lag.database import DB
 
 CSV = DATA / "quality.csv"
 CHECKED = DATA / "quality-check.csv"
-DETAILS_CSV = DATA / "details.csv"  # P6.4
-HISTORY = DATA / "quality-history.csv"  # P6.5
-SEED = 20261218  # the draw of P6.3
+DETAILS_CSV = DATA / "details.csv"  # identifying details per act
+HISTORY = DATA / "quality-history.csv"  # each rule in every saved version
+SEED = 20261218  # the draw of hits checked by hand
 SAMPLE = 20
 
 RULES = {  # rule: what a hit means, in plain words
@@ -54,7 +54,7 @@ COLUMNS = ("rule", "act", "row_id", "eu_id", "evidence", "checked", "as_of")
 SECTION = {"entity": "enterprise", "person": "person"}  # annex section: the list's subjectType
 
 
-# --- citations of acts ---------------------------------------------------------------------------
+# --- citations of acts --------------------------------------------------------------------------
 
 
 def citations(con: duckdb.DuckDBPyConnection, version: str) -> dict[str, list[dict]]:
@@ -160,7 +160,7 @@ def references(cites: list[dict]) -> dict[str, str]:
     return found
 
 
-# --- records and rows ----------------------------------------------------------------------------
+# --- records and rows ---------------------------------------------------------------------------
 
 
 def duplicates(present: dict[str, str], records: dict) -> list[tuple[str, str, tuple]]:
@@ -168,7 +168,7 @@ def duplicates(present: dict[str, str], records: dict) -> list[tuple[str, str, t
     evidence of "Already listed" (`arrival.evidence` gives "listed"), with its strength: shared
     long numbers, equal names, equal birth dates. A name or one number alone ("possibly") is no
     hit. The kind must be equal because a person's record often names a company it controls,
-    with the company's numbers (P6.3, decision 40); a wrong kind is the rule "kind"."""
+    with the company's numbers; a wrong kind is the rule "kind"."""
     shared = defaultdict(set)
     for eu_id, cid in present.items():
         record = records[cid]
@@ -248,7 +248,7 @@ def replaced(con: duckdb.DuckDBPyConnection) -> dict[str, list[str]]:
     return links
 
 
-# --- all rules -----------------------------------------------------------------------------------
+# --- all rules ----------------------------------------------------------------------------------
 
 
 def hits(
@@ -295,7 +295,7 @@ def hits(
     )
 
 
-# --- identifying details per act (P6.4) ----------------------------------------------------------
+# --- identifying details per act ----------------------------------------------------------------
 
 DETAILS = ("birth date", "alias", "tax or registration number")
 DETAIL_COLUMNS = (
@@ -459,7 +459,7 @@ def differs(row: list[tuple[str, str]], record: list[tuple[str, str, str, str]])
     return bool(given and got and not given & got)
 
 
-# --- each rule across all saved versions (P6.5) --------------------------------------------------
+# --- each rule across all saved versions --------------------------------------------------------
 
 HISTORY_COLUMNS = ("version", "day", "rule", "hits", "new", "gone", "standing", "as_of")
 
@@ -507,7 +507,7 @@ def history(con: duckdb.DuckDBPyConnection, measured: tuple) -> list[dict]:
 
 
 def standing_now(con: duckdb.DuckDBPyConnection, measured: tuple | None = None) -> set:
-    """The hits of the newest version that still stand in it, as `key`s (P7: the page shows what
+    """The hits of the newest version that still stand in it, as `key`s (the page shows what
     stands apart from what arrived wrong)."""
     measured = measured or arrival.measure(con)
     present, links, printed = measured[2][-1][2], replaced(con), printed_dates(con)
@@ -519,7 +519,7 @@ def key(hit: dict) -> tuple[str, str, str]:
 
 
 def sample(table: list[dict], seed: int = SEED) -> list[dict]:
-    """For P6.3: per rule, SAMPLE hits drawn with a fixed seed, or all if there are fewer."""
+    """Per rule, SAMPLE hits to check by hand, drawn with a fixed seed, or all if fewer."""
     drawn = []
     for rule in RULES:
         mine = [h for h in table if h["rule"] == rule]
@@ -530,7 +530,7 @@ def sample(table: list[dict], seed: int = SEED) -> list[dict]:
 
 
 def checked(path: Path = CHECKED) -> dict[tuple[str, str, str], str]:
-    """The verdicts of P6.3: (rule, act, EU ID): real or not real."""
+    """The verdicts of the check by hand: (rule, act, EU ID): real or not real."""
     if not path.exists():
         return {}
     with path.open() as handle:
@@ -539,7 +539,7 @@ def checked(path: Path = CHECKED) -> dict[tuple[str, str, str], str]:
 
 def write(table: list[dict], as_of: date, path: Path = CSV, verdicts: dict | None = None) -> None:
     """One line per hit: fixed words, act numbers, row IDs, EU IDs, dates and counts. `checked` is
-    the P6.3 verdict for a drawn hit, or "no": then the hit is only possibly wrong."""
+    the verdict by hand for a drawn hit, or "no": then the hit is only possibly wrong."""
     verdicts = checked() if verdicts is None else verdicts
     lines = [h | {"checked": verdicts.get(key(h), "no")} for h in table]
     write_table(lines, COLUMNS, as_of, path)

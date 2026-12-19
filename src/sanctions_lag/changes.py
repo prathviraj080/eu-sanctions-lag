@@ -1,9 +1,9 @@
-"""What changed between two list versions, and what the list held on a day (Phase 3).
+"""What changed between two list versions, and what the list held on a day.
 
 `changes` names every added, removed, changed and reissued record, and for the last two each
-field with its old and new value (P3.1). `noise` tells real changes from moved items, spelling
-and word order (P3.2). `check` applies the changes to each version and must get the next one
-exactly. `lookup` says whether a record ID was in the list on a day, with the file (P3.4).
+field with its old and new value. `noise` tells real changes from moved items, spelling
+and word order. `check` applies the changes to each version and must get the next one
+exactly. `lookup` says whether a record ID was in the list on a day, with the file.
 
     python -m sanctions_lag.changes check
     python -m sanctions_lag.changes lookup EU.123.45 2026-10-20
@@ -77,7 +77,7 @@ def changes(con: duckdb.DuckDBPyConnection, a: str, b: str) -> list[tuple]:
     return found
 
 
-# --- noise (P3.2) -------------------------------------------------------------------------------
+# --- noise --------------------------------------------------------------------------------------
 
 
 def spelling(value: str) -> str:
@@ -219,7 +219,7 @@ def check(con: duckdb.DuckDBPyConnection) -> tuple[list[str], list[str]]:
     return lines, problems
 
 
-# --- lookup (P3.4) ------------------------------------------------------------------------------
+# --- lookup -------------------------------------------------------------------------------------
 
 
 def lookup(con: duckdb.DuckDBPyConnection, eu_id: str, day: date) -> list[str]:

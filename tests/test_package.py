@@ -1,4 +1,4 @@
-"""The dataset, the feed and the comparison (P8.1 to P8.3), on invented data."""
+"""The dataset, the feed and the comparison, on invented data."""
 
 import csv
 import io
@@ -78,14 +78,14 @@ def test_a_dated_copy_is_kept_once_a_month_and_never_overwritten(tmp_path):
 
 
 def test_a_dated_copy_must_have_credit_and_its_own_checksums(tmp_path):
-    """B15: the dated copy is what a citation names, and `write` never rewrites it."""
+    """The dated copy is what a citation names, and `write` never rewrites it."""
     texts = invented_texts()
     dataset.write(texts, tmp_path / "d", tmp_path)
     assert dataset.stale(texts, tmp_path / "d", tmp_path) == []
     dated = tmp_path / "d" / "2026-12-14"
     package = json.loads((dated / "datapackage.json").read_text())
     assert package["sources"] and package["credit"]
-    for key in ("sources", "credit"):  # a copy made before B10: the latest copy is current
+    for key in ("sources", "credit"):  # an older dated copy: the latest copy is current
         old = {k: v for k, v in package.items() if k != key}
         (dated / "datapackage.json").write_text(json.dumps(old))
         assert any(

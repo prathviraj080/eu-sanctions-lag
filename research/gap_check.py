@@ -1,4 +1,4 @@
-"""Recount the gap reasons of data/gaps.csv with raw SQL, without `arrival.gaps` (P5.4).
+"""Recount the gap reasons of data/gaps.csv with raw SQL, without `arrival.gaps`.
 
     uv run python research/gap_check.py
 

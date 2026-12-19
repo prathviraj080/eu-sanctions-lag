@@ -60,7 +60,7 @@ class Block:
     lines: list[str] = field(default_factory=list)  # text outside a table
 
 
-# --- from the page to blocks ------------------------------------------------------------------
+# --- from the page to blocks --------------------------------------------------------------------
 
 
 def tag(element: ElementTree.Element) -> str:
@@ -205,7 +205,7 @@ def blocks(html: str) -> list[Block]:
     return [b for b in reader.blocks if b.action or b.rows]
 
 
-# --- from blocks to rows ----------------------------------------------------------------------
+# --- from blocks to rows ------------------------------------------------------------------------
 
 
 def entries(block: Block) -> list[tuple[str, list[list[str]]]]:
@@ -284,7 +284,7 @@ def details(name: str, content: list[str]) -> list[tuple[str, str]]:
     return found
 
 
-# --- the numbers in the recitals --------------------------------------------------------------
+# --- the numbers in the recitals ----------------------------------------------------------------
 
 UNITS = """one two three four five six seven eight nine ten eleven twelve thirteen fourteen
 fifteen sixteen seventeen eighteen nineteen""".split()  # noqa: SIM905
@@ -322,7 +322,7 @@ def promised(html: str) -> dict[str, int] | None:
     return dict(said) or None
 
 
-# --- one act ----------------------------------------------------------------------------------
+# --- one act ------------------------------------------------------------------------------------
 
 
 def feeds() -> dict[tuple[str, str], dict]:
@@ -454,7 +454,7 @@ def compare_editions(found: list[Block], previous: str | None) -> None:
             block.rows, block.lines, block.action = new, [], "added" if new else "kept"
 
 
-# --- corrections ------------------------------------------------------------------------------
+# --- corrections --------------------------------------------------------------------------------
 
 RENUMBER = re.compile(
     r"under (?:the heading )?[‘'“](\w+)[^.]*?entr(?:ies|y numbers?) (\d+) to (\d+) "
@@ -505,7 +505,7 @@ def correct(rows: list[dict], celex: str, html: str) -> str:
     return ", ".join(done) or "no entries"
 
 
-# --- every act --------------------------------------------------------------------------------
+# --- every act ----------------------------------------------------------------------------------
 
 
 def read_all(register: dict, texts: Callable[[str], str]) -> dict[str, dict]:

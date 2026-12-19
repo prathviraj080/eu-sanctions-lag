@@ -1,4 +1,4 @@
-"""The page (Phase 7): the JSON schema, no list name in the site, and parts without their data."""
+"""The page: the JSON schema, no list name in the site, and parts without their data."""
 
 import gzip
 import json
@@ -137,7 +137,7 @@ def test_the_headline_of_the_page_is_that_of_the_method():
 
 
 def test_what_stands_is_shown_apart_from_what_arrived_wrong():
-    """B8 and B9: a hit that was replaced is not counted as standing, and a duplicate that the act
+    """A hit that was replaced is not counted as standing, and a duplicate that the act
     itself holds is not called a difference between the list and the act."""
     quality = [
         {"rule": "kind", "hits": 5, "standing": 0, "acts": 1, "drawn": 2, "real": 2, "repeats": 0},

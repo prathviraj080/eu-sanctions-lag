@@ -1,4 +1,4 @@
-"""The daily job (P8.4): move the public state forward by one day, from a clean copy.
+"""The daily job: move the public state forward by one day, from a clean copy.
 
     python -m sanctions_lag.daily export    # write the state files from the full database
     python -m sanctions_lag.daily replay    # replay every saved version: must equal the database
@@ -13,7 +13,7 @@ these and the newest list, one day of matching gives the same rows as a full reb
 saved version (`replay`). The job downloads the current list and the texts of the acts it needs,
 works in a temporary folder, and deletes it. Its output holds counts, row IDs and record IDs only.
 What needs the whole history (the changes between versions, the quality rules, the reasons for
-gaps, the page and the dataset folder) is rebuilt on the owner's computer (docs/decisions.md, 46).
+gaps, the page and the dataset folder) is rebuilt on the owner's computer.
 """
 
 import argparse
@@ -62,7 +62,7 @@ FLOOR = date(2026, 3, 1)  # no date of ours is older: this rules out every birth
 SHORTEST_NAME = 7  # shortest name that the name guard looks for
 
 
-# --- what the job may write: one shape for every column of every file (decision 48) ---------------
+# --- what the job may write: one shape for every column of every file ---------------------------
 # A value outside its shape stops the job. A problem names the file, the column and the row ID,
 # never the value: the log of a public repository is public.
 
@@ -258,7 +258,7 @@ def check(texts: dict[str, str], as_of: date) -> list[str]:
     return problems
 
 
-# --- the state files -----------------------------------------------------------------------------
+# --- the state files ----------------------------------------------------------------------------
 
 
 def read_csv(path: Path) -> list[dict]:
@@ -325,7 +325,7 @@ def read_state(data: Path = DATA) -> dict:
     }
 
 
-# --- one day -------------------------------------------------------------------------------------
+# --- one day ------------------------------------------------------------------------------------
 
 
 def answers(state_rows: dict) -> tuple[dict, dict]:
@@ -437,7 +437,7 @@ def replay(con: duckdb.DuckDBPyConnection, live: bool = False) -> list[str]:
     return problems
 
 
-# --- the job -------------------------------------------------------------------------------------
+# --- the job ------------------------------------------------------------------------------------
 
 
 def needed(register: dict, state_rows: dict) -> set[str]:
@@ -651,7 +651,7 @@ def changed() -> int:
 
 
 def update(file: Path, data: Path = DATA, today: date | None = None) -> int:
-    """The daily steps on a list that the owner saved by hand (B16, decision 51). The file is
+    """The daily steps on a list that the owner saved by hand. The file is
     checked first; the same `run` and the same allowlist follow; only then is the file saved in
     the archive. Prints counts only."""
     today = today or datetime.now(UTC).date()

@@ -1,4 +1,4 @@
-"""Arrivals and the status of acts (Phase 4), on small invented lists and acts."""
+"""Arrivals and the status of acts, on small invented lists and acts."""
 
 import csv
 import gzip
@@ -109,7 +109,7 @@ def test_matching_steps_in_order():
     assert arrival.step(row, facts(other)) is None
     assert arrival.step(row, facts(other, births=["1970-01-02"]))[0] == "similar"
     assert arrival.step(row, facts(other, numbers=["1234567890"]))[0] == "similar"
-    # Another name: two shared numbers make the step "number", one doesn't (decision 36).
+    # Another name: two shared numbers make the step "number", one doesn't.
     two = {"numbers": {"1234567890", "9876543210"}}
     assert (
         arrival.step({**row, **two}, facts(["Quite Different Name"], two["numbers"]))[0] == "number"
@@ -363,7 +363,7 @@ def test_csv_holds_no_list_name():
 
 
 def test_a_party_in_the_list_under_another_programme_gets_a_note():
-    """B7: an awaited row that didn't arrive gets a note if its party is in the newest version
+    """An awaited row that didn't arrive gets a note if its party is in the newest version
     under another programme, by a similar name with a shared number or birth date, or by a move
     that two acts of one day make. Its status doesn't change."""
 

@@ -1,13 +1,13 @@
-"""When each new listing reached the list, and the status of each act (Phase 4).
+"""When each new listing reached the list, and the status of each act.
 
 `arrivals` goes through the list versions in order and gives each added row the first record that
-fits it, by the rule "Arrived" in docs/definitions.md (P4.1). `step` is the one matcher: exact,
-normalised or similar name, or a shared number (P5.1). `already` gives the rows that didn't
+fits it, by the rule "Arrived" in docs/definitions.md. `step` is the one matcher: exact,
+normalised or similar name, or a shared number. `already` gives the rows that didn't
 arrive and were already listed (definitions, "Already listed"). `acts` gives each act its counts,
-days and status (P4.3, P4.4), and `by_date` counts a second way, by designation date only (P4.2).
+days and status, and `by_date` counts a second way, by designation date only.
 
     python -m sanctions_lag.arrival            # fill table `arrival`, write data/arrivals.csv
-    python -m sanctions_lag.arrival check      # the checks of Phase 4, and the headline
+    python -m sanctions_lag.arrival check      # the arrival checks, and the headline
 
 Values hold names, so nothing here prints one: only counts, row IDs, record IDs and dates.
 """
@@ -35,12 +35,12 @@ CSV = DATA / "arrivals.csv"
 STALLED = 180  # days, see "Lag and status of an act"
 HEADLINE_AGE = 30
 CITE_RANK = {"act": 0, "twin": 1, "date": 2}
-STEPS = ("exact", "normalised", "similar", "number")  # matching steps, best first (P5.1)
-SIMILAR = 0.8  # cut-off of the step "similar", chosen on 15 judged tuning pairs (decision 38)
-NUMBERS = 2  # shared long numbers for the step "number" (decision 36)
+STEPS = ("exact", "normalised", "similar", "number")  # matching steps, best first
+SIMILAR = 0.8  # cut-off of the step "similar", chosen on 15 judged tuning pairs
+NUMBERS = 2  # shared long numbers for the step "number"
 
 
-# --- facts ---------------------------------------------------------------------------------------
+# --- facts --------------------------------------------------------------------------------------
 
 
 def words(name: str) -> frozenset[str]:
@@ -174,7 +174,7 @@ def tracked(con: duckdb.DuckDBPyConnection) -> set[str]:
     }
 
 
-# --- arrival (P4.1) ------------------------------------------------------------------------------
+# --- arrival ------------------------------------------------------------------------------------
 
 
 def new_listing(row: dict) -> bool:
@@ -221,7 +221,7 @@ def step(row: dict, record: dict) -> tuple[str, float] | None:
     4. number: at least NUMBERS shared long numbers, whatever the names
 
     None if none fits. A citation of the act never stands in for a birth date or number: the
-    judges found such pairs to be other parties of the same act (decisions 34 and 36).
+    judges found such pairs to be other parties of the same act.
     """
     if row["lines"] & record["lines"]:
         return "exact", 1.0
@@ -268,7 +268,7 @@ def arrivals(
 
     `history` is `versions()`. A record that answered one row never answers another. The daily
     job passes the rows that already arrived (`found`) and the first day of each EU ID, and
-    `history` holds only the newest version; both are changed in place (P8.4).
+    `history` holds only the newest version; both are changed in place.
     """
     found = {} if found is None else found
     first_seen = {} if first_seen is None else first_seen
@@ -310,7 +310,7 @@ def arrivals(
     return found
 
 
-# --- already listed ------------------------------------------------------------------------------
+# --- already listed -----------------------------------------------------------------------------
 
 
 def evidence(row: dict, other: dict) -> tuple[str, tuple[int, int, int]] | None:
@@ -397,7 +397,7 @@ def already(
     return result
 
 
-# --- in the list under another programme (B7) ----------------------------------------------------
+# --- in the list under another programme --------------------------------------------------------
 
 
 def alike(a: list[frozenset[str]], b: set[frozenset[str]] | list[frozenset[str]]) -> float:
@@ -479,7 +479,7 @@ def listed_elsewhere(con: duckdb.DuckDBPyConnection, measured: tuple) -> dict:
     return elsewhere(rows, records, history[-1][2], found, listed, moves(con))
 
 
-# --- a second count, by designation date only (P4.2) ---------------------------------------------
+# --- a second count, by designation date only ---------------------------------------------------
 
 
 def by_date(rows: dict, records: dict, history: list, found: dict, listed: dict) -> list[dict]:
@@ -519,7 +519,7 @@ def by_date(rows: dict, records: dict, history: list, found: dict, listed: dict)
     return table
 
 
-# --- acts (P4.3, P4.4) ---------------------------------------------------------------------------
+# --- acts ---------------------------------------------------------------------------------------
 
 
 def unsaved(con: duckdb.DuckDBPyConnection) -> list[date]:
@@ -624,7 +624,7 @@ def headline(table: list[dict], as_of: date, un: bool = False) -> dict[str, int]
     }  # fmt: skip
 
 
-# --- gap reasons (P5.4) ---------------------------------------------------------------------------
+# --- gap reasons --------------------------------------------------------------------------------
 
 GAPS = DATA / "gaps.csv"
 REASONS = (
@@ -742,7 +742,7 @@ def write_gaps(table: list[dict], path: Path = GAPS) -> None:
             out.writerow(["" if gap[c] is None else gap[c] for c in GAP_COLUMNS])
 
 
-# --- output --------------------------------------------------------------------------------------
+# --- output -------------------------------------------------------------------------------------
 
 COLUMNS = (  # the published CSV, described in docs/tables.md
     "act", "celex", "programme", "un", "published", "reading", "new_listings", "already_listed",
@@ -825,13 +825,13 @@ def measure(con: duckdb.DuckDBPyConnection, data: Path = DATA, drop_last: bool =
     return rows, records, history, found, already(rows, records, history, found, data)
 
 
-# --- checks and command line ---------------------------------------------------------------------
+# --- checks and command line --------------------------------------------------------------------
 
 
 def check(
     con: duckdb.DuckDBPyConnection, data: Path = DATA, path: Path = CSV, gaps_path: Path = GAPS
 ) -> list[str]:
-    """The checks of Phase 4 and the gap reasons. Each problem is one line without names."""
+    """The arrival checks and the gap reasons. Each problem is one line without names."""
     measured = measure(con, data)
     rows, records, history, found, listed = measured
     problems = []
@@ -900,7 +900,7 @@ def main() -> int:
     if args.command == "check":
         with duckdb.connect(str(DB), read_only=True) as con:
             problems = check(con)
-        print("\n".join(problems) or "every check of Phase 4 passes")
+        print("\n".join(problems) or "every arrival check passes")
         return bool(problems)
     with duckdb.connect(str(DB)) as con:
         measured = measure(con)

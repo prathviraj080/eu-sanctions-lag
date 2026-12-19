@@ -45,7 +45,7 @@ def short(celex: str) -> str:
     return f"{celex[1:5]}/{int(celex[6:10])}"
 
 
-# --- asking EUR-Lex ---------------------------------------------------------------------------
+# --- asking EUR-Lex -----------------------------------------------------------------------------
 
 
 def ask(where: str, get: Callable) -> list[dict]:
@@ -97,7 +97,7 @@ def select(regulations: dict[str, dict], linked: set[str], first: date) -> list[
     )
 
 
-# --- the parallel decision --------------------------------------------------------------------
+# --- the parallel decision ----------------------------------------------------------------------
 
 
 def plain(html: str) -> str:
@@ -145,7 +145,7 @@ def parallel(acts: dict[str, dict], decisions: dict[str, list[str]], text: Calla
             act["decision"], act["decision_how"] = shared[0][1], "same annex"
 
 
-# --- saving -----------------------------------------------------------------------------------
+# --- saving -------------------------------------------------------------------------------------
 
 
 def read_register(data: Path) -> dict:
@@ -165,7 +165,7 @@ def write_register(data: Path, register: dict) -> None:
 
 def entry(celex: str, regulation: dict) -> dict:
     """An act's row in the register. The official title is used to find the act but never kept:
-    some titles name listed organisations (decision 47)."""
+    some titles name listed organisations."""
     return {
         "celex": celex,
         "signed": regulation["signed"],
@@ -196,7 +196,7 @@ def saved_text(data: Path, texts: dict[str, str], celex: str, get: Callable = fe
 
 
 def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True) -> dict:
-    """Find every act and save the texts. `fetch_old=False` (the daily job, P8.4) reads only the
+    """Find every act and save the texts. `fetch_old=False` (the daily job) reads only the
     texts of acts and corrections that the register doesn't have yet, and keeps the twin it chose
     for each act it has."""
     known, since = bases(), FIRST_DAY - SIGNED_EARLIER

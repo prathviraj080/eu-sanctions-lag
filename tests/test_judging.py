@@ -1,4 +1,4 @@
-"""Pairs for the judges and their frozen answers (P5.2), on invented names and answers."""
+"""Pairs for the judges and their frozen answers, on invented names and answers."""
 
 import json
 from collections import Counter
@@ -62,7 +62,7 @@ def test_strata_follow_the_steps():
 
 
 def test_drawn_step_is_the_step_of_the_draw():
-    """As in P5.1: a citation confirmed a similar name, and one number made the step "number"."""
+    """A citation confirmed a similar name, and one number made the step "number"."""
     one = row(["Boris Madeup Sample"], ["1234567890"])
     alike, other = (
         record("EU.6", ["Boris Madeup"]),

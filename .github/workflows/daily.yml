@@ -1,15 +1,15 @@
-# The daily job (P8.4). It reads the public files and the Commission's current list, matches in memory,
+# The daily job. It reads the public files and the Commission's current list, matches in memory,
 # and commits the result. No raw file, name or list data is ever written to the repository, the logs,
 # an artifact or a cache: there is no upload-artifact, no cache step and no command that prints rows.
 # If any check fails the job stops before the commit, so nothing is published.
 name: daily
 
-# The schedule is off on purpose (P8.8, 18 December 2026): the Commission's feed and file links send every client
-# (GitHub's runners and the owner's computer alike) to an EU Login page, so a scheduled run would fail every day.
+# The schedule is off on purpose (18 December 2026): the Commission's feed and file links send every client
+# (GitHub's runners included) to an EU Login page, so a scheduled run would fail every day.
 # EUR-Lex (publications.europa.eu) answers. When the Commission's link works again, add under `on:`
 #   schedule: [{cron: "23 6 * * *"}]
-# after checking with the probe workflow and one manual run.
-# Never switch it on with OpenSanctions as the source, even while EU Login blocks the Commission (decision 52).
+# after one successful manual run.
+# Never switch it on with OpenSanctions as the source, even while EU Login blocks the Commission.
 on:
   workflow_dispatch:
 

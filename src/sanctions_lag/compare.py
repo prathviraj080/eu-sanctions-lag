@@ -1,4 +1,4 @@
-"""Check your own list against ours, on your own computer (P8.3).
+"""Check your own list against ours, on your own computer.
 
     python3 src/sanctions_lag/compare.py YOURS.csv [--ours site/dataset/listings.csv]
         [--day 2026-12-14] [--out missing.csv]

@@ -1,4 +1,4 @@
-"""The dataset (P8.1): the published CSV files, packaged to be cited and reused.
+"""The dataset: the published CSV files, packaged to be cited and reused.
 
     python -m sanctions_lag.dataset          # write site/dataset/ and CITATION.cff
     python -m sanctions_lag.dataset check    # are they current, and does every column have a description?
@@ -6,8 +6,8 @@
 `site/dataset/` holds the latest copy of each CSV file under a stable name, `columns.csv` (every column
 described), `datapackage.json` (the same in the Data Package format, with a checksum per file), a small
 `index.html`, and one dated copy of everything per month (`site/dataset/2026-12-14/`) that is never
-overwritten, so a citation can name a version. Everything in it is a number, a date, an ID or a fixed word
-(decision 45); the files are those of `data/`, copied byte for byte, plus `listings.csv`, one row per record
+overwritten, so a citation can name a version. Everything in it is a number, a date, an ID or a fixed
+word; the files are those of `data/`, copied byte for byte, plus `listings.csv`, one row per record
 ID with the day we first saw it, which `sanctions_lag.compare` uses on someone's own computer.
 """
 
@@ -332,7 +332,7 @@ def stale(texts: dict[str, str], out: Path = OUT, root: Path = ROOT) -> list[str
 
 
 def dated_problems(out: Path = OUT) -> list[str]:
-    """Each dated copy is what a citation names: it must hold `sources` and `credit` (B15) and
+    """Each dated copy is what a citation names: it must hold `sources` and `credit` and
     each of its files must have the checksum its own datapackage.json gives."""
     found = []
     for folder in sorted(out.glob("????-??-??")):

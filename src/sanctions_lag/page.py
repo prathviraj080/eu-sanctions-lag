@@ -1,4 +1,4 @@
-"""The page (Phase 7): small JSON files that hold only numbers, and a static site built from them.
+"""The page: small JSON files that hold only numbers, and a static site built from them.
 
     python -m sanctions_lag.page           # export site/data/*.json, check them, build site/
     python -m sanctions_lag.page build     # build site/ from site/data/ alone
@@ -29,7 +29,7 @@ from sanctions_lag.database import DB
 
 SITE = Path(__file__).resolve().parents[2] / "site"
 FILES = ("summary", "acts", "versions")
-OCTOBER = date(2026, 10, 12)  # the worked example of the page (decision 23), not of the method
+OCTOBER = date(2026, 10, 12)  # the worked example of the page, not of the method
 
 # --- the schema ----------------------------------------------------------------------------------
 
@@ -84,7 +84,7 @@ def valid(value, schema, where: str = "") -> list[str]:
     return schema_module.valid(value, schema, where, LEAVES)
 
 
-# --- the export ----------------------------------------------------------------------------------
+# --- the export ---------------------------------------------------------------------------------
 
 
 def read(path: Path) -> list[dict]:
@@ -111,7 +111,7 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
     gaps = Counter((g["act"], g["reason"]) for g in read(data / "gaps.csv"))
     hits = read(data / "quality.csv")
     still = quality.standing_now(con)
-    # a drawn duplicate that the act itself names twice: the list follows the act (B9)
+    # a drawn duplicate that the act itself names twice: the list follows the act
     repeats = {
         (c["rule"], c["act"], c["eu_id"])
         for c in read(data / "quality-check.csv")
@@ -246,7 +246,7 @@ def load(site: Path = SITE) -> tuple[dict[str, object], list[str]]:
     return files, problems
 
 
-# --- the site ------------------------------------------------------------------------------------
+# --- the site -----------------------------------------------------------------------------------
 
 
 def build(files: dict[str, object], site: Path = SITE) -> list[Path]:

@@ -1,11 +1,11 @@
-"""Pairs for two judges, to measure the matching steps (P5.2), and their frozen answers.
+"""Pairs for two judges, to measure the matching steps, and their frozen answers.
 
     python -m sanctions_lag.judging draw       # 100 pairs and instructions in data/work/judging/
     python -m sanctions_lag.judging freeze     # checksums and answers into data/judging.json
     python -m sanctions_lag.judging compare    # where the two judges agree, per stratum
-    python -m sanctions_lag.judging tune       # other pairs, to choose the cut-off (P5.3)
+    python -m sanctions_lag.judging tune       # other pairs, to choose the cut-off
     python -m sanctions_lag.judging freeze --tune, compare --tune: the same for those
-    python -m sanctions_lag.judging measure    # the cut-off, precision and recall per step (P5.3)
+    python -m sanctions_lag.judging measure    # the cut-off, precision and recall per step
 
 A pair is a new listing of an act and a record of the list of the same programme. The pairs come
 from every such pair that shares a rarer word of a name, a long number or a birth date (the
@@ -34,7 +34,7 @@ SEED = 20261216
 FOLDER = DATA / "work" / "judging"
 KEY = DATA / "work" / "judging-key.json"  # outside the judges' folder
 FROZEN = DATA / "judging.json"  # committed: IDs, strata, answers and checksums, no names
-TUNE_SEED = 20261217  # the tuning pairs of P5.3: other pairs than the 100, same format
+TUNE_SEED = 20261217  # the tuning pairs for the cut-off: other pairs than the 100, same format
 TUNE = DATA / "work" / "judging-tune"
 TUNE_KEY = DATA / "work" / "judging-tune-key.json"
 TUNE_FROZEN = DATA / "judging-tune.json"
@@ -58,7 +58,7 @@ EASY = ("exact", "far")
 SPARE = ("alike, unconfirmed", "below the cut-off")  # take the pairs other strata lack
 
 
-# --- the universe and the draw -------------------------------------------------------------------
+# --- the universe and the draw ------------------------------------------------------------------
 
 
 def newest(history: list) -> dict[str, str]:
@@ -83,9 +83,9 @@ def stratum(found: tuple[str, float] | None, score: float, births: tuple[bool, b
 
 
 def drawn_step(row: dict, record: dict, cites: bool) -> tuple[str, float] | None:
-    """`arrival.step` as it was when the 100 pairs were drawn (P5.1, decision 34): a record that
+    """`arrival.step` as it was when the 100 pairs were drawn: a record that
     cites the act or its twin confirmed a similar name, and one shared long number was enough
-    for the step "number". Only to reproduce that draw; decision 36 dropped both."""
+    for the step "number". Only to reproduce that draw; the matcher no longer uses either."""
     found = arrival.step(row, record)
     numbers = row["numbers"] & record["numbers"]
     if found or not (cites or numbers):
@@ -181,9 +181,9 @@ def draw(pairs: list[dict], seed: int = SEED) -> tuple[list[dict], dict]:
 
 
 def tuning(pairs: list[dict], judged: set[tuple[str, str]], seed: int = TUNE_SEED) -> list[dict]:
-    """The pairs that place the cut-off of the step "similar" (P5.3): every pair of the universe,
+    """The pairs that place the cut-off of the step "similar": every pair of the universe,
     other than the `judged` (row, EU ID), whose names are not equal but that shares a birth date
-    or long number. Only those can pass "similar", whatever the cut-off (decision 36). Shuffled
+    or long number. Only those can pass "similar", whatever the cut-off. Shuffled
     with `seed` and numbered t001 on."""
     chosen = [
         p for p in pairs
@@ -194,7 +194,7 @@ def tuning(pairs: list[dict], judged: set[tuple[str, str]], seed: int = TUNE_SEE
     return [{"pair": f"t{n:03d}", **p} for n, p in enumerate(chosen, 1)]
 
 
-# --- what the judges see -------------------------------------------------------------------------
+# --- what the judges see ------------------------------------------------------------------------
 
 
 def row_side(con: duckdb.DuckDBPyConnection, row_id: str, row: dict) -> dict:
@@ -325,7 +325,7 @@ def write_pairs(con, drawn: list[dict], rows: dict, records: dict, folder: Path 
     (folder / "instructions.md").write_text(instructions(len(drawn), drawn[0]["pair"]))
 
 
-# --- freezing and comparing the answers ----------------------------------------------------------
+# --- freezing and comparing the answers ---------------------------------------------------------
 
 
 def sha256(path: Path) -> str:
@@ -396,7 +396,7 @@ def compare(frozen: dict) -> dict[str, Counter]:
     return table
 
 
-# --- precision, recall and the cut-off (P5.3) ----------------------------------------------------
+# --- precision, recall and the cut-off ----------------------------------------------------------
 
 AI = "judged by AI, not checked by a person"
 
@@ -514,7 +514,7 @@ def report(frozen: dict, steps: dict, tune: dict, tune_steps: dict) -> list[str]
     return lines
 
 
-# --- command line --------------------------------------------------------------------------------
+# --- command line -------------------------------------------------------------------------------
 
 
 def main() -> int:

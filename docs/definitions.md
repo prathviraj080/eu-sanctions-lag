@@ -1,6 +1,6 @@
 # Definitions
 
-Decided on 14 December 2026 after the architect's review (decision 28). The tables that follow from it are in
+Fixed on 14 December 2026, after an independent review. The tables that follow from it are in
 [tables.md](tables.md). Every number below was counted on the saved files. The newest list is that of 10 December, and
 11 December is the last day checked, so ages run to 11 December.
 
@@ -89,14 +89,14 @@ A listing arrives in the first list version, generated on or after the day of pu
   then more shared numbers, then the earlier step, then the more alike name.
 - **Later reissues, splits and removals change nothing.** It has still arrived.
 - **The record's kind is never a condition.** The 45 companies of 2026/1361 came in as people on 7 December and became
-  companies under new IDs on 10 December. They arrived, but wrong, and P6.2 reports that.
+  companies under new IDs on 10 December. They arrived, but wrong, and the quality rule "kind" reports that.
 - **The day is the file's own `generationDate`,** in Brussels time. The four days we couldn't save don't matter, because the
   version on the day before and the day after is the same. If that ever differs, give a range.
 - **`designationDate` is evidence, not the clock.** 582 of 6,443 records have none.
-- **It could miss a record that cites neither act and has another date.** P4.2 and P5.4 looked for these and found none:
+- **It could miss a record that cites neither act and has another date.** The count by date and the gap reasons looked for these and found none:
   no record that is new since an open row's act and answers no row passes a matching step with it.
 
-### Matching steps (P5.1)
+### Matching steps
 
 One matcher, `arrival.step`, used for arrivals and for every later search. The first step that holds counts:
 
@@ -110,9 +110,8 @@ One matcher, `arrival.step`, used for arrivals and for every later search. The f
 - **How alike:** each word of the shorter name counts as much as it looks like its closest word in the other (difflib's
   ratio), twice the sum divided by the words of both. A missing word pulls it down: two of three words give 0.8.
 - **A citation of the act is not proof of a name.** It is condition 3 of "Arrived", but the judges found that a similar
-  name with a citation is usually another party of the same act, and one shared number often a director or parent
-  (decision 36).
-- **The cut-off is 0.8,** chosen on 15 other pairs than the 100 (decisions 37 and 38): the judges called every pair
+  name with a citation is usually another party of the same act, and one shared number often a director or parent.
+- **The cut-off is 0.8,** chosen on 15 other pairs than the 100: the judges called every pair
   from 0.909 up the same party and every pair up to 0.648 different, so any cut-off between gives the same result.
 - **Of the 576 arrivals,** 503 are exact, 70 normalised, 2 similar and 1 by number (row 3 of 2026/1708). The two similar
   ones are row p1 of 2026/819, a transliteration, and row 844 of 2026/1843.
@@ -120,7 +119,7 @@ One matcher, `arrival.step`, used for arrivals and for every later search. The f
 ### Record IDs that change
 
 The EU replaces record IDs, so we give each listing our own ID: the first EU ID it had. This serves the history and the
-lookup (Phase 3), and **never decides an arrival**.
+lookup, and **never decides an arrival**.
 
 - **When a record disappears,** look for a record of the same programme that shares a full name, in the same version or
   a later one. A long number that matches confirms it. Without one, both must have the same designation date or cited act,
@@ -133,7 +132,7 @@ lookup (Phase 3), and **never decides an arrival**.
   new listing, marked "split from". If two become one, the second is marked "merged into".
 - **It can come back.** Seven records returned under a new ID, after up to 28 days. That is the same listing with a gap.
 - **Two records at the same time stay two listings,** even with the same name. 83 pairs in one programme share a name, and for 44
-  there is nothing to compare. P6.2 reports them and never merges them.
+  there is nothing to compare. The quality rule "duplicate" reports them and never merges them.
 
 ## Lag and status of an act
 
@@ -175,7 +174,7 @@ The price is that a stalled act is marked late, and that only seven acts are old
 just 5 days under the limit, so change it if an act completes after day 180. The page always shows the age. October gets no
 exception: it isn't stalled before day 180.
 
-## Gaps and their reasons (P5.4)
+## Gaps and their reasons
 
 **A gap is an awaited row that wasn't in the list 30 days after its act was published:** it arrived later, or it hasn't
 arrived yet. `data/gaps.csv` also holds the awaited rows that are younger, under the reason "not 30 days old", so that
@@ -194,25 +193,25 @@ gap gets one reason, the first that fits, and its evidence in `data/gaps.csv`:
 - **"Late" means arrived late, and nothing else.** A row that hasn't arrived is never "late", however young its act, so
   the 17 acts of section 2 of the findings can't hide behind it. Its age is in the column `at_least`.
 - **"Not 30 days old"** keeps young rows in the file, with the evidence of "unexplained", but apart from the gaps that
-  are 30 days old: 144 rows of 2026/2558, 2574, 2616 and 2730 on 14 December (added after review S6.1).
+  are 30 days old: 144 rows of 2026/2558, 2574, 2616 and 2730 on 14 December.
 - **"Other spelling" needs a record the act can claim.** A similar name alone isn't enough: the judges found such
-  records to be other parties (decision 36).
+  records to be other parties.
 - **"Unexplained" says what was searched:** how many listings meet condition 3 for the act, all of which answered other
   rows, and the earlier party a row may repeat ("possibly listed before").
 - **Removed after arriving isn't a gap.** Two arrived listings left the list, both merged into another record that is
   still there (EU.14748.14 and EU.14820.93, last seen on 26 November).
-- **30 days** is the headline's limit (decision 28). The days of every late row are in the file, so another limit can
+- **30 days** is the headline's limit. The days of every late row are in the file, so another limit can
   be read from it.
 
-## Quality rules (Phase 6)
+## Quality rules
 
 **A quality rule finds a record that arrived, or stands in the list, in a form that may be wrong.** It reports and
 never fixes, merges or moves anything. **A hit is "possibly wrong"** until it has been checked against the official
 act; even then it is a difference between the list and the act, never called an EU error on our word alone. The
-rules look at the newest version, and at the arrivals up to it (decision 40). `make quality` writes
+rules look at the newest version, and at the arrivals up to it. `make quality` writes
 `data/quality.csv`.
 
-| Rule | A hit is | Hits on 14 December | Checked against the act (P6.3) |
+| Rule | A hit is | Hits on 14 December | Checked against the act |
 |---|---|---:|---|
 | **act date** | the list gives an act we track another publication or entry-into-force date than the Official Journal, or any act a publication date before the year in its number | 106 | 20 of 20 real |
 | **listing date** | a record that answered an annex row has another designation date than the date of listing printed in that row | 5 | 5 of 5 real |
@@ -220,7 +219,7 @@ rules look at the newest version, and at the arrivals up to it (decision 40). `m
 | **duplicate** | two records of one programme and one kind in the same version are the same party by the evidence of "Already listed" | 8 | 8 of 8 real |
 | **reference** | a record cites one act, but the link or Official Journal reference next to it names another | 12 | 12 of 12 real |
 
-- **"Real" means the official text shows the same difference,** checked record by record (decision 40). Hits that were
+- **"Real" means the official text shows the same difference,** checked record by record. Hits that were
   not drawn stay "possibly wrong", column `checked` = `no`. For "listing date", "duplicate" and "reference" every hit was
   checked, so their rate is exact for this version. For "act date" and "kind" 20 were drawn, and 20 of 20 still allows a
   true rate down to 83% (95% exact interval).
@@ -228,27 +227,26 @@ rules look at the newest version, and at the arrivals up to it (decision 40). `m
   numbers, EU IDs, dates and counts. Shared numbers are counted, never shown.
 - **"duplicate" uses the evidence table of "Already listed":** two shared long numbers, one and an equal name, or an
   equal name and the same full birth date, between two records of the same kind. A person's record often names a
-  company it controls with that company's numbers, so a person and a company are never a duplicate (decision 40). An
+  company it controls with that company's numbers, so a person and a company are never a duplicate. An
   equal name means the same words without accents, case, punctuation or order. A name or one number alone is
-  "possibly", as for "possibly listed", and is no hit. There is no near name: decision 33's was replaced by the step
-  "similar" (decisions 34 and 36).
+  "possibly", as for "possibly listed", and is no hit. There is no near name: the step "similar" replaced it.
 - **What the rules can't see:** dates of parallel decisions and of acts before April (we hold no Official Journal date
   for them), links to an issue and page, which name no act, and the kind of a record that answered no row.
 
-### Each rule in every saved version (P6.5)
+### Each rule in every saved version
 
 `data/quality-history.csv` runs the five rules on each of the 19 saved versions, with the arrivals up to that version.
 Per version and rule it gives the **hits**, those **new** since the version before, those **gone** since, and those
 **standing**: still visible in that version. A hit on a version's own records (act date, reference, duplicate) always
 stands. A hit on an arrival (kind, listing date) stands while the record, or an ID that replaced it, still has that
 kind or that date; a hit stays a hit after the EU fixes it, because the record did arrive that way. One hit is the same
-across versions by rule, act, record and, for a duplicate, the other record (decision 41).
+across versions by rule, act, record and, for a duplicate, the other record.
 
-## Identifying details per act (P6.4)
+## Identifying details per act
 
 **Which new listings are easier or harder to match:** for each act, how many awaited new listings give a birth date,
 an alias, and a tax or registration number, in the act ("published") and in the list record they arrived as
-("arrived"). `data/details.csv`, decision 41.
+("arrived"). `data/details.csv`.
 
 | Detail | In the act | In the list |
 |---|---|---|

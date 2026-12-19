@@ -1,4 +1,4 @@
-"""The daily job (P8.4), on invented rows and records."""
+"""The daily job, on invented rows and records."""
 
 import json
 from datetime import date
@@ -229,8 +229,8 @@ def test_a_good_set_of_files_has_no_problems_and_every_allowed_file_has_a_check(
 
 
 def test_a_value_planted_in_any_column_of_any_file_is_refused_and_never_printed():
-    """B14: the name of a deleted entry, an ID number or a one-word name is not in any name list,
-    so only the shape of each column can stop it. B13: and no problem quotes it."""
+    """The name of a deleted entry, an ID number or a one-word name is not in any name list,
+    so only the shape of each column can stop it, and no problem quotes it."""
     texts = good_texts()
     seen = set()
     for file, what, changed in planted(texts):
@@ -320,7 +320,7 @@ def test_the_second_check_finds_whole_names_and_prints_counts():
 
 
 def test_the_names_of_the_list_and_of_awaited_rows_are_looked_for():
-    """B12: a name of an awaited row is not in the list, but must not reach any file."""
+    """A name of an awaited row is not in the list, but must not reach any file."""
     rows = {"r1": row("2026/1", 1, "Zxqv Awaited")}
     records = {"c1": record("EU.1.1", "Müller Gruppe")}
     names = daily.whole_names(records, rows)
@@ -329,7 +329,7 @@ def test_the_names_of_the_list_and_of_awaited_rows_are_looked_for():
 
 
 def test_a_new_act_whose_title_names_a_listed_party_is_published_without_its_title():
-    """B11: titles are used to find acts, never kept, so the job neither stops nor leaks."""
+    """Titles are used to find acts, never kept, so the job neither stops nor leaks."""
     title = "Regulation concerning measures against John Smith and others"
     entry = acts.entry(
         "32026R0009", {"title": title, "signed": "2026-05-01", "published": "2026-05-02"}
@@ -356,7 +356,7 @@ def test_a_day_may_not_lose_rows_undo_an_arrival_or_shrink_the_list():
 
 
 def test_replaying_every_saved_version_gives_the_database():
-    """On a computer that holds the archive: the daily steps equal a full rebuild (decision 46)."""
+    """On a computer that holds the archive: the daily steps equal a full rebuild."""
     import duckdb
     import pytest
 
@@ -412,7 +412,7 @@ def run_on_an_invented_day(tmp_path: Path, monkeypatch, plant=None, xml=None):
 def test_run_writes_nothing_and_prints_no_value_when_a_file_holds_a_planted_value(
     tmp_path: Path, monkeypatch, capsys
 ):
-    """B14, case R: the checks sit inside `run`. For each file it writes, a planted value (not a
+    """The checks sit inside `run`. For each file it writes, a planted value (not a
     name of the list, so only its shape can stop it) gives exit 1, no file, and no value in the
     output."""
     data, code = run_on_an_invented_day(tmp_path / "ok", monkeypatch)
@@ -446,7 +446,7 @@ def test_run_checks_the_register_it_writes(tmp_path: Path, monkeypatch, capsys):
 def test_update_checks_the_file_first_and_saves_it_only_after_run_and_the_allowlist(
     tmp_path: Path, monkeypatch, capsys
 ):
-    """`make update` (B16, decision 51): a web page is refused before anything runs; a good file
+    """`make update`: a web page is refused before anything runs; a good file
     is given to `run`, and goes into the archive only if `run` and `changed` both pass."""
     from sanctions_lag import archive
 
