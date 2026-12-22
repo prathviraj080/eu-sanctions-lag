@@ -5,23 +5,24 @@ arrives different from the legal act?
 
 **Page:** <https://prathviraj080.github.io/eu-sanctions-lag/> · **Dashboard:**
 <https://prathviraj080.github.io/eu-sanctions-lag/dashboard.html> · **Dataset:**
-<https://prathviraj080.github.io/eu-sanctions-lag/dataset/> · **Data as of:** 14 December 2026
+<https://prathviraj080.github.io/eu-sanctions-lag/dataset/> · **Data as of:** see the foot of the page
 
 > This is research data, not a screening tool. Don't use it to check a person or a company. For compliance, always
 > use the official sources.
 
 ## Findings
 
-Of the 31 EU acts that added new listings and were at least 30 days old on 11 December 2026:
+Of the 36 EU acts that added new listings and were at least 30 days old on 22 December 2026:
 
-- **15 had arrived in full, 1 in part and 15 not at all.** Only 5 were complete within 30 days.
+- **19 had arrived in full, 1 in part and 16 not at all.** Only 8 were complete within 30 days.
 - **Complete acts took 1 to 175 days** to arrive.
-- **On 12 October 2026 the EU announced 1,569 listings** linked to Russia's arms industry (act 2026/2281). Two months
-  later, 7 matching names could be found in the public list, and those look like older listings or namesakes. The
-  cause is unknown; the act may simply be late, since six other acts took 70 to 175 days.
-- **Of 576 listings that arrived, some arrived wrong:** 51 companies came in as people, 106 records carry an act date
-  that differs from the Official Journal, and 8 parties have two records. Each difference was checked against the
-  official text.
+- **The largest act took 65 days.** On 12 October 2026 the EU announced 1,569 listings linked to Russia's arms industry
+  (act 2026/2281). On 10 December almost none could be found in the public list; the version of 16 December has them all.
+- **Some listings arrive wrong.** Of the 576 that had arrived by 14 December, 51 companies came in as people, 106 records
+  carry an act date that differs from the Official Journal, and 8 parties have two records. A sample of each kind was
+  checked against the official text.
+
+The page has the newest numbers; these are a snapshot.
 
 A difference between the list and an act is not called an error until the Commission says which text is right.
 [docs/findings.md](docs/findings.md) has the evidence for each point, how sure we are, and the ideas that turned out
@@ -104,8 +105,9 @@ From 18 December 2026 the Commission's links asked for an EU Login for a few day
 signed-in browser can be read with `make update FILE=path/to/list.xml`, which runs the same steps and checks.
 
 This moves `data/rows.csv`, `data/arrivals.csv` and the feed forward. The page and the dataset folder need the full
-archive and are rebuilt with `make archive db arrivals quality page dataset state`. Until then the page keeps its
-"Data as of" date. No published number depends on OpenSanctions' own data, and the daily job never uses it.
+archive, which holds names and stays on one computer. There [`scripts/rebuild.sh`](scripts/rebuild.sh) runs on a schedule: it
+saves the Commission's new lists, rebuilds everything, and pushes only if every check passes, no earlier result is lost
+and no listed name is in the files. Until then the page keeps its "Data as of" date. No published number depends on OpenSanctions' own data, and the daily job never uses it.
 
 ## Repository layout
 

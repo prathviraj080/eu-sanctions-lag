@@ -316,10 +316,9 @@ def main():
     other = sum(r["act"] != "2026/2292" for r in new)
     expected = sum(r["act"] in MISSING for r in rows)
     print(f"\n   Records with an ID that wasn't there on 12 October: {len(new)}, of which {other}")
-    print(f"   don't cite 2026/2292. The first two acts have {expected} rows, so at least")
-    print(
-        f"   {expected - other} of them have no new record, whatever their spelling, date or act."
-    )
+    print(f"   don't cite 2026/2292. The first two acts have {expected} rows.")
+    if expected > other:
+        print(f"   So at least {expected - other} have no new record, whatever their spelling or date.")
 
     print("\n   Rows of the first two acts found in the last version, by any method")
     for key, hits in found.items():

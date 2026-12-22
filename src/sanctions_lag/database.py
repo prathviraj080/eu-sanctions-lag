@@ -604,22 +604,33 @@ def check_acts(con: duckdb.DuckDBPyConnection, data: Path) -> list[str]:
     return problems
 
 
+def holes_in(numbers: list[int], printed: set[int]) -> set[int]:
+    """The numbers missing between the rows of one annex section. One that an act printed and that
+    no row has now was given up by a correction (2026/2574 printed 1846 to 1946, and its correction
+    made that 1845 to 1945; the next act starts at 1947), so no act is missing there."""
+    numbers = sorted(numbers)
+    holes = {n for a, b in zip(numbers, numbers[1:], strict=False) for n in range(a + 1, b)}
+    return holes - printed
+
+
 def check_chain(con: duckdb.DuckDBPyConnection, data: Path, register: dict) -> list[str]:
     """Row numbers on each annex run on from act to act, so that no act seems to be missing.
 
     A hole is fine only if a saved consolidated text of the regulation holds those rows with a
-    listing date before 1 April 2026, so that they come from an act before our period.
+    listing date before 1 April 2026, so that they come from an act before our period, or if a
+    correction gave the number up (`holes_in`).
     """
     problems = []
     rows = con.execute("""
-        SELECT a.base, r.annex, r.section, list(r.row_now::INTEGER ORDER BY r.row_now::INTEGER)
+        SELECT a.base, r.annex, r.section, list(r.row_now::INTEGER ORDER BY r.row_now::INTEGER),
+            list(TRY_CAST(r.row_printed AS INTEGER))
         FROM annex_row r JOIN act a USING (act)
         WHERE r.action = 'added' AND regexp_full_match(r.row_now, '\\d+') GROUP BY ALL
         """).fetchall()
-    for base, annex, section, numbers in sorted(rows):
+    for base, annex, section, numbers, printed in sorted(rows, key=lambda r: r[:3]):
         if len(set(numbers)) != len(numbers):
             problems.append(f"{base} {annex} {section}: a row number is used twice")
-        holes = {n for a, b in zip(numbers, numbers[1:], strict=False) for n in range(a + 1, b)}
+        holes = holes_in(numbers, set(printed))
         if holes and not older(data, register, base, section, holes):
             problems.append(f"{base} {annex} {section}: {len(holes)} row numbers are missing")
     return problems

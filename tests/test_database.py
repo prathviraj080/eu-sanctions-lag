@@ -213,3 +213,10 @@ def test_rows_with_the_same_name_that_the_act_deletes_elsewhere_are_moved():
         row("2026/1 I person 10", "added", "Invented Two"),
     ]
     assert database.moves(rows) == {"2026/1 I person 9": "2026/1 Ia person 3 deleted"}
+
+
+def test_a_number_given_up_by_a_correction_is_not_a_missing_act():
+    # one act printed 2 to 4, its correction made that 1 to 3, and the next act starts at 5
+    assert database.holes_in([1, 2, 3, 5, 6], {2, 3, 4, 5, 6}) == set()
+    assert database.holes_in([1, 2, 3, 6], {2, 3, 4, 6}) == {5}
+    assert database.holes_in([1, 3], {1, 3}) == {2}

@@ -3,7 +3,12 @@
 What the data shows, with the evidence for each point and how sure we are. Counts are as of 14 December 2026 unless
 a section says otherwise. Ideas that turned out wrong are kept in the last section, so nobody repeats them.
 
-## 1. The October gap (confirmed with official files and reviewed)
+## 1. The October gap (confirmed with official files and reviewed; closed on 16 December)
+
+**Update of 22 December 2026: it was late.** The Commission's version of 16 December holds all 1,569 rows of act 2026/2281,
+65 days after the act. Every row is found by its tax or registration number, and 1,567 also by exact name. The list grew
+from 6,443 to 8,009 records, and its 1,569 new records all cite this act. The 7 rows of act 2026/2278 on North Korea are
+still not in it. The rest of this section describes the list of 10 December, as we wrote it then.
 
 **Verdict: the gap is confirmed, the cause is unknown, and it may simply be late.** Almost none of the names the EU
 published in two acts on 12 October 2026 can be found in its public list of 10 December. The acts were 59 days old then,
@@ -192,6 +197,9 @@ Run `uv run python research/celex_pattern.py <path to lean-dutch-law>` for the m
 the 89 came from one-off queries and aren't in that script yet.
 
 ## 8. Arrival per act (general method, reviewed)
+
+**On 22 December:** of the 36 EU acts at least 30 days old, 19 had arrived in full, 1 in part and 16 not at all, and 8 were
+complete within 30 days. The text below is as of 14 December.
 
 **Headline:** of the 31 EU acts that were at least 30 days old on 11 December and added names we wait for,
 **15 had arrived in full, 1 in part and 15 not at all. 5 were complete within 30 days.** 7 younger acts and 39 with nothing
