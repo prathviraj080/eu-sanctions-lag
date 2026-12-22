@@ -1,11 +1,12 @@
-"""The unattended full rebuild of the page and the dataset, run by `scripts/rebuild.sh`.
+"""The unattended full rebuild of the page and the dataset, run by a job in the
+private repository that keeps the archive.
 
     python -m sanctions_lag.rebuild archive   # save the Commission's list; prints its checksum
     python -m sanctions_lag.rebuild check     # may the rebuilt files be published?
 
 It takes new lists from the Commission only. The daily job on GitHub keeps no list, but its
-`days.csv` says which version was current on each day it ran, so days on which this computer was
-off are filled in from there. `check` compares the rebuilt files with the last commit and prints
+`days.csv` says which version was current on each day it ran, so days on which this job did
+not run are filled in from there. `check` compares the rebuilt files with the last commit and prints
 counts, file names and row IDs only.
 """
 
