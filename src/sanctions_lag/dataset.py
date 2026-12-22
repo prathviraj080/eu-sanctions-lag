@@ -24,10 +24,10 @@ import duckdb
 
 from sanctions_lag.archive import DATA
 from sanctions_lag.database import DB
-from sanctions_lag.render import CREDIT, REPO, layout
+from sanctions_lag.page import version_day
+from sanctions_lag.render import CREDIT, PAGES, PROGRAMMES, REPO, head, layout, table
 
 ROOT = Path(__file__).resolve().parents[2]
-PAGES = "https://prathviraj080.github.io/eu-sanctions-lag/"
 LICENCE = {"name": "CC-BY-4.0", "path": "https://creativecommons.org/licenses/by/4.0/",
            "title": "Creative Commons Attribution 4.0"}  # fmt: skip
 SITE = ROOT / "site"
@@ -116,8 +116,10 @@ DESCRIBED = {
     ]),
     "listings": ("one row per record ID in any saved list version, with the day we first saw it", [
         EU_ID,
-        ("first_seen", "date", "the first saved day with this record; empty if it was in the first saved version, so older"),
-        ("gone", "date", "the first saved day on which it was no longer in the list; empty if still listed"),
+        ("first_seen", "date", "the day of the first list version with this record; empty if it was in the first saved version, so older"),
+        ("gone", "date", "the day of the first list version without it; empty if still listed"),
+        ("act", "string", "the act whose new listing arrived as this record; empty if it arrived for no act we follow"),
+        ("published", "date", "the day of that act in the Official Journal"),
         AS_OF,
     ]),
 }  # fmt: skip
@@ -127,14 +129,27 @@ CSV_FILES = tuple(DESCRIBED)
 def listings(con: duckdb.DuckDBPyConnection, as_of: str) -> str:
     """The text of listings.csv, built from the database: IDs and days only."""
     (first_day,) = con.execute("SELECT min(day) FROM list_day").fetchone()
+    # A version can be saved days after it was made. It counts from the day it was made, as arrivals do.
+    made = {
+        saved: version_day(generated, first_day)
+        for saved, generated in con.execute(
+            "SELECT min(day), generated_at FROM list_day JOIN list_version USING (version) "
+            "GROUP BY version, generated_at ORDER BY generated_at"
+        ).fetchall()
+    }
     rows = con.execute(
-        "SELECT eu_id, first_seen, gone FROM record_history ORDER BY eu_id"
+        """SELECT h.eu_id, h.first_seen, h.gone, r.act, act.published FROM record_history h
+        LEFT JOIN arrival a ON a.eu_id = h.eu_id AND a.result = 'arrived'
+        LEFT JOIN annex_row r USING (row_id) LEFT JOIN act ON act.act = r.act
+        ORDER BY h.eu_id"""
     ).fetchall()
     out = io.StringIO(newline="")
     writer = csv.writer(out, lineterminator="\n")
     writer.writerow([c[0] for c in DESCRIBED["listings"][1]])
-    for eu_id, first, gone in rows:
-        writer.writerow([eu_id, "" if first == first_day else first, gone or "", as_of])
+    for eu_id, first, gone, act, published in rows:
+        since = "" if first == first_day else made[first]
+        left = made.get(gone, gone) if gone else ""
+        writer.writerow([eu_id, since, left, act or "", published or "", as_of])
     return out.getvalue()
 
 
@@ -258,24 +273,53 @@ keywords:
 """
 
 
+USES = (  # what a reader wants to know, and the file that answers it
+    ("How long did each act take?", "arrivals"),
+    ("Which listings were late or missing, and why?", "gaps"),
+    ("When did a record enter or leave the list?", "listings"),
+    ("Which records differ from their act?", "quality"),
+    ("Which differences were compared with the act?", "quality-check"),
+    ("How did the differences change over time?", "quality-history"),
+    ("Do listings have a birth date, alias or number?", "details"),
+)
+
+
 def index_html(texts: dict[str, str], as_of: str) -> str:
-    rows = "\n".join(
-        f'<tr><th scope="row"><a href="{n}.csv">{n}.csv</a></th><td>{escape(DESCRIBED[n][0])}</td>'
-        f'<td class="num">{texts[n].count(chr(10)) - 1}</td></tr>'
-        for n in CSV_FILES
+    rows = [
+        (question, f'<a href="{name}.csv">{name}.csv</a>',
+         f"{escape(DESCRIBED[name][0][0].upper() + DESCRIBED[name][0][1:])}",
+         f"{texts[name].count(chr(10)) - 1:,}")
+        for question, name in USES
+    ]  # fmt: skip
+    codes = [(code, escape(name)) for code, name in PROGRAMMES.items()]
+    cite = f"EU sanctions lag: {TITLE[0].lower() + TITLE[1:]}. Version {as_of}. {PAGES}dataset/ (CC BY 4.0)"
+    code = (
+        "import pandas as pd\n\n"
+        f'acts = pd.read_csv("{PAGES}dataset/arrivals.csv")\n'
+        'eu = acts[~acts["un"] & (acts["awaited"] > 0)]\n'
+        'print(eu[["act", "published", "status", "days", "at_least"]])'
     )
-    body = f"""<h1>Dataset</h1>
-<p>The files behind the page, as of {as_of}. They hold numbers, dates, record IDs and fixed words, no names.
-<a href="columns.csv">columns.csv</a> describes every column; <a href="datapackage.json">datapackage.json</a>
-does the same in the Data Package format, with a checksum per file. A dated copy of everything is kept for
-each month (a folder named by its date), so a citation can name a version. Cite as in
-<code>CITATION.cff</code>. To check a list of your own against ours, on your computer, use
-<code>listings.csv</code> with <code>python3 -m sanctions_lag.compare</code>.</p>
-<div class="scroll"><table><thead><tr><th scope="col">File</th><th scope="col">One row per</th>
-<th scope="col" class="num">Rows</th></tr></thead><tbody>
-{rows}
-</tbody></table></div>"""
-    return layout("Dataset", body, depth=1, as_of=as_of, current="dataset/index.html")
+    body = f"""{head("Data", "Everything behind this site as CSV files, free to reuse. They hold counts, dates and record IDs, and no names.")}
+<section aria-labelledby="files"><h2 id="files">Find the right file</h2>
+{table(("Question", "File", "What a row is", "Rows"), rows, "Files", (3,))}
+<p><a href="columns.csv">columns.csv</a> explains every column. <a href="datapackage.json">datapackage.json</a> has the same for
+software, with a checksum per file.</p>
+<details><summary>What the programme codes mean</summary>{table(("Code", "Programme"), codes, "Programme codes")}</details></section>
+<section aria-labelledby="start"><h2 id="start">Start in Python</h2>
+<div class="code"><pre id="code"><code>{escape(code)}</code></pre>
+<button type="button" class="btn btn-sm" data-copy="#code">Copy</button></div>
+<p>In Excel, choose Data, then From Web, and paste the address of a file.</p></section>
+<section aria-labelledby="cite-h"><h2 id="cite-h">Cite it</h2>
+<p class="cite" id="cite">{escape(cite)}</p>
+<p><button type="button" class="btn btn-sm" data-copy="#cite">Copy</button></p>
+<p>The files on this page change twice a day. For a fixed version, use a dated copy: one is kept each month in a folder named after
+its day. <a href="{REPO}/tree/main/site/dataset">See the dated copies</a></p></section>
+<section aria-labelledby="terms"><h2 id="terms">Terms</h2>
+<p>The data is under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>: use it for anything and name the source. It is research
+data. Don't use it to screen people or companies.</p></section>"""
+    return layout("Data", body, depth=1, as_of=as_of, current="dataset/index.html", path="dataset/",
+                  description="The data behind EU sanctions lag as CSV files: per act, per listing and "
+                  "per record. No names.")  # fmt: skip
 
 
 def files_of(texts: dict[str, str]) -> dict[str, str]:

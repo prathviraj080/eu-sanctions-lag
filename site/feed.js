@@ -5,7 +5,9 @@
 const $ = (sel) => document.querySelector(sel);
 const DAY = new Intl.DateTimeFormat("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" });
 const MONTH = new Intl.DateTimeFormat("en-GB", { month: "long", year: "numeric", timeZone: "UTC" });
-const state = { kind: "all", entries: [] };
+const LABELS = { new: ["accent", "New act"], unread: ["attention", "Not assessed"], complete: ["secondary", "In the list"], stalled: ["severe", "180 days"] };
+const state = { kind: "all", entries: [], all: false };
+const FIRST = 12; // alerts shown before "Show all"
 
 function el(tag, attrs = {}, ...kids) {
   const node = document.createElement(tag);
@@ -22,7 +24,7 @@ function parse(xml, base) {
     const link = [...e.getElementsByTagName("link")].find((l) => (l.getAttribute("rel") || "alternate") === "alternate");
     const id = text(e, "id");
     return {
-      kind: id.includes(":stalled:") ? "stalled" : "new",
+      kind: ["stalled", "complete", "unread"].find((k) => id.includes(`:${k}:`)) || "new",
       title: text(e, "title"),
       summary: text(e, "summary"),
       updated: text(e, "updated"),
@@ -33,25 +35,25 @@ function parse(xml, base) {
 }
 
 function render() {
-  const shown = state.entries.filter((e) => state.kind === "all" || e.kind === state.kind);
-  $("#feed-count").textContent = String(shown.length);
+  const shown = state.entries.filter((e) => state.kind === "all" || e.kind === state.kind || (state.kind === "new" && e.kind === "unread"));
+  $("#feed-more").hidden = state.all || shown.length <= FIRST;
+  $("#feed-more").textContent = `Show all ${shown.length}`;
   const list = $("#feed-list");
   if (!shown.length) {
-    list.replaceChildren(el("li", { class: "Box-row color-fg-muted" }, "No announcements of this kind."));
+    list.replaceChildren(el("li", { class: "Box-row color-fg-muted" }, "No alerts of this kind."));
     return;
   }
   const rows = [];
   let month = null;
-  for (const e of shown) {
+  for (const e of state.all ? shown : shown.slice(0, FIRST)) {
     const when = new Date(e.updated);
     const m = MONTH.format(when);
     if (m !== month) {
       month = m;
       rows.push(el("li", { class: "Box-row feed-month" }, m));
     }
-    const label = e.kind === "stalled"
-      ? el("span", { class: "Label Label--severe" }, "Stalled")
-      : el("span", { class: "Label Label--accent" }, "New act");
+    const [tone, word] = LABELS[e.kind];
+    const label = el("span", { class: `Label Label--${tone}` }, word);
     const title = e.href ? el("a", { class: "feed-title", href: e.href }, e.title) : el("span", { class: "feed-title" }, e.title);
     rows.push(el("li", { class: "Box-row feed-entry" },
       el("div", { class: "feed-meta" }, label, el("time", { datetime: e.updated }, DAY.format(when))),
@@ -63,26 +65,21 @@ function render() {
 async function main() {
   const url = new URL("feed.xml", location.href);
   $("#feed-url").value = url.href;
-  $("#feed-copy").addEventListener("click", async () => {
-    try { await navigator.clipboard.writeText(url.href); $("#feed-copy").textContent = "Copied"; }
-    catch { $("#feed-url").select(); }
-    setTimeout(() => { $("#feed-copy").textContent = "Copy"; }, 1500);
-  });
-  for (const b of document.querySelectorAll("[data-kind]")) b.addEventListener("click", () => {
-    state.kind = b.dataset.kind;
-    for (const x of document.querySelectorAll("[data-kind]")) {
+  for (const b of document.querySelectorAll("[data-feed]")) b.addEventListener("click", () => {
+    state.kind = b.dataset.feed;
+    for (const x of document.querySelectorAll("[data-feed]")) {
       x.setAttribute("aria-pressed", x === b);
       x.classList.toggle("selected", x === b);
     }
     render();
   });
+  $("#feed-more").addEventListener("click", () => { state.all = true; render(); });
   try {
     const r = await fetch(url, { cache: "no-cache" });
     if (!r.ok) throw new Error(`feed.xml: ${r.status}`);
     const feed = parse(await r.text(), url);
     state.entries = feed.entries.sort((a, b) => b.updated.localeCompare(a.updated));
-    const news = state.entries.filter((e) => e.kind === "new").length;
-    $("#feed-updated").textContent = `Updated ${DAY.format(new Date(feed.updated))} · ${news} new acts and ${state.entries.length - news} stalled ones announced`;
+    $("#feed-updated").textContent = `Updated ${DAY.format(new Date(feed.updated))} · ${state.entries.length} alerts since April 2026`;
     render();
   } catch (err) {
     $("#feed-updated").textContent = "The feed could not be read here.";

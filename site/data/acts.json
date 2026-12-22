@@ -5,6 +5,7 @@
   "programme": "TAQA",
   "un": true,
   "published": "2026-04-01",
+  "in_force": "2026-04-01",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -27,6 +28,7 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -67,6 +69,7 @@
   "programme": "TAQA",
   "un": true,
   "published": "2026-04-08",
+  "in_force": "2026-04-08",
   "reading": "new listings",
   "status": "nothing new",
   "stalled": false,
@@ -84,6 +87,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -93,6 +97,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-04-21",
+  "in_force": "2026-04-21",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": true,
@@ -114,6 +119,10 @@
     "reason": "unexplained",
     "rows": 2
    }
+  ],
+  "missing": [
+   "2026/885 I entity 18",
+   "2026/885 I entity 19"
   ],
   "quality": [],
   "details": [
@@ -155,6 +164,7 @@
   "programme": "SDNZ",
   "un": false,
   "published": "2026-04-21",
+  "in_force": "2026-04-22",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -172,6 +182,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -181,6 +192,7 @@
   "programme": "MDA",
   "un": false,
   "published": "2026-04-22",
+  "in_force": "2026-04-23",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -198,6 +210,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -207,6 +220,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-04-23",
+  "in_force": "2026-04-23",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -229,6 +243,7 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -269,6 +284,7 @@
   "programme": null,
   "un": false,
   "published": "2026-04-23",
+  "in_force": "2026-04-24",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -286,6 +302,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -295,6 +312,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-04-23",
+  "in_force": "2026-04-23",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -317,6 +335,7 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -357,6 +376,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-04-23",
+  "in_force": "2026-04-23",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -374,6 +394,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -383,6 +404,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-04-23",
+  "in_force": "2026-04-24",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -400,6 +422,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -409,6 +432,7 @@
   "programme": "MMR",
   "un": false,
   "published": "2026-04-28",
+  "in_force": "2026-04-29",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -426,6 +450,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -435,6 +460,7 @@
   "programme": "SDN",
   "un": true,
   "published": "2026-05-07",
+  "in_force": "2026-05-07",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": true,
@@ -456,6 +482,11 @@
     "reason": "unexplained",
     "rows": 3
    }
+  ],
+  "missing": [
+   "2026/1051 I person 11",
+   "2026/1051 I person 12",
+   "2026/1051 I person 13"
   ],
   "quality": [],
   "details": [
@@ -497,6 +528,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-05-11",
+  "in_force": "2026-05-11",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -524,13 +556,16 @@
     "rows": 23
    }
   ],
+  "missing": [],
   "quality": [
    {
     "rule": "kind",
     "eu_id": "EU.14436.20",
     "row_id": "2026/1055 I entity 690",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -572,6 +607,7 @@
   "programme": "CYB",
   "un": false,
   "published": "2026-05-12",
+  "in_force": "2026-05-13",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -589,6 +625,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -598,6 +635,7 @@
   "programme": "SYR",
   "un": false,
   "published": "2026-05-19",
+  "in_force": "2026-05-20",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -615,6 +653,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -624,6 +663,7 @@
   "programme": "RUS",
   "un": false,
   "published": "2026-05-26",
+  "in_force": "2026-05-27",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -641,6 +681,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -650,6 +691,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-05-26",
+  "in_force": "2026-05-27",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -667,6 +709,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -676,6 +719,7 @@
   "programme": "HAM",
   "un": false,
   "published": "2026-05-28",
+  "in_force": "2026-05-28",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": true,
@@ -697,6 +741,18 @@
     "reason": "unexplained",
     "rows": 10
    }
+  ],
+  "missing": [
+   "2026/1174 I person 13",
+   "2026/1174 I person 14",
+   "2026/1174 I person 15",
+   "2026/1174 I person 16",
+   "2026/1174 I person 17",
+   "2026/1174 I person 18",
+   "2026/1174 I person 19",
+   "2026/1174 I person 20",
+   "2026/1174 I person 21",
+   "2026/1174 I person 22"
   ],
   "quality": [],
   "details": [
@@ -738,6 +794,7 @@
   "programme": "HAM",
   "un": false,
   "published": "2026-05-28",
+  "in_force": "2026-05-28",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -755,6 +812,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -764,6 +822,7 @@
   "programme": "HR",
   "un": false,
   "published": "2026-05-28",
+  "in_force": "2026-05-28",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -791,6 +850,7 @@
     "rows": 7
    }
   ],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -831,6 +891,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-06-02",
+  "in_force": "2026-06-03",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -848,6 +909,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -857,6 +919,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-06-08",
+  "in_force": "2026-06-08",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -884,6 +947,7 @@
     "rows": 3
    }
   ],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -924,6 +988,7 @@
   "programme": "LBY",
   "un": false,
   "published": "2026-06-15",
+  "in_force": "2026-06-16",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -941,6 +1006,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -950,6 +1016,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-06-15",
+  "in_force": "2026-06-15",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -967,6 +1034,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -976,6 +1044,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-06-15",
+  "in_force": "2026-06-15",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -1003,6 +1072,7 @@
     "rows": 11
    }
   ],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -1043,6 +1113,7 @@
   "programme": "MDA",
   "un": false,
   "published": "2026-06-15",
+  "in_force": "2026-06-15",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": true,
@@ -1064,6 +1135,14 @@
     "reason": "unexplained",
     "rows": 6
    }
+  ],
+  "missing": [
+   "2026/1358 I person 24",
+   "2026/1358 I person 25",
+   "2026/1358 I person 26",
+   "2026/1358 I person 27",
+   "2026/1358 I person 28",
+   "2026/1358 I person 29"
   ],
   "quality": [],
   "details": [
@@ -1105,6 +1184,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-06-15",
+  "in_force": "2026-06-15",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -1132,328 +1212,421 @@
     "rows": 54
    }
   ],
+  "missing": [],
   "quality": [
    {
     "rule": "kind",
     "eu_id": "EU.19656",
     "row_id": "2026/1361 I entity 775",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19671",
     "row_id": "2026/1361 I entity 776",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19657",
     "row_id": "2026/1361 I entity 777",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19658",
     "row_id": "2026/1361 I entity 778",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19659",
     "row_id": "2026/1361 I entity 779",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19679",
     "row_id": "2026/1361 I entity 780",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19660",
     "row_id": "2026/1361 I entity 781",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19661",
     "row_id": "2026/1361 I entity 782",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19670",
     "row_id": "2026/1361 I entity 783",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19662",
     "row_id": "2026/1361 I entity 784",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19663",
     "row_id": "2026/1361 I entity 785",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19680",
     "row_id": "2026/1361 I entity 786",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19664",
     "row_id": "2026/1361 I entity 787",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19665",
     "row_id": "2026/1361 I entity 788",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19666",
     "row_id": "2026/1361 I entity 789",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19667",
     "row_id": "2026/1361 I entity 790",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19668",
     "row_id": "2026/1361 I entity 791",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19669",
     "row_id": "2026/1361 I entity 792",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19649",
     "row_id": "2026/1361 I entity 793",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19652",
     "row_id": "2026/1361 I entity 794",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19653",
     "row_id": "2026/1361 I entity 795",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19654",
     "row_id": "2026/1361 I entity 796",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19675",
     "row_id": "2026/1361 I entity 797",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19676",
     "row_id": "2026/1361 I entity 798",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19655",
     "row_id": "2026/1361 I entity 799",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19677",
     "row_id": "2026/1361 I entity 800",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19678",
     "row_id": "2026/1361 I entity 801",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19630",
     "row_id": "2026/1361 I entity 802",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19631",
     "row_id": "2026/1361 I entity 803",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19632",
     "row_id": "2026/1361 I entity 804",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19633",
     "row_id": "2026/1361 I entity 805",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19672",
     "row_id": "2026/1361 I entity 806",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19634",
     "row_id": "2026/1361 I entity 807",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19635",
     "row_id": "2026/1361 I entity 808",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19636",
     "row_id": "2026/1361 I entity 809",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19637",
     "row_id": "2026/1361 I entity 810",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19673",
     "row_id": "2026/1361 I entity 811",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19638",
     "row_id": "2026/1361 I entity 812",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19639",
     "row_id": "2026/1361 I entity 813",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19640",
     "row_id": "2026/1361 I entity 814",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19641",
     "row_id": "2026/1361 I entity 815",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19674",
     "row_id": "2026/1361 I entity 816",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19642",
     "row_id": "2026/1361 I entity 817",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19643",
     "row_id": "2026/1361 I entity 818",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.19644",
     "row_id": "2026/1361 I entity 819",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "duplicate",
     "eu_id": "EU.19773.60",
     "row_id": "2026/1361 I entity 810",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -1495,6 +1668,7 @@
   "programme": "RUS",
   "un": false,
   "published": "2026-06-15",
+  "in_force": "2026-06-15",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": true,
@@ -1516,6 +1690,24 @@
     "reason": "unexplained",
     "rows": 16
    }
+  ],
+  "missing": [
+   "2026/1362 IV entity 2",
+   "2026/1362 IV person 73",
+   "2026/1362 IV person 74",
+   "2026/1362 IV person 75",
+   "2026/1362 IV person 76",
+   "2026/1362 IV person 77",
+   "2026/1362 IV person 78",
+   "2026/1362 IV person 79",
+   "2026/1362 IV person 80",
+   "2026/1362 IV person 81",
+   "2026/1362 IV person 82",
+   "2026/1362 IV person 83",
+   "2026/1362 IV person 84",
+   "2026/1362 IV person 85",
+   "2026/1362 IV person 86",
+   "2026/1362 IV person 87"
   ],
   "quality": [],
   "details": [
@@ -1557,6 +1749,7 @@
   "programme": "SDN",
   "un": true,
   "published": "2026-06-22",
+  "in_force": "2026-06-22",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": true,
@@ -1578,6 +1771,9 @@
     "reason": "unexplained",
     "rows": 1
    }
+  ],
+  "missing": [
+   "2026/1393 I person 14"
   ],
   "quality": [],
   "details": [
@@ -1619,6 +1815,7 @@
   "programme": "SDNZ",
   "un": false,
   "published": "2026-06-22",
+  "in_force": "2026-06-23",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -1636,6 +1833,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -1645,6 +1843,7 @@
   "programme": "SSD",
   "un": false,
   "published": "2026-06-23",
+  "in_force": "2026-06-24",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -1662,6 +1861,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -1671,6 +1871,7 @@
   "programme": "CHEM",
   "un": false,
   "published": "2026-07-03",
+  "in_force": "2026-07-03",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -1692,6 +1893,14 @@
     "reason": "unexplained",
     "rows": 6
    }
+  ],
+  "missing": [
+   "2026/1541 I person 26",
+   "2026/1541 I person 27",
+   "2026/1541 I person 28",
+   "2026/1541 I person 29",
+   "2026/1541 I person 30",
+   "2026/1541 I person 31"
   ],
   "quality": [],
   "details": [
@@ -1733,6 +1942,7 @@
   "programme": "RUS",
   "un": false,
   "published": "2026-07-13",
+  "in_force": "2026-07-13",
   "reading": "new listings",
   "status": "part arrived",
   "stalled": false,
@@ -1763,6 +1973,11 @@
     "reason": "unexplained",
     "rows": 3
    }
+  ],
+  "missing": [
+   "2026/1708 IV entity 5",
+   "2026/1708 IV entity 6",
+   "2026/1708 IV entity 7"
   ],
   "quality": [],
   "details": [
@@ -1804,6 +2019,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-07-13",
+  "in_force": "2026-07-13",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -1825,6 +2041,9 @@
     "reason": "unexplained",
     "rows": 1
    }
+  ],
+  "missing": [
+   "2026/1710 I person 80"
   ],
   "quality": [],
   "details": [
@@ -1866,6 +2085,7 @@
   "programme": "CYB",
   "un": false,
   "published": "2026-07-13",
+  "in_force": "2026-07-13",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -1887,6 +2107,20 @@
     "reason": "unexplained",
     "rows": 12
    }
+  ],
+  "missing": [
+   "2026/1714 I entity 10",
+   "2026/1714 I entity 11",
+   "2026/1714 I entity 8",
+   "2026/1714 I entity 9",
+   "2026/1714 I person 20",
+   "2026/1714 I person 21",
+   "2026/1714 I person 22",
+   "2026/1714 I person 23",
+   "2026/1714 I person 24",
+   "2026/1714 I person 25",
+   "2026/1714 I person 26",
+   "2026/1714 I person 27"
   ],
   "quality": [],
   "details": [
@@ -1928,6 +2162,7 @@
   "programme": "HR",
   "un": false,
   "published": "2026-07-13",
+  "in_force": "2026-07-13",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -1949,6 +2184,17 @@
     "reason": "unexplained",
     "rows": 9
    }
+  ],
+  "missing": [
+   "2026/1720 I entity 42",
+   "2026/1720 I person 139",
+   "2026/1720 I person 140",
+   "2026/1720 I person 141",
+   "2026/1720 I person 142",
+   "2026/1720 I person 143",
+   "2026/1720 I person 144",
+   "2026/1720 I person 145",
+   "2026/1720 I person 146"
   ],
   "quality": [],
   "details": [
@@ -1990,6 +2236,7 @@
   "programme": "SDNZ",
   "un": false,
   "published": "2026-07-14",
+  "in_force": "2026-07-15",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -2007,6 +2254,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2016,6 +2264,7 @@
   "programme": null,
   "un": false,
   "published": "2026-07-16",
+  "in_force": "2026-07-17",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -2033,6 +2282,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2042,6 +2292,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-07-17",
+  "in_force": "2026-07-17",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -2064,13 +2315,16 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "duplicate",
     "eu_id": "EU.14893.67",
     "row_id": "2026/1779 I person 2105",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -2112,6 +2366,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-07-20",
+  "in_force": "2026-07-21",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2129,13 +2384,16 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "act date",
     "eu_id": "EU.14280.47",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-07-16",
+    "act_date": "2026-07-21"
    }
   ],
   "details": []
@@ -2146,6 +2404,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-07-23",
+  "in_force": "2026-07-23",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -2168,6 +2427,7 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -2208,6 +2468,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-07-23",
+  "in_force": "2026-07-23",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -2230,41 +2491,52 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "listing date",
     "eu_id": "EU.14695.47",
     "row_id": "2026/1843 I entity 882",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-09",
+    "act_date": "2026-07-23"
    },
    {
     "rule": "listing date",
     "eu_id": "EU.14571.7",
     "row_id": "2026/1843 I entity 916",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-09",
+    "act_date": "2026-07-23"
    },
    {
     "rule": "listing date",
     "eu_id": "EU.14625.70",
     "row_id": "2026/1843 I entity 931",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-09",
+    "act_date": "2026-07-23"
    },
    {
     "rule": "listing date",
     "eu_id": "EU.14739.44",
     "row_id": "2026/1843 I entity 974",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": "2026-06-23",
+    "act_date": "2026-07-23"
    },
    {
     "rule": "listing date",
     "eu_id": "EU.14502.29",
     "row_id": "2026/1843 I person 2074",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-09",
+    "act_date": "2026-07-23"
    }
   ],
   "details": [
@@ -2306,6 +2578,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-07-23",
+  "in_force": "2026-07-23",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2323,6 +2596,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2332,6 +2606,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-07-23",
+  "in_force": "2026-07-24",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -2349,6 +2624,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2358,6 +2634,7 @@
   "programme": null,
   "un": false,
   "published": "2026-07-23",
+  "in_force": "2026-07-24",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -2375,6 +2652,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2384,6 +2662,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-07-24",
+  "in_force": "2026-07-24",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -2405,6 +2684,14 @@
     "reason": "unexplained",
     "rows": 6
    }
+  ],
+  "missing": [
+   "2026/1851 I person 276",
+   "2026/1851 I person 277",
+   "2026/1851 I person 278",
+   "2026/1851 I person 279",
+   "2026/1851 I person 280",
+   "2026/1851 I person 281"
   ],
   "quality": [],
   "details": [
@@ -2446,6 +2733,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-07-27",
+  "in_force": "2026-07-28",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2463,6 +2751,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2472,6 +2761,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-07-27",
+  "in_force": "2026-07-28",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2489,6 +2779,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2498,6 +2789,7 @@
   "programme": "COD",
   "un": true,
   "published": "2026-07-28",
+  "in_force": "2026-07-28",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -2519,6 +2811,11 @@
     "reason": "unexplained",
     "rows": 3
    }
+  ],
+  "missing": [
+   "2026/1880 I entity 10",
+   "2026/1880 I person 45",
+   "2026/1880 I person 46"
   ],
   "quality": [],
   "details": [
@@ -2560,6 +2857,7 @@
   "programme": "TERR",
   "un": false,
   "published": "2026-07-30",
+  "in_force": "2026-07-31",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2577,6 +2875,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2586,6 +2885,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-07-30",
+  "in_force": "2026-07-30",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -2613,6 +2913,7 @@
     "rows": 2
    }
   ],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -2653,6 +2954,7 @@
   "programme": "HR",
   "un": false,
   "published": "2026-07-30",
+  "in_force": "2026-07-30",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -2674,6 +2976,18 @@
     "reason": "unexplained",
     "rows": 10
    }
+  ],
+  "missing": [
+   "2026/1895 I entity 43",
+   "2026/1895 I entity 44",
+   "2026/1895 I entity 45",
+   "2026/1895 I person 147",
+   "2026/1895 I person 148",
+   "2026/1895 I person 149",
+   "2026/1895 I person 150",
+   "2026/1895 I person 151",
+   "2026/1895 I person 152",
+   "2026/1895 I person 153"
   ],
   "quality": [],
   "details": [
@@ -2715,6 +3029,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-07-31",
+  "in_force": "2026-08-01",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2732,6 +3047,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2741,6 +3057,7 @@
   "programme": "IRN",
   "un": false,
   "published": "2026-07-31",
+  "in_force": "2026-08-01",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2758,6 +3075,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2767,6 +3085,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-08-07",
+  "in_force": "2026-08-07",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -2794,13 +3113,16 @@
     "rows": 5
    }
   ],
+  "missing": [],
   "quality": [
    {
     "rule": "duplicate",
     "eu_id": "EU.15037",
     "row_id": "2026/1940 I person 2109",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -2842,6 +3164,7 @@
   "programme": "LBY",
   "un": false,
   "published": "2026-08-07",
+  "in_force": "2026-08-07",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -2859,6 +3182,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -2868,6 +3192,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-08-21",
+  "in_force": "2026-08-22",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2885,48 +3210,61 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "act date",
     "eu_id": "EU.2158.77",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-20",
+    "act_date": "2026-08-21"
    },
    {
     "rule": "act date",
     "eu_id": "EU.2913.65",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-20",
+    "act_date": "2026-08-21"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3724.5",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-20",
+    "act_date": "2026-08-21"
    },
    {
     "rule": "act date",
     "eu_id": "EU.5121.69",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-20",
+    "act_date": "2026-08-21"
    },
    {
     "rule": "act date",
     "eu_id": "EU.521.38",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-20",
+    "act_date": "2026-08-21"
    },
    {
     "rule": "act date",
     "eu_id": "EU.785.28",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-20",
+    "act_date": "2026-08-21"
    }
   ],
   "details": []
@@ -2937,6 +3275,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-08-27",
+  "in_force": "2026-08-28",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -2954,146 +3293,187 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "act date",
     "eu_id": "EU.1003.87",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.1006.79",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.1014.53",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.1094.61",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.2154.23",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.2167.16",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.2568.35",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.266.94",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.2796.38",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.2875.36",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3025.21",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3092.36",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3403.46",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3404.11",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3415.74",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.3438.68",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.4057.52",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.4066.88",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.526.43",
     "row_id": null,
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    },
    {
     "rule": "act date",
     "eu_id": "EU.994.91",
     "row_id": null,
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-08-26",
+    "act_date": "2026-08-27"
    }
   ],
   "details": []
@@ -3104,6 +3484,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-09-21",
+  "in_force": "2026-09-22",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3121,6 +3502,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3130,6 +3512,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-09-22",
+  "in_force": "2026-09-22",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3147,6 +3530,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3156,6 +3540,7 @@
   "programme": "AFG",
   "un": false,
   "published": "2026-09-23",
+  "in_force": "2026-09-24",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3173,6 +3558,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3182,6 +3568,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-09-24",
+  "in_force": "2026-09-24",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -3203,6 +3590,9 @@
     "reason": "unexplained",
     "rows": 1
    }
+  ],
+  "missing": [
+   "2026/2165 I person 81"
   ],
   "quality": [],
   "details": [
@@ -3244,6 +3634,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-09-28",
+  "in_force": "2026-09-28",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -3271,13 +3662,16 @@
     "rows": 27
    }
   ],
+  "missing": [],
   "quality": [
    {
     "rule": "duplicate",
     "eu_id": "EU.14964.71",
     "row_id": "2026/2184 I entity 998",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -3319,6 +3713,7 @@
   "programme": "RUS",
   "un": false,
   "published": "2026-09-28",
+  "in_force": "2026-09-28",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -3340,6 +3735,18 @@
     "reason": "unexplained",
     "rows": 10
    }
+  ],
+  "missing": [
+   "2026/2193 IV person 100",
+   "2026/2193 IV person 101",
+   "2026/2193 IV person 102",
+   "2026/2193 IV person 103",
+   "2026/2193 IV person 104",
+   "2026/2193 IV person 105",
+   "2026/2193 IV person 106",
+   "2026/2193 IV person 107",
+   "2026/2193 IV person 108",
+   "2026/2193 IV person 99"
   ],
   "quality": [],
   "details": [
@@ -3381,6 +3788,7 @@
   "programme": "COD",
   "un": true,
   "published": "2026-09-29",
+  "in_force": "2026-09-30",
   "reading": "new listings",
   "status": "nothing new",
   "stalled": false,
@@ -3398,6 +3806,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3407,6 +3816,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-10-08",
+  "in_force": "2026-10-09",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3424,6 +3834,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3433,6 +3844,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-10-08",
+  "in_force": "2026-10-08",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -3460,6 +3872,7 @@
     "rows": 1
    }
   ],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -3500,6 +3913,7 @@
   "programme": "SDNZ",
   "un": false,
   "published": "2026-10-09",
+  "in_force": "2026-10-10",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3517,6 +3931,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3526,6 +3941,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-10-09",
+  "in_force": "2026-10-10",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3543,6 +3959,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3552,6 +3969,7 @@
   "programme": "LBY",
   "un": false,
   "published": "2026-10-12",
+  "in_force": "2026-10-13",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3569,6 +3987,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3578,6 +3997,7 @@
   "programme": "NIC",
   "un": false,
   "published": "2026-10-12",
+  "in_force": "2026-10-13",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -3595,6 +4015,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -3604,6 +4025,7 @@
   "programme": "PRK",
   "un": false,
   "published": "2026-10-12",
+  "in_force": "2026-10-12",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -3625,6 +4047,15 @@
     "reason": "unexplained",
     "rows": 7
    }
+  ],
+  "missing": [
+   "2026/2278 XV entity 3",
+   "2026/2278 XV person 40",
+   "2026/2278 XVI entity 12",
+   "2026/2278 XVI entity 13",
+   "2026/2278 XVI entity 14",
+   "2026/2278 XVI person 34",
+   "2026/2278 XVI person 35"
   ],
   "quality": [],
   "details": [
@@ -3666,6 +4097,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-10-12",
+  "in_force": "2026-10-12",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -3693,6 +4125,7 @@
     "rows": 1569
    }
   ],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -3733,6 +4166,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-10-12",
+  "in_force": "2026-10-12",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -3760,545 +4194,700 @@
     "rows": 77
    }
   ],
+  "missing": [],
   "quality": [
    {
     "rule": "act date",
     "eu_id": "EU.16644",
     "row_id": "2026/2292 I person 2122",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16645",
     "row_id": "2026/2292 I person 2123",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16646",
     "row_id": "2026/2292 I person 2124",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16647",
     "row_id": "2026/2292 I person 2125",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16648",
     "row_id": "2026/2292 I person 2126",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16649",
     "row_id": "2026/2292 I person 2127",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16650",
     "row_id": "2026/2292 I person 2128",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16651",
     "row_id": "2026/2292 I person 2129",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16652",
     "row_id": "2026/2292 I person 2130",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16653",
     "row_id": "2026/2292 I person 2131",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16654",
     "row_id": "2026/2292 I person 2132",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16742",
     "row_id": "2026/2292 I person 2133",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16642",
     "row_id": "2026/2292 I person 2134",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16643",
     "row_id": "2026/2292 I person 2135",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16661",
     "row_id": "2026/2292 I person 2136",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16662",
     "row_id": "2026/2292 I person 2137",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16663",
     "row_id": "2026/2292 I person 2138",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16664",
     "row_id": "2026/2292 I person 2139",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16655",
     "row_id": "2026/2292 I person 2140",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16656",
     "row_id": "2026/2292 I person 2141",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16658",
     "row_id": "2026/2292 I person 2142",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16659",
     "row_id": "2026/2292 I person 2143",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16660",
     "row_id": "2026/2292 I person 2144",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16657",
     "row_id": "2026/2292 I person 2145",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16665",
     "row_id": "2026/2292 I person 2146",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16666",
     "row_id": "2026/2292 I person 2147",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16743",
     "row_id": "2026/2292 I person 2148",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16668",
     "row_id": "2026/2292 I person 2149",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16669",
     "row_id": "2026/2292 I person 2150",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16670",
     "row_id": "2026/2292 I person 2151",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16671",
     "row_id": "2026/2292 I person 2152",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16672",
     "row_id": "2026/2292 I person 2153",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16673",
     "row_id": "2026/2292 I person 2154",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16674",
     "row_id": "2026/2292 I person 2155",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16675",
     "row_id": "2026/2292 I person 2156",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16676",
     "row_id": "2026/2292 I person 2157",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16677",
     "row_id": "2026/2292 I person 2158",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16678",
     "row_id": "2026/2292 I person 2159",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16679",
     "row_id": "2026/2292 I person 2160",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16680",
     "row_id": "2026/2292 I person 2161",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16690",
     "row_id": "2026/2292 I person 2162",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16691",
     "row_id": "2026/2292 I person 2163",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16692",
     "row_id": "2026/2292 I person 2164",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16693",
     "row_id": "2026/2292 I person 2165",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16681",
     "row_id": "2026/2292 I person 2166",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16745",
     "row_id": "2026/2292 I person 2167",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16682",
     "row_id": "2026/2292 I person 2168",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16683",
     "row_id": "2026/2292 I person 2169",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16684",
     "row_id": "2026/2292 I person 2170",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16685",
     "row_id": "2026/2292 I person 2171",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16686",
     "row_id": "2026/2292 I person 2172",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16687",
     "row_id": "2026/2292 I person 2173",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16688",
     "row_id": "2026/2292 I person 2174",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16689",
     "row_id": "2026/2292 I person 2175",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16706",
     "row_id": "2026/2292 I person 2176",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16708",
     "row_id": "2026/2292 I person 2177",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16694",
     "row_id": "2026/2292 I person 2178",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16695",
     "row_id": "2026/2292 I person 2179",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16696",
     "row_id": "2026/2292 I person 2180",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16697",
     "row_id": "2026/2292 I person 2181",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16698",
     "row_id": "2026/2292 I person 2182",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16699",
     "row_id": "2026/2292 I person 2183",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16700",
     "row_id": "2026/2292 I person 2184",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16701",
     "row_id": "2026/2292 I person 2185",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16702",
     "row_id": "2026/2292 I person 2186",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16703",
     "row_id": "2026/2292 I person 2187",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16704",
     "row_id": "2026/2292 I person 2188",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16705",
     "row_id": "2026/2292 I person 2189",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16730",
     "row_id": "2026/2292 I person 2190",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16791",
     "row_id": "2026/2292 I person 2191",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16792",
     "row_id": "2026/2292 I person 2192",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16793",
     "row_id": "2026/2292 I person 2193",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16713",
     "row_id": "2026/2292 I person 2194",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16717",
     "row_id": "2026/2292 I person 2195",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16720",
     "row_id": "2026/2292 I person 2196",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16723",
     "row_id": "2026/2292 I person 2197",
     "checked": "real",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    },
    {
     "rule": "act date",
     "eu_id": "EU.16727",
     "row_id": "2026/2292 I person 2198",
     "checked": "no",
-    "standing": true
+    "standing": true,
+    "list_date": "2026-06-15",
+    "act_date": "2026-10-12"
    }
   ],
   "details": [
@@ -4340,6 +4929,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-10-14",
+  "in_force": "2026-10-15",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -4357,6 +4947,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4366,6 +4957,7 @@
   "programme": "GIN",
   "un": false,
   "published": "2026-10-14",
+  "in_force": "2026-10-15",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -4383,6 +4975,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4392,6 +4985,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-10-15",
+  "in_force": "2026-10-15",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -4413,6 +5007,20 @@
     "reason": "unexplained",
     "rows": 12
    }
+  ],
+  "missing": [
+   "2026/2333 I entity 1836",
+   "2026/2333 I entity 1837",
+   "2026/2333 I entity 1838",
+   "2026/2333 I entity 1839",
+   "2026/2333 I entity 1840",
+   "2026/2333 I entity 1841",
+   "2026/2333 I entity 1842",
+   "2026/2333 I entity 1843",
+   "2026/2333 I entity 1844",
+   "2026/2333 I person 2942",
+   "2026/2333 I person 2943",
+   "2026/2333 I person 2944"
   ],
   "quality": [],
   "details": [
@@ -4454,6 +5062,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-10-22",
+  "in_force": "2026-10-23",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -4471,6 +5080,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4480,6 +5090,7 @@
   "programme": "IRQ",
   "un": false,
   "published": "2026-10-23",
+  "in_force": "2026-10-24",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -4497,6 +5108,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4506,6 +5118,7 @@
   "programme": "COD",
   "un": false,
   "published": "2026-10-27",
+  "in_force": "2026-10-28",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -4523,6 +5136,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4532,6 +5146,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-11-04",
+  "in_force": "2026-11-05",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -4549,6 +5164,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4558,6 +5174,7 @@
   "programme": "CYB",
   "un": false,
   "published": "2026-11-16",
+  "in_force": "2026-11-16",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -4580,6 +5197,7 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": [
    {
@@ -4620,6 +5238,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-11-16",
+  "in_force": "2026-11-16",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -4641,6 +5260,39 @@
     "reason": "unexplained",
     "rows": 31
    }
+  ],
+  "missing": [
+   "2026/2558 I entity 21",
+   "2026/2558 I person 100",
+   "2026/2558 I person 101",
+   "2026/2558 I person 102",
+   "2026/2558 I person 103",
+   "2026/2558 I person 104",
+   "2026/2558 I person 105",
+   "2026/2558 I person 106",
+   "2026/2558 I person 107",
+   "2026/2558 I person 108",
+   "2026/2558 I person 109",
+   "2026/2558 I person 110",
+   "2026/2558 I person 111",
+   "2026/2558 I person 82",
+   "2026/2558 I person 83",
+   "2026/2558 I person 84",
+   "2026/2558 I person 85",
+   "2026/2558 I person 86",
+   "2026/2558 I person 87",
+   "2026/2558 I person 88",
+   "2026/2558 I person 89",
+   "2026/2558 I person 90",
+   "2026/2558 I person 91",
+   "2026/2558 I person 92",
+   "2026/2558 I person 93",
+   "2026/2558 I person 94",
+   "2026/2558 I person 95",
+   "2026/2558 I person 96",
+   "2026/2558 I person 97",
+   "2026/2558 I person 98",
+   "2026/2558 I person 99"
   ],
   "quality": [],
   "details": [
@@ -4682,6 +5334,7 @@
   "programme": "HAM",
   "un": false,
   "published": "2026-11-16",
+  "in_force": "2026-11-16",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -4704,13 +5357,16 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "kind",
     "eu_id": "EU.19700",
     "row_id": "2026/2568 I entity 4",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -4752,6 +5408,7 @@
   "programme": "HR",
   "un": false,
   "published": "2026-11-16",
+  "in_force": "2026-11-16",
   "reading": "new listings",
   "status": "complete",
   "stalled": false,
@@ -4774,34 +5431,43 @@
    }
   ],
   "gaps": [],
+  "missing": [],
   "quality": [
    {
     "rule": "kind",
     "eu_id": "EU.17649",
     "row_id": "2026/2569 I entity 46",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.17650",
     "row_id": "2026/2569 I entity 47",
     "checked": "no",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.17651",
     "row_id": "2026/2569 I entity 48",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    },
    {
     "rule": "kind",
     "eu_id": "EU.17652",
     "row_id": "2026/2569 I entity 49",
     "checked": "real",
-    "standing": false
+    "standing": false,
+    "list_date": null,
+    "act_date": null
    }
   ],
   "details": [
@@ -4843,6 +5509,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-11-16",
+  "in_force": "2026-11-16",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -4864,6 +5531,119 @@
     "reason": "unexplained",
     "rows": 111
    }
+  ],
+  "missing": [
+   "2026/2574 I entity 1846",
+   "2026/2574 I entity 1847",
+   "2026/2574 I entity 1848",
+   "2026/2574 I entity 1849",
+   "2026/2574 I entity 1850",
+   "2026/2574 I entity 1851",
+   "2026/2574 I entity 1852",
+   "2026/2574 I entity 1853",
+   "2026/2574 I entity 1854",
+   "2026/2574 I entity 1855",
+   "2026/2574 I entity 1856",
+   "2026/2574 I entity 1857",
+   "2026/2574 I entity 1858",
+   "2026/2574 I entity 1859",
+   "2026/2574 I entity 1860",
+   "2026/2574 I entity 1861",
+   "2026/2574 I entity 1862",
+   "2026/2574 I entity 1863",
+   "2026/2574 I entity 1864",
+   "2026/2574 I entity 1865",
+   "2026/2574 I entity 1866",
+   "2026/2574 I entity 1867",
+   "2026/2574 I entity 1868",
+   "2026/2574 I entity 1869",
+   "2026/2574 I entity 1870",
+   "2026/2574 I entity 1871",
+   "2026/2574 I entity 1872",
+   "2026/2574 I entity 1873",
+   "2026/2574 I entity 1874",
+   "2026/2574 I entity 1875",
+   "2026/2574 I entity 1876",
+   "2026/2574 I entity 1877",
+   "2026/2574 I entity 1878",
+   "2026/2574 I entity 1879",
+   "2026/2574 I entity 1880",
+   "2026/2574 I entity 1881",
+   "2026/2574 I entity 1882",
+   "2026/2574 I entity 1883",
+   "2026/2574 I entity 1884",
+   "2026/2574 I entity 1885",
+   "2026/2574 I entity 1886",
+   "2026/2574 I entity 1887",
+   "2026/2574 I entity 1888",
+   "2026/2574 I entity 1889",
+   "2026/2574 I entity 1890",
+   "2026/2574 I entity 1891",
+   "2026/2574 I entity 1892",
+   "2026/2574 I entity 1893",
+   "2026/2574 I entity 1894",
+   "2026/2574 I entity 1895",
+   "2026/2574 I entity 1896",
+   "2026/2574 I entity 1897",
+   "2026/2574 I entity 1898",
+   "2026/2574 I entity 1899",
+   "2026/2574 I entity 1900",
+   "2026/2574 I entity 1901",
+   "2026/2574 I entity 1902",
+   "2026/2574 I entity 1903",
+   "2026/2574 I entity 1904",
+   "2026/2574 I entity 1905",
+   "2026/2574 I entity 1906",
+   "2026/2574 I entity 1907",
+   "2026/2574 I entity 1908",
+   "2026/2574 I entity 1909",
+   "2026/2574 I entity 1910",
+   "2026/2574 I entity 1911",
+   "2026/2574 I entity 1913",
+   "2026/2574 I entity 1914",
+   "2026/2574 I entity 1915",
+   "2026/2574 I entity 1916",
+   "2026/2574 I entity 1917",
+   "2026/2574 I entity 1918",
+   "2026/2574 I entity 1919",
+   "2026/2574 I entity 1920",
+   "2026/2574 I entity 1921",
+   "2026/2574 I entity 1922",
+   "2026/2574 I entity 1923",
+   "2026/2574 I entity 1924",
+   "2026/2574 I entity 1925",
+   "2026/2574 I entity 1926",
+   "2026/2574 I entity 1927",
+   "2026/2574 I entity 1928",
+   "2026/2574 I entity 1929",
+   "2026/2574 I entity 1930",
+   "2026/2574 I entity 1931",
+   "2026/2574 I entity 1932",
+   "2026/2574 I entity 1933",
+   "2026/2574 I entity 1934",
+   "2026/2574 I entity 1935",
+   "2026/2574 I entity 1936",
+   "2026/2574 I entity 1937",
+   "2026/2574 I entity 1938",
+   "2026/2574 I entity 1939",
+   "2026/2574 I entity 1940",
+   "2026/2574 I entity 1941",
+   "2026/2574 I entity 1943",
+   "2026/2574 I entity 1944",
+   "2026/2574 I entity 1945",
+   "2026/2574 I entity 1946",
+   "2026/2574 I person 2945",
+   "2026/2574 I person 2946",
+   "2026/2574 I person 2947",
+   "2026/2574 I person 2948",
+   "2026/2574 I person 2949",
+   "2026/2574 I person 2950",
+   "2026/2574 I person 2951",
+   "2026/2574 I person 2952",
+   "2026/2574 I person 2953",
+   "2026/2574 I person 2954",
+   "2026/2574 I person 2955",
+   "2026/2574 I person 2956"
   ],
   "quality": [],
   "details": [
@@ -4905,6 +5685,7 @@
   "programme": "TERR",
   "un": false,
   "published": "2026-11-23",
+  "in_force": "2026-11-23",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -4926,6 +5707,9 @@
     "reason": "not 30 days old",
     "rows": 1
    }
+  ],
+  "missing": [
+   "2026/2616 III person 1"
   ],
   "quality": [],
   "details": [
@@ -4967,6 +5751,7 @@
   "programme": null,
   "un": false,
   "published": "2026-11-26",
+  "in_force": "2026-11-27",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -4984,6 +5769,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -4993,6 +5779,7 @@
   "programme": "HR",
   "un": false,
   "published": "2026-12-02",
+  "in_force": "2026-12-03",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -5010,6 +5797,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5019,6 +5807,7 @@
   "programme": "COD",
   "un": false,
   "published": "2026-12-11",
+  "in_force": "2026-12-11",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -5040,6 +5829,9 @@
     "reason": "not 30 days old",
     "rows": 1
    }
+  ],
+  "missing": [
+   "2026/2730 Ia person 45"
   ],
   "quality": [],
   "details": [
@@ -5081,6 +5873,7 @@
   "programme": "MLI",
   "un": false,
   "published": "2026-12-11",
+  "in_force": "2026-12-12",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -5098,6 +5891,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5107,6 +5901,7 @@
   "programme": "CYB",
   "un": false,
   "published": "2026-12-14",
+  "in_force": "2026-12-14",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -5128,6 +5923,12 @@
     "reason": "not 30 days old",
     "rows": 4
    }
+  ],
+  "missing": [
+   "2026/2748 I entity 13",
+   "2026/2748 I person 28",
+   "2026/2748 I person 29",
+   "2026/2748 I person 30"
   ],
   "quality": [],
   "details": [
@@ -5169,6 +5970,7 @@
   "programme": "RUSDA",
   "un": false,
   "published": "2026-12-14",
+  "in_force": "2026-12-14",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -5190,6 +5992,19 @@
     "reason": "not 30 days old",
     "rows": 11
    }
+  ],
+  "missing": [
+   "2026/2765 I entity 22",
+   "2026/2765 I entity 23",
+   "2026/2765 I entity 24",
+   "2026/2765 I person 112",
+   "2026/2765 I person 113",
+   "2026/2765 I person 114",
+   "2026/2765 I person 115",
+   "2026/2765 I person 116",
+   "2026/2765 I person 117",
+   "2026/2765 I person 118",
+   "2026/2765 I person 119"
   ],
   "quality": [],
   "details": [
@@ -5231,6 +6046,7 @@
   "programme": "LBY",
   "un": false,
   "published": "2026-12-14",
+  "in_force": "2026-12-14",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -5248,6 +6064,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5257,6 +6074,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-12-15",
+  "in_force": "2026-12-16",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -5274,6 +6092,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5283,6 +6102,7 @@
   "programme": null,
   "un": false,
   "published": "2026-12-15",
+  "in_force": "2026-12-16",
   "reading": "cannot tell",
   "status": "cannot tell",
   "stalled": false,
@@ -5300,6 +6120,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5309,6 +6130,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-12-17",
+  "in_force": "2026-12-17",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -5326,6 +6148,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5335,6 +6158,7 @@
   "programme": "UKR",
   "un": false,
   "published": "2026-12-17",
+  "in_force": "2026-12-17",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -5356,6 +6180,168 @@
     "reason": "not 30 days old",
     "rows": 160
    }
+  ],
+  "missing": [
+   "2026/2829 I entity 1947",
+   "2026/2829 I entity 1948",
+   "2026/2829 I entity 1949",
+   "2026/2829 I entity 1950",
+   "2026/2829 I entity 1951",
+   "2026/2829 I entity 1952",
+   "2026/2829 I entity 1953",
+   "2026/2829 I entity 1954",
+   "2026/2829 I entity 1955",
+   "2026/2829 I entity 1956",
+   "2026/2829 I entity 1957",
+   "2026/2829 I entity 1958",
+   "2026/2829 I entity 1959",
+   "2026/2829 I entity 1960",
+   "2026/2829 I entity 1961",
+   "2026/2829 I entity 1962",
+   "2026/2829 I entity 1963",
+   "2026/2829 I entity 1964",
+   "2026/2829 I entity 1965",
+   "2026/2829 I entity 1966",
+   "2026/2829 I entity 1967",
+   "2026/2829 I entity 1968",
+   "2026/2829 I entity 1969",
+   "2026/2829 I entity 1970",
+   "2026/2829 I entity 1971",
+   "2026/2829 I entity 1972",
+   "2026/2829 I entity 1973",
+   "2026/2829 I entity 1974",
+   "2026/2829 I entity 1975",
+   "2026/2829 I entity 1976",
+   "2026/2829 I entity 1977",
+   "2026/2829 I entity 1978",
+   "2026/2829 I entity 1979",
+   "2026/2829 I entity 1980",
+   "2026/2829 I entity 1981",
+   "2026/2829 I entity 1982",
+   "2026/2829 I entity 1983",
+   "2026/2829 I entity 1984",
+   "2026/2829 I entity 1985",
+   "2026/2829 I entity 1986",
+   "2026/2829 I entity 1987",
+   "2026/2829 I entity 1988",
+   "2026/2829 I entity 1989",
+   "2026/2829 I entity 1990",
+   "2026/2829 I entity 1991",
+   "2026/2829 I entity 1992",
+   "2026/2829 I entity 1993",
+   "2026/2829 I entity 1994",
+   "2026/2829 I entity 1995",
+   "2026/2829 I entity 1996",
+   "2026/2829 I entity 1997",
+   "2026/2829 I entity 1998",
+   "2026/2829 I entity 1999",
+   "2026/2829 I entity 2000",
+   "2026/2829 I entity 2001",
+   "2026/2829 I entity 2002",
+   "2026/2829 I entity 2003",
+   "2026/2829 I entity 2004",
+   "2026/2829 I entity 2005",
+   "2026/2829 I entity 2006",
+   "2026/2829 I entity 2007",
+   "2026/2829 I entity 2008",
+   "2026/2829 I entity 2009",
+   "2026/2829 I entity 2010",
+   "2026/2829 I entity 2011",
+   "2026/2829 I entity 2012",
+   "2026/2829 I entity 2013",
+   "2026/2829 I entity 2014",
+   "2026/2829 I entity 2015",
+   "2026/2829 I entity 2016",
+   "2026/2829 I entity 2017",
+   "2026/2829 I entity 2018",
+   "2026/2829 I entity 2019",
+   "2026/2829 I entity 2020",
+   "2026/2829 I entity 2021",
+   "2026/2829 I entity 2022",
+   "2026/2829 I entity 2023",
+   "2026/2829 I entity 2024",
+   "2026/2829 I entity 2025",
+   "2026/2829 I entity 2026",
+   "2026/2829 I person 2957",
+   "2026/2829 I person 2958",
+   "2026/2829 I person 2959",
+   "2026/2829 I person 2960",
+   "2026/2829 I person 2961",
+   "2026/2829 I person 2962",
+   "2026/2829 I person 2963",
+   "2026/2829 I person 2964",
+   "2026/2829 I person 2965",
+   "2026/2829 I person 2966",
+   "2026/2829 I person 2967",
+   "2026/2829 I person 2968",
+   "2026/2829 I person 2969",
+   "2026/2829 I person 2970",
+   "2026/2829 I person 2971",
+   "2026/2829 I person 2972",
+   "2026/2829 I person 2973",
+   "2026/2829 I person 2974",
+   "2026/2829 I person 2975",
+   "2026/2829 I person 2976",
+   "2026/2829 I person 2977",
+   "2026/2829 I person 2978",
+   "2026/2829 I person 2979",
+   "2026/2829 I person 2980",
+   "2026/2829 I person 2981",
+   "2026/2829 I person 2982",
+   "2026/2829 I person 2983",
+   "2026/2829 I person 2984",
+   "2026/2829 I person 2985",
+   "2026/2829 I person 2986",
+   "2026/2829 I person 2987",
+   "2026/2829 I person 2988",
+   "2026/2829 I person 2989",
+   "2026/2829 I person 2990",
+   "2026/2829 I person 2991",
+   "2026/2829 I person 2992",
+   "2026/2829 I person 2993",
+   "2026/2829 I person 2995",
+   "2026/2829 I person 2996",
+   "2026/2829 I person 2997",
+   "2026/2829 I person 2998",
+   "2026/2829 I person 2999",
+   "2026/2829 I person 3000",
+   "2026/2829 I person 3001",
+   "2026/2829 I person 3002",
+   "2026/2829 I person 3003",
+   "2026/2829 I person 3004",
+   "2026/2829 I person 3005",
+   "2026/2829 I person 3006",
+   "2026/2829 I person 3007",
+   "2026/2829 I person 3008",
+   "2026/2829 I person 3009",
+   "2026/2829 I person 3010",
+   "2026/2829 I person 3011",
+   "2026/2829 I person 3012",
+   "2026/2829 I person 3013",
+   "2026/2829 I person 3014",
+   "2026/2829 I person 3015",
+   "2026/2829 I person 3016",
+   "2026/2829 I person 3017",
+   "2026/2829 I person 3018",
+   "2026/2829 I person 3019",
+   "2026/2829 I person 3020",
+   "2026/2829 I person 3021",
+   "2026/2829 I person 3022",
+   "2026/2829 I person 3023",
+   "2026/2829 I person 3024",
+   "2026/2829 I person 3025",
+   "2026/2829 I person 3026",
+   "2026/2829 I person 3027",
+   "2026/2829 I person 3028",
+   "2026/2829 I person 3029",
+   "2026/2829 I person 3030",
+   "2026/2829 I person 3031",
+   "2026/2829 I person 3032",
+   "2026/2829 I person 3033",
+   "2026/2829 I person 3034",
+   "2026/2829 I person 3035",
+   "2026/2829 I person 3036",
+   "2026/2829 I person 3037"
   ],
   "quality": [],
   "details": [
@@ -5397,6 +6383,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-12-17",
+  "in_force": "2026-12-17",
   "reading": "new listings",
   "status": "not arrived",
   "stalled": false,
@@ -5418,6 +6405,10 @@
     "reason": "not 30 days old",
     "rows": 2
    }
+  ],
+  "missing": [
+   "2026/2843 I entity 64",
+   "2026/2843 I person 315"
   ],
   "quality": [],
   "details": [
@@ -5459,6 +6450,7 @@
   "programme": "BLR",
   "un": false,
   "published": "2026-12-17",
+  "in_force": "2026-12-18",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -5476,6 +6468,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5485,6 +6478,7 @@
   "programme": null,
   "un": false,
   "published": "2026-12-17",
+  "in_force": "2026-12-18",
   "reading": "not in scope",
   "status": "nothing new",
   "stalled": false,
@@ -5502,6 +6496,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5511,6 +6506,7 @@
   "programme": "COD",
   "un": false,
   "published": "2026-12-21",
+  "in_force": "2026-12-22",
   "reading": "cannot tell",
   "status": "cannot tell",
   "stalled": false,
@@ -5528,6 +6524,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  },
@@ -5537,6 +6534,7 @@
   "programme": "TAQA",
   "un": false,
   "published": "2026-12-21",
+  "in_force": "2026-12-22",
   "reading": "nothing new",
   "status": "nothing new",
   "stalled": false,
@@ -5554,6 +6552,7 @@
   "at_least": null,
   "arrivals": [],
   "gaps": [],
+  "missing": [],
   "quality": [],
   "details": []
  }

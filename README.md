@@ -4,12 +4,18 @@
 [![Site published](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/pages.yml)
 [![Site up to date](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/fresh.yml/badge.svg?branch=main)](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/fresh.yml)
 
-When the EU sanctions someone, how long until that listing reaches the consolidated list that banks load, and what
+When the EU sanctions someone, how long until that listing reaches the EU's consolidated list, and what
 arrives different from the legal act?
 
-**Page:** <https://prathviraj080.github.io/eu-sanctions-lag/> · **Dashboard:**
-<https://prathviraj080.github.io/eu-sanctions-lag/dashboard.html> · **Dataset:**
-<https://prathviraj080.github.io/eu-sanctions-lag/dataset/> · **Data as of:** see the foot of the page
+**Site:** <https://prathviraj080.github.io/eu-sanctions-lag/>
+
+| You want to | Go to |
+|---|---|
+| see which acts are not in the list yet | [Acts](https://prathviraj080.github.io/eu-sanctions-lag/acts.html), or [one page to print](https://prathviraj080.github.io/eu-sanctions-lag/register.html) |
+| compare your own list, or look up a record on a past date | [Check your list](https://prathviraj080.github.io/eu-sanctions-lag/check.html) |
+| know what to do while the list is behind | [Articles](https://prathviraj080.github.io/eu-sanctions-lag/articles/) |
+| hear about each new act | [Alerts](https://prathviraj080.github.io/eu-sanctions-lag/feed.html) |
+| see the delays in charts, or take the data | [Charts](https://prathviraj080.github.io/eu-sanctions-lag/dashboard.html), [Data](https://prathviraj080.github.io/eu-sanctions-lag/dataset/) |
 
 > This is research data, not a screening tool. Don't use it to check a person or a company. For compliance, always
 > use the official sources.
@@ -41,16 +47,16 @@ Everything published holds counts, dates, act numbers, row IDs and the EU's reco
 | `arrivals.csv` | act: published, arrived, days and status |
 | `gaps.csv` | awaited listing not in the list 30 days after its act, with the reason |
 | `quality.csv` | record that arrived different from its act, or from the list's own rules |
-| `quality-check.csv` | quality hit drawn and checked by hand against the official act |
+| `quality-check.csv` | quality hit drawn and compared with the official act |
 | `quality-history.csv` | saved list version and quality rule |
 | `details.csv` | act and identifying detail (birth date, alias, number): given in the act, kept in the list |
-| `listings.csv` | EU record ID, with the day it first appeared in a saved version |
+| `listings.csv` | EU record ID, with the day it first appeared in a saved version and the act it arrived for |
 | `columns.csv` | column of every file, with its description |
 
 They are in [`site/dataset/`](site/dataset/), with a [Data Package](site/dataset/datapackage.json) descriptor. Each
 release is also kept in a dated folder, such as `site/dataset/2026-12-14/`, that is never overwritten, so a citation
-can name a version. Cite it with [CITATION.cff](CITATION.cff). The page also offers an Atom feed of new and stalled
-acts: [`site/feed.xml`](site/feed.xml).
+can name a version. Cite it with [CITATION.cff](CITATION.cff). The page also offers an Atom feed of new acts, acts that
+are now in the list and stalled ones: [`site/feed.xml`](site/feed.xml).
 
 The terms used (arrived, awaited, stalled, already listed, the matching steps and the quality rules) are defined in
 [docs/definitions.md](docs/definitions.md). The tables and files are described in [docs/tables.md](docs/tables.md),
@@ -58,7 +64,8 @@ the sources in [docs/data-sources.md](docs/data-sources.md).
 
 ### Check your own list
 
-Compare a list you hold with ours on your own computer; nothing is uploaded. It needs plain Python 3.9 or later.
+The [Check your list](https://prathviraj080.github.io/eu-sanctions-lag/check.html) page compares a file with ours in your browser; nothing is uploaded. The same
+comparison runs from a terminal, with plain Python 3.9 or later.
 
 ```sh
 make compare LIST=yours.csv            # or DAY=2026-12-14 for an earlier version
@@ -122,7 +129,7 @@ listed name is in the files (`sanctions_lag.rebuild`). Until then the page keeps
 | `tests/` | tests on small invented lists, never real records |
 | `data/` | the pipeline's state: per-row results, record first-seen days, the archive manifest (checksums), judged pairs |
 | `reference/` | hand-checked tables: base regulations per programme, and which annexes the list covers |
-| `site/` | the static page, the dataset folder and the feed, served by GitHub Pages |
+| `site/` | the static site (built from `src/sanctions_lag/render.py` and `templates/`), the dataset folder and the feed, served by GitHub Pages |
 | `docs/` | findings, definitions, tables and data sources |
 
 ## Corrections

@@ -1,36 +1,31 @@
-<div class="page-head">
-  <h1>Feed: new acts and stalled ones</h1>
-  <p class="page-sub" id="feed-updated">Loading the feed…</p>
-</div>
+<div class="page-head"><h1>Get alerts</h1>
+<p class="lead">Hear when an EU act adds listings, when they are all in the EU's list, and when some are still missing after 180 days. No account and no email address
+needed.</p></div>
 
 <div class="feed-layout">
-  <section class="Box feed-subscribe" aria-labelledby="h-subscribe">
-    <div class="Box-header"><h2 class="Box-title" id="h-subscribe">Subscribe</h2></div>
-    <div class="Box-body">
-      <p>Get an alert when the EU publishes an act that adds names, and when an act is still not complete
-        180 days later. Paste this address into any feed reader:</p>
-      <div class="feed-url">
-        <input class="form-control input-sm input-block mono" id="feed-url" type="text" readonly
-          value="feed.xml" aria-label="Address of the feed">
-        <button type="button" class="btn btn-sm" id="feed-copy">Copy</button>
-      </div>
-      <p class="mt-2 mb-0"><a href="feed.xml">Open the Atom file</a> · Each entry holds an act number, a
-        programme code and counts, never a name.</p>
-    </div>
-  </section>
+<section aria-labelledby="h-subscribe"><h2 id="h-subscribe">Subscribe</h2>
+<p>This is a feed. Copy its address into one of these:</p>
+<div class="feed-url"><input class="form-control mono" id="feed-url" type="text" readonly value="feed.xml" aria-label="Address of the feed">
+<button type="button" class="btn" data-copy="#feed-url">{{copy}} Copy</button></div>
+<dl class="ways">
+<dt>Slack</dt><dd>Add the RSS app, then type <code>/feed subscribe</code> and the address in a channel.</dd>
+<dt>Teams or email</dt><dd>In Power Automate, use the RSS trigger "When a feed item is published".</dd>
+<dt>A feed reader</dt><dd>Paste the address where you add a feed.</dd>
+</dl>
+<p class="note">The feed is updated twice a day, so it can be some hours behind the Official Journal. Each alert holds an act number, a programme and
+counts, never a name.</p>
+</section>
 
-  <section class="Box feed-entries" aria-labelledby="h-entries">
-    <div class="Box-header d-flex flex-wrap flex-items-center gap-2">
-      <h2 class="Box-title flex-auto" id="h-entries">Announcements <span class="Counter" id="feed-count"></span></h2>
-      <div class="BtnGroup" role="group" aria-label="Which announcements">
-        <button type="button" class="BtnGroup-item btn btn-sm selected" data-kind="all" aria-pressed="true">All</button>
-        <button type="button" class="BtnGroup-item btn btn-sm" data-kind="new" aria-pressed="false">New acts</button>
-        <button type="button" class="BtnGroup-item btn btn-sm" data-kind="stalled" aria-pressed="false">Stalled</button>
-      </div>
-    </div>
-    <ol class="feed-list" id="feed-list" aria-live="polite">
-      <li class="Box-row color-fg-muted">Loading…</li>
-    </ol>
-    <noscript><div class="Box-row">This list needs JavaScript. <a href="feed.xml">Read the feed file</a> instead.</div></noscript>
-  </section>
+<section class="Box" aria-labelledby="h-entries">
+<div class="Box-header feed-head"><h2 class="Box-title" id="h-entries">Latest alerts</h2>
+<div class="BtnGroup" role="group" aria-label="Which alerts">
+<button type="button" class="BtnGroup-item btn btn-sm selected" data-feed="all" aria-pressed="true">All</button>
+<button type="button" class="BtnGroup-item btn btn-sm" data-feed="new" aria-pressed="false">New acts</button>
+<button type="button" class="BtnGroup-item btn btn-sm" data-feed="complete" aria-pressed="false">In the list</button>
+<button type="button" class="BtnGroup-item btn btn-sm" data-feed="stalled" aria-pressed="false">180 days</button>
+</div></div>
+<ol class="rows" id="feed-list" aria-live="polite"><li class="Box-row">Loading…</li></ol>
+<div class="Box-footer"><button type="button" class="btn btn-sm" id="feed-more" hidden>Show all</button> <span id="feed-updated"></span></div>
+<noscript><div class="Box-row">This list needs JavaScript. <a href="feed.xml">Read the feed file</a> instead.</div></noscript>
+</section>
 </div>

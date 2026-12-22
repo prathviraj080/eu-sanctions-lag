@@ -34,7 +34,8 @@ def test_only_whole_names_count():
 
 
 def test_a_rebuild_may_change_its_own_files_only():
-    for good in ("data/rows.csv", "site/acts/2026-1.html", "site/dataset/2026-12-22/gaps.csv"):
+    for good in ("data/rows.csv", "site/acts/2026-1.html", "site/dataset/2026-12-22/gaps.csv",
+                 "site/articles/1569-listings-65-days.html"):  # fmt: skip
         assert rebuild.MAY_CHANGE.fullmatch(good)
     for bad in ("data/raw/x.gz", "src/sanctions_lag/acts.py", "site/x.js", "data/names.csv"):
         assert not rebuild.MAY_CHANGE.fullmatch(bad)

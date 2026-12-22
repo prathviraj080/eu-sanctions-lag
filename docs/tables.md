@@ -254,7 +254,7 @@ other people's computers. Decision 45. The columns of every CSV file are describ
 | File | Holds |
 |---|---|
 | `site/dataset/{arrivals,gaps,quality,quality-check,quality-history,details}.csv` | the files of `data/`, unchanged |
-| `site/dataset/listings.csv` | `eu_id`, `first_seen` (empty if in the first saved version), `gone` (empty if still listed), `as_of` |
+| `site/dataset/listings.csv` | `eu_id`, `first_seen` (the day the first version with it was made; empty if in the first saved version), `gone` (empty if still listed), `act` and `published` (the act whose new listing arrived as this record; empty if none we follow), `as_of` |
 | `site/dataset/columns.csv`, `datapackage.json`, `index.html` | descriptions, checksums, the file list |
 | `site/dataset/YYYY-MM-DD/` | the same without `index.html`, kept for the first run of a month |
 | `site/feed.xml`, `CITATION.cff` | the Atom feed, and how to cite |

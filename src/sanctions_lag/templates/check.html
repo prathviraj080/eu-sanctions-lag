@@ -1,0 +1,46 @@
+<div class="page-head"><h1>Check your list</h1>
+<p class="lead">See which EU records your file lacks, or whether a record was in the EU's list on a past date. It can't show sanctions that aren't in the EU's list
+yet: <a href="acts.html">those acts are here</a>. Your file stays on your
+computer: nothing is uploaded.</p></div>
+
+<section class="Box tool" aria-labelledby="compare">
+<div class="Box-header"><h2 class="Box-title" id="compare">Compare your file with the EU's list</h2></div>
+<div class="Box-body">
+<p>Choose any CSV, XML, JSON or text file that holds the EU's reference numbers, such as <code>EU.123.45</code>. Only those numbers are
+read, and a date column named <code>added</code>, <code>date_added</code>, <code>loaded</code> or <code>first_seen</code> if a CSV has one. A supplier's own
+IDs don't work: ask for the EU's number as an extra column.</p>
+<div class="drop" id="drop">
+<label class="btn btn-primary" for="file">{{upload}} Choose a file</label>
+<input class="sr-only" type="file" id="file" accept=".csv,.xml,.json,.txt,.tsv">
+<span>or drop it here</span>
+<button type="button" class="btn-link" id="example">Try an example instead</button>
+</div>
+<p class="day-field"><label for="compare-day">Compare with the EU's list on</label>
+<input class="form-control input-sm" type="date" id="compare-day"></p>
+<div id="result" aria-live="polite"></div>
+<noscript><p class="missing">This tool needs JavaScript. The repository has the same comparison for Python: <code>make compare LIST=yours.csv</code>.</p></noscript>
+</div>
+</section>
+
+<section class="Box tool" id="lookup" aria-labelledby="h-lookup">
+<div class="Box-header"><h2 class="Box-title" id="h-lookup">Look up a record on a past date</h2></div>
+<div class="Box-body">
+<form id="lookup-form" class="lookup" novalidate>
+<label>EU reference number<input class="form-control" type="text" id="lookup-id" placeholder="EU.123.45" autocomplete="off" required></label>
+<label>Date<input class="form-control" type="date" id="lookup-day" required></label>
+<button type="submit" class="btn btn-primary">Look up</button>
+</form>
+<div id="lookup-result" aria-live="polite"></div>
+</div>
+</section>
+
+<section aria-labelledby="limits"><h2 id="limits">What to know before you rely on it</h2>
+<ul>
+<li><strong>It compares record numbers, not names.</strong> It can't tell you whether a person or company is sanctioned.</li>
+<li><strong>It compares with the EU's list, which can be behind the law.</strong> A complete file can still miss new sanctions. See
+<a href="acts.html">which acts are not in the list yet</a>.</li>
+<li><strong>The EU sometimes replaces a record under a new number.</strong> A record that "left the list" may have come back as another one.</li>
+<li><strong>Dates start on 1 April 2026.</strong> For a record that was there already, we only know that it is older. Later dates are the day a list
+version was made.</li>
+<li><strong>It knows days, not hours.</strong> On the day a version came out, a payment in the morning may have been before it.</li>
+</ul></section>

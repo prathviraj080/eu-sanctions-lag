@@ -15,6 +15,7 @@ CSS without scripts, so the numbers are in the page itself and nothing loads aft
 import argparse
 import csv
 import json
+import re
 import sys
 from collections import Counter, defaultdict
 from datetime import date
@@ -46,15 +47,17 @@ COUNTS = ("acts", "complete", "part_arrived", "not_arrived", "complete_within_30
           "nothing_new", "cannot_tell")  # fmt: skip
 ACT = {
     "act": "act", "celex": "celex", "programme": ("programme", None), "un": bool,
-    "published": "date", "reading": "reading", "status": "status", "stalled": bool, "age": int,
+    "published": "date", "in_force": ("date", None),
+    "reading": "reading", "status": "status", "stalled": bool, "age": int,
     "new_listings": int, "already_listed": int, "awaited": int, "arrived": int,
     "possibly_listed": int, "listed_elsewhere": int, "in_list_before": int,
     "first_arrived": ("date", None), "last_arrived": ("date", None), "days": (int, None),
     "at_least": (int, None),
     "arrivals": [{"day": "date", "arrived": int}],
-    "gaps": [{"reason": "reason", "rows": int}],
+    "gaps": [{"reason": "reason", "rows": int}], "missing": ["row_id"],
     "quality": [{"rule": "rule", "eu_id": "eu_id", "row_id": ("row_id", None),
-                 "checked": "checked", "standing": bool}],
+                 "checked": "checked", "standing": bool, "list_date": ("date", None),
+                 "act_date": ("date", None)}],
     "details": [{"detail": "detail", "listings": int, "published": int, "arrived_listings": int,
                  "arrived": int, "lost": int, "gained": int, "differs": (int, None)}],
 }  # fmt: skip
@@ -96,6 +99,29 @@ def number(value: str) -> int | None:
     return int(value) if value != "" else None
 
 
+def two_dates(hit: dict) -> tuple[str | None, str | None]:
+    """The date in the list and the one in the act, for a hit that is about a date."""
+    a_day = r"(\d{4}-\d\d-\d\d)"
+    if hit["rule"] == "listing date":
+        found = [
+            re.search(
+                rf"designation date {a_day}; the row's date of listing {a_day}", hit["evidence"]
+            )
+        ]
+        pairs = [m.groups() for m in found if m]
+    elif hit["rule"] == "act date":
+        ours, _, theirs = hit["evidence"].partition("Official Journal:")
+        pairs = [
+            (a.group(1), b.group(1))
+            for word in ("published", "in force")
+            if (a := re.search(rf"{word} {a_day}", ours))
+            and (b := re.search(rf"{word} {a_day}", theirs))
+        ]
+    else:
+        pairs = []
+    return next(((a, b) for a, b in pairs if a != b), (None, None))
+
+
 def headline(acts: list[dict], as_of: date, un: bool) -> dict[str, int]:
     table = [
         a | {"published": date.fromisoformat(a["published"])} for a in acts if a["un"] == un
@@ -108,7 +134,12 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
     """The three JSON files. Fails loudly if the CSV files and the database disagree."""
     rows = read(data / "arrivals.csv")
     as_of = date.fromisoformat(rows[0]["as_of"])
-    gaps = Counter((g["act"], g["reason"]) for g in read(data / "gaps.csv"))
+    gap_rows = read(data / "gaps.csv")
+    gaps = Counter((g["act"], g["reason"]) for g in gap_rows)
+    absent = defaultdict(list)  # the annex rows that aren't in the list
+    for g in gap_rows:
+        if g["reason"] != "late":
+            absent[g["act"]].append(g["row_id"])
     hits = read(data / "quality.csv")
     still = quality.standing_now(con)
     # a drawn duplicate that the act itself names twice: the list follows the act
@@ -121,6 +152,7 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
         if h["checked"] == "real" and quality.key(h) in repeats:
             h["checked"] = "act repeats"
         h["standing"] = quality.key(h) in still
+        h["list_date"], h["act_date"] = two_dates(h)
     details = defaultdict(list)
     for d in read(data / "details.csv"):
         details[d["act"]].append({
@@ -129,6 +161,7 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
             "differs": number(d["differs"]),
         })  # fmt: skip
     per_day = defaultdict(Counter)
+    in_force = dict(con.execute("SELECT act, in_force FROM act").fetchall())
     for act, day, n in con.execute("""
             SELECT r.act, a.day, count(*) FROM arrival a JOIN annex_row r USING (row_id)
             WHERE a.result = 'arrived' GROUP BY ALL""").fetchall():  # fmt: skip
@@ -146,14 +179,17 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
             raise ValueError(f"{a['act']}: the database and arrivals.csv disagree")
         acts.append({
             "act": a["act"], "celex": a["celex"], "programme": a["programme"] or None,
-            "un": a["un"] == "true", "published": a["published"], "reading": a["reading"],
+            "un": a["un"] == "true", "published": a["published"],
+            "in_force": in_force[a["act"]].isoformat() if in_force.get(a["act"]) else None,
+            "reading": a["reading"],
             "status": a["status"], "stalled": a["stalled"] == "true", **ints,
             "first_arrived": a["first_arrived"] or None, "last_arrived": a["last_arrived"] or None,
             "days": number(a["days"]), "at_least": number(a["at_least"]), "arrivals": arrivals,
             "gaps": [{"reason": r, "rows": gaps[a["act"], r]} for r in arrival.REASONS
                      if gaps[a["act"], r]],
+            "missing": absent[a["act"]],
             "quality": [{"rule": h["rule"], "eu_id": h["eu_id"], "row_id": h["row_id"] or None,
-                         "checked": h["checked"], "standing": h["standing"]}
+                         **{k: h[k] for k in ("checked", "standing", "list_date", "act_date")}}
                         for h in hits if h["act"] == a["act"]],
             "details": details[a["act"]],
         })  # fmt: skip

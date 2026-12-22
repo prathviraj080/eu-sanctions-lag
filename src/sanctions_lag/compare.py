@@ -27,7 +27,7 @@ from pathlib import Path
 
 ID = re.compile(r"\bEU\.\d+(?:\.\d+)?\b", re.IGNORECASE)
 DATE_COLUMNS = ("added", "date_added", "loaded", "first_seen")
-BUCKETS = ((0, "same day or 1 day"), (7, "2 to 7 days"), (30, "8 to 30 days"))
+BUCKETS = ((1, "same day or 1 day"), (7, "2 to 7 days"), (30, "8 to 30 days"))
 
 
 def day_of(text: str) -> date | None:

@@ -1,11 +1,12 @@
 # Vendored libraries
 
-The dashboard (`dashboard.html`) loads these copies, so a visitor's browser makes no request to another site.
+Every page loads Primer CSS from here, and the charts (`dashboard.html`) load ECharts, so a visitor's browser makes no request to another site.
 
 | File | Library | Version | Licence | Source |
 |---|---|---|---|---|
 | `primer-21.5.1.css` | Primer CSS, GitHub's design system | 21.5.1 | MIT (`primer-LICENSE.txt`) | <https://cdn.jsdelivr.net/npm/@primer/css@21.5.1/dist/primer.css> |
 | `echarts-6.1.0.min.js` | Apache ECharts | 6.1.0 | Apache-2.0 (`echarts-LICENSE.txt`, `echarts-NOTICE.txt`) | <https://cdn.jsdelivr.net/npm/echarts@6.1.0/dist/echarts.min.js> |
+| `../../src/sanctions_lag/icons.py` | Octicons, GitHub's icons (only the ones used, inside the pages) | 19 | MIT (`octicons-LICENSE.txt`) | <https://www.npmjs.com/package/@primer/octicons> |
 
 SHA-256, to check a copy against its source:
 

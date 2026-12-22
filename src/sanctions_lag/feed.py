@@ -3,9 +3,11 @@
     python -m sanctions_lag.feed           # write site/feed.xml from data/arrivals.csv
     python -m sanctions_lag.feed check     # is it current?
 
-One entry for every act that adds new listings, dated by its day in the Official Journal, and one
-for every stalled act (not complete 180 days after publication), dated by the 180th day. An entry
-holds an act number, a programme code and counts, never a name or an act title. Its text doesn't
+One entry for every act that adds new listings or whose annex we could not read, dated by its day
+in the Official Journal; one for every act that is in the list in full, dated by the day its last
+listing arrived; and one for every stalled act (not complete 180 days after publication), dated by
+the 180th day. An entry
+holds an act number, a programme and counts, never a name or an act title. Its text doesn't
 change from day to day; the link leads to the act's page for what has arrived. Links are relative
 to the feed until `SITE_URL` is set."""
 
@@ -18,7 +20,7 @@ from html import escape
 from pathlib import Path
 
 from sanctions_lag.archive import DATA
-from sanctions_lag.render import CREDIT, slug
+from sanctions_lag.render import CREDIT, PROGRAMMES, count, slug
 
 FEED = Path(__file__).resolve().parents[2] / "site" / "feed.xml"
 STALLED_DAYS = 180
@@ -31,17 +33,48 @@ def entries(acts: list[dict]) -> list[dict]:
     for a in acts:
         published = date.fromisoformat(a["published"])
         page = f"acts/{slug(a['act'])}.html"
+        adds = count(int(a["new_listings"]), "listing")
+        known = int(a["already_listed"])
+        if known:
+            adds += f", {known} already listed"
+        where = PROGRAMMES.get(a["programme"], a["programme"])
         if a["reading"] == "new listings":
             found.append(
                 {
                     "id": f"{TAG}:new:{slug(a['act'])}",
                     "day": published,
                     "page": page,
-                    "title": f"New act {a['act']}: {a['new_listings']} listings ({a['programme']})",
+                    "title": f"New act {a['act']}: {adds} ({where})",
                     "text": (
-                        f"Act {a['act']} was published on {published} and adds {a['new_listings']} "
-                        "listings to annexes that feed the consolidated list. The act's page shows "
+                        f"Act {a['act']} was published on {published} and adds {adds} "
+                        "to annexes that feed the consolidated list. The act's page shows "
                         "how many have arrived."
+                    ),
+                }
+            )
+        if a["reading"] == "cannot tell":
+            found.append(
+                {
+                    "id": f"{TAG}:unread:{slug(a['act'])}",
+                    "day": published,
+                    "page": page,
+                    "title": f"Act {a['act']} was not assessed: read the official text",
+                    "text": (
+                        f"Act {a['act']} was published on {published}. We couldn't read its annex "
+                        "with certainty, so it may add listings that we don't count."
+                    ),
+                }
+            )
+        if a["status"] == "complete":
+            found.append(
+                {
+                    "id": f"{TAG}:complete:{slug(a['act'])}",
+                    "day": date.fromisoformat(a["last_arrived"]),
+                    "page": page,
+                    "title": f"Act {a['act']} is now in the list in full",
+                    "text": (
+                        f"The EU's list now has every new listing of act {a['act']} "
+                        f"({a['awaited']}), {count(int(a['days']), 'day')} after publication."
                     ),
                 }
             )
@@ -51,7 +84,8 @@ def entries(acts: list[dict]) -> list[dict]:
                     "id": f"{TAG}:stalled:{slug(a['act'])}",
                     "day": published + timedelta(days=STALLED_DAYS),
                     "page": page,
-                    "title": f"Stalled: act {a['act']} was not complete after {STALLED_DAYS} days",
+                    "title": f"Act {a['act']} was not in the list in full after "
+                    f"{STALLED_DAYS} days",
                     "text": (
                         f"Act {a['act']}, published on {published}, had listings that had not "
                         f"arrived {STALLED_DAYS} days later. This says nothing about the cause."

@@ -8,10 +8,11 @@ import xml.etree.ElementTree as ET
 from datetime import date
 from pathlib import Path
 
+import duckdb
 import pytest
 from test_page import list_names
 
-from sanctions_lag import compare, dataset, feed
+from sanctions_lag import compare, dataset, feed, rebuild
 
 ROOT = Path(__file__).resolve().parents[1]
 ATOM = "{http://www.w3.org/2005/Atom}"
@@ -106,10 +107,12 @@ def test_a_stale_dataset_is_found(tmp_path):
 
 
 def acts() -> list[dict]:
-    def act(number, published, reading="new listings", stalled="false"):
+    def act(number, published, reading="new listings", stalled="false", **more):
         return {
             "act": number, "published": published, "reading": reading, "stalled": stalled,
-            "programme": "UKR", "new_listings": "4", "as_of": "2026-12-14",
+            "programme": "UKR", "new_listings": "4", "already_listed": "0",
+            "as_of": "2026-12-14",
+            "status": "not arrived", **more,
         }  # fmt: skip
 
     return [
@@ -134,6 +137,20 @@ def test_the_feed_has_a_new_entry_per_act_with_listings_and_one_per_stalled_act(
     assert root.find(f"{ATOM}updated").text == "2026-12-14T00:00:00Z"
 
 
+def test_the_feed_says_when_an_act_is_in_the_list_and_when_it_could_not_be_read():
+    done = acts()[2] | {
+        "status": "complete",
+        "awaited": "1",
+        "days": "9",
+        "last_arrived": "2026-12-10",
+    }
+    unread = acts()[2] | {"act": "2026/4", "reading": "cannot tell", "status": "cannot tell"}
+    found = {e["id"].split(":", 2)[2]: e for e in feed.entries([done, unread])}
+    assert set(found) == {"new:2026-3", "complete:2026-3", "unread:2026-4"}
+    assert found["complete:2026-3"]["day"] == date(2026, 12, 10)
+    assert "act 2026/3" in found["complete:2026-3"]["text"]
+
+
 def test_the_feed_does_not_change_when_only_the_day_of_the_data_moves():
     first = [e["text"] for e in feed.entries(acts())]
     moved = [a | {"as_of": "2027-01-01"} for a in acts()]
@@ -144,6 +161,39 @@ IDS = (
     "eu_id,first_seen,gone,as_of\nEU.1,,,2026-12-14\nEU.2.3,2026-05-01,,2026-12-14\n"
     "EU.4.5,2026-06-01,2026-07-01,2026-12-14\nEU.6.7,2026-12-01,,2026-12-14\n"
 )
+
+
+def test_a_record_counts_from_the_day_its_list_version_was_made_not_from_the_day_we_saved_it():
+    con = duckdb.connect()
+    con.execute("""
+        CREATE TABLE list_version AS SELECT * FROM (VALUES
+            ('a', '2025-12-30T10:00:00+01:00'), ('b', '2026-01-16T17:00:00+01:00'))
+            t(version, generated_at);
+        CREATE TABLE list_day AS SELECT * FROM (VALUES
+            ('a', DATE '2026-01-01'), ('a', DATE '2026-01-10'), ('b', DATE '2026-01-22'))
+            t(version, day);
+        CREATE TABLE record_history AS SELECT * FROM (VALUES
+            ('EU.1.1', DATE '2026-01-01', NULL), ('EU.1.2', DATE '2026-01-01', DATE '2026-01-22'),
+            ('EU.1.3', DATE '2026-01-22', NULL)) t(eu_id, first_seen, gone);
+        CREATE TABLE arrival AS SELECT 'r' AS row_id, 'arrived' AS result, 'EU.1.3' AS eu_id;
+        CREATE TABLE annex_row AS SELECT 'r' AS row_id, '2026/1' AS act;
+        CREATE TABLE act AS SELECT '2026/1' AS act, DATE '2026-01-05' AS published;
+    """)
+    assert dataset.listings(con, "2026-01-22").splitlines()[1:] == [
+        "EU.1.1,,,,,2026-01-22",
+        "EU.1.2,,2026-01-16,,,2026-01-22",
+        "EU.1.3,2026-01-16,,2026/1,2026-01-05,2026-01-22",
+    ]
+
+
+def test_every_day_in_the_published_listings_is_the_day_of_a_list_version():
+    listings = ROOT / "site" / "dataset" / "listings.csv"
+    versions = ROOT / "site" / "data" / "versions.json"
+    if not (listings.exists() and versions.exists()):
+        pytest.skip("not built here")
+    days = {v["day"] for v in json.loads(versions.read_text())}
+    rows = list(csv.DictReader(listings.read_text().splitlines()))
+    assert {r[k] for r in rows for k in ("first_seen", "gone")} - {""} <= days
 
 
 def test_a_missing_record_is_found_and_only_ids_are_reported():
@@ -186,6 +236,9 @@ def test_the_published_files_hold_no_list_name():
     names = list_names()
     paths = [site / "feed.xml", ROOT / "CITATION.cff", *(site / "dataset").glob("*.*")]
     for path in paths:
+        if path.suffix == ".html":  # prose: a short name can stand inside a longer word
+            assert not rebuild.names_in(path.read_text(), names), path.name
+            continue
         text = path.read_text().casefold()
         assert not [n for n in names if n in text], path.name
 

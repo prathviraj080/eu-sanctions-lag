@@ -443,8 +443,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "one row per record ID in any saved list version, with the day we first saw it",
-   "bytes": 217034,
-   "hash": "sha256:f358f5d4902a4072aa40a4857cb586a3c1f92ca866a364e3a293cac8eb7a005e",
+   "bytes": 273935,
+   "hash": "sha256:f672cfe6187e997f91321c02d4608cfebc22f8607db066fb03ee3e7e1e9ce5a0",
    "rows": 8127,
    "schema": {
     "fields": [
@@ -456,12 +456,22 @@
      {
       "name": "first_seen",
       "type": "date",
-      "description": "the first saved day with this record; empty if it was in the first saved version, so older"
+      "description": "the day of the first list version with this record; empty if it was in the first saved version, so older"
      },
      {
       "name": "gone",
       "type": "date",
-      "description": "the first saved day on which it was no longer in the list; empty if still listed"
+      "description": "the day of the first list version without it; empty if still listed"
+     },
+     {
+      "name": "act",
+      "type": "string",
+      "description": "the act whose new listing arrived as this record; empty if it arrived for no act we follow"
+     },
+     {
+      "name": "published",
+      "type": "date",
+      "description": "the day of that act in the Official Journal"
      },
      {
       "name": "as_of",

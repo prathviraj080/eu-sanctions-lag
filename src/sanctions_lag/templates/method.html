@@ -1,0 +1,63 @@
+<div class="page-head"><h1>Method</h1>
+<p class="lead">For every new listing in an EU act, we look for the first version of the EU's list that has it. The days between are the delay.</p></div>
+<div class="with-side with-side--left">
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>
+<li><a href="#steps">How it works</a></li><li><a href="#sure">How sure we are</a></li><li><a href="#not">What it doesn't show</a></li>
+<li><a href="#words">What the words mean</a></li><li><a href="#questions">Questions</a></li><li><a href="#check">Check it yourself</a></li></ul></nav>
+<div class="prose">
+<section aria-labelledby="steps"><h2 id="steps">How it works</h2>
+<ol class="steps">
+<li><strong>Find the acts.</strong> We take every EU sanctions act since 1 April 2026 from EUR-Lex and read the rows of its annexes. Only rows that add a listing
+to an annex that freezes funds count. Trade bans, goods and ships don't, because they don't feed this list.</li>
+<li><strong>Save the list.</strong> We keep every version of the Commission's consolidated list: {{versions}} versions by {{as_of}}.</li>
+<li><strong>Match them.</strong> A listing is in the list from the first version with a record that belongs to the same programme, matches its
+name or long numbers, and cites the act or its parallel decision, or else carries its date. One record answers one row.</li>
+<li><strong>Count the days.</strong> From the day of the Official Journal to the day that version was made. An act is in the list "in full" on the day its last
+listing arrives.</li>
+<li><strong>Compare the content.</strong> Five rules look for records that differ from the act, such as another date or a company filed as a person.</li>
+</ol></section>
+<section aria-labelledby="sure"><h2 id="sure">How sure we are</h2>
+<div class="scroll"><table class="prose-table"><thead><tr><th scope="col">Part</th><th scope="col">How it was checked</th><th scope="col">What remains uncertain</th></tr></thead><tbody>
+<tr><th scope="row">Number of listings</th><td>Our count of rows equals the number in the act's own recitals wherever our script can read one.</td><td>A few acts can't be read with certainty. They are
+marked "Can't tell" and never counted.</td></tr>
+<tr><th scope="row">Matching</th><td>Two AI judges reviewed 100 pairs and agreed on 97. All judged arrivals were right. No person checked these pairs.</td><td>A spelling
+that shares no rarer word, number or birth date with its row would be missed.</td></tr>
+<tr><th scope="row">The October gap</th><td>20 random rows were checked one by one against the official file.</td><td>Closed since: all 1,569 arrived.</td></tr>
+<tr><th scope="row">Older list versions</th><td>19 versions from before 12 December 2026 come from OpenSanctions' archive of the Commission's file. 8 are identical to independent copies.</td>
+<td>The other 11 rest on that archive alone.</td></tr>
+<tr><th scope="row">Differences</th><td>A sample of each kind was compared with the official act.</td><td>We can't see why they differ, or which text is right.</td></tr>
+</tbody></table></div></section>
+<section aria-labelledby="not"><h2 id="not">What it doesn't show</h2><ul>
+<li><strong>Why a listing is late.</strong> We don't know, and we don't call it an error of the EU.</li>
+<li><strong>What banks have.</strong> Many get names from a supplier that reads the acts directly.</li>
+<li><strong>Whether someone is sanctioned.</strong> The site never shows names. Use the official sources for that.</li>
+<li><strong>The future.</strong> The numbers describe acts since April 2026. They aren't a forecast.</li>
+</ul></section>
+<section aria-labelledby="words"><h2 id="words">What the words mean</h2>
+<dl class="terms">
+<dt>Act</dt><dd>An EU regulation that changes a sanctions annex. It is the law.</dd>
+<dt>The list</dt><dd>The Commission's consolidated list of financial sanctions, one file that many banks load. It is a convenience, not the law.</dd>
+<dt>New listing</dt><dd>A person or entity that an act adds and that wasn't already listed under the same regulation. The data files call these "awaited".</dd>
+<dt>In the list</dt><dd>Every new listing of the act has arrived. The data files say "complete".</dd>
+<dt>Partly in the list</dt><dd>At least one has arrived, but not all.</dd>
+<dt>Not in the list</dt><dd>None can be found in any saved version.</dd>
+<dt>180+ days</dt><dd>Not in the list in full 180 days after publication. The data files say "stalled".</dd>
+<dt>Nothing to wait for</dt><dd>The act changes or removes entries, adds only names that were listed already, or touches annexes that don't feed the list.</dd>
+<dt>UN</dt><dd>The act repeats a UN listing. These are counted apart, because the UN listed the names first.</dd>
+<dt>Programme</dt><dd>The group of sanctions an act belongs to, such as Ukraine or Iran.</dd>
+</dl>
+<p>The <a href="https://github.com/prathviraj080/eu-sanctions-lag/blob/main/docs/definitions.md">full definitions</a> are in the repository.</p></section>
+<section aria-labelledby="questions"><h2 id="questions">Questions</h2>
+<details><summary>Why 30 and 180 days?</summary><p>They are our choice. 30 days leaves out acts that are too young to judge. 180 days marks the oldest. No rule sets them, so every act is shown with its own days.</p></details>
+<details><summary>Isn't the delay well known?</summary><p>That there is one, yes: the Commission warns about it. We found nobody who publishes how long it is for each act.</p></details>
+<details><summary>Can a listing be missing here and still be blocked?</summary><p>Yes. The same company can be in the list under another programme. The act's page says so when we see it.</p></details>
+<details><summary>How often is this updated?</summary><p>Twice a day. If a check fails or a source can't be reached, nothing is published and the next run tries again.</p></details>
+<details><summary>Who made this?</summary><p>An open-source project on GitHub. It isn't a service of the EU. The code and analysis were made with the help of AI.</p></details>
+</section>
+<section aria-labelledby="check"><h2 id="check">Check it yourself</h2><ul>
+<li>Open an act, follow the link to its official text and count the rows of the annex.</li>
+<li>Look up a record ID from an act's page in the Commission's file.</li>
+<li>Download the <a href="dataset/index.html">data</a>, or rebuild everything with the <a href="https://github.com/prathviraj080/eu-sanctions-lag">code</a>.</li>
+<li>The <a href="https://github.com/prathviraj080/eu-sanctions-lag/blob/main/docs/findings.md">findings</a> give the evidence for each point, and the ideas that turned out wrong.</li>
+</ul></section>
+</div></div>

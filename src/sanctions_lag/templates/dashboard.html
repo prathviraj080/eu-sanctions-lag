@@ -1,12 +1,7 @@
-<div class="page-head">
-  <h1>How late do new EU sanctions reach the consolidated list?</h1>
-  <p class="page-sub" id="freshness">Loading the data…</p>
-</div>
-
-<div class="notice mb-3" role="note">
-  <strong>Research data, not a screening tool.</strong> It shows counts, act numbers and record IDs, never names.
-  Don't use it to check a person or a company: for compliance, always use the official sources.
-</div>
+<div class="page-head"><h1>Charts</h1>
+<p class="lead">How long the EU's list takes, what is still missing, and what arrives different. Filter by programme or period, and share the address
+of what you see.</p>
+<p class="note" id="freshness">Loading the data…</p></div>
 
 <form class="filters Box color-bg-default p-2 mb-3" id="filters" aria-label="Filters" onsubmit="return false">
   <div class="d-flex flex-wrap flex-items-center gap-3">
@@ -26,49 +21,17 @@
   </div>
 </form>
 
-<section aria-label="Key figures" class="kpis mb-3" id="kpis"></section>
+<section aria-label="Key figures" class="kpis" id="kpis"></section>
 
+<div id="groups">
+
+<section class="chart-group" id="time" aria-labelledby="g-time">
+<h2 id="g-time">How long does it take?</h2>
+<p>Measured from the act in the Official Journal to the list version that has all its listings.</p>
 <div class="dash-grid">
-  <section class="Box span-7" aria-labelledby="h-aging">
+<section class="Box span-6" aria-labelledby="h-km">
     <div class="Box-header">
-      <h2 class="Box-title" id="h-aging">Acts still waiting, by days since publication</h2>
-      <p class="takeaway" id="t-aging"></p>
-    </div>
-    <div class="Box-body">
-      <ul class="legend" id="l-aging"></ul>
-      <div class="chart" id="c-aging" role="img"></div>
-    </div>
-    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-aging"></div></details>
-  </section>
-
-  <section class="Box span-5" aria-labelledby="h-outcome">
-    <div class="Box-header">
-      <h2 class="Box-title" id="h-outcome">What happened to each awaited listing</h2>
-      <p class="takeaway" id="t-outcome"></p>
-    </div>
-    <div class="Box-body">
-      <div id="c-outcome"></div>
-    </div>
-    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-outcome"></div></details>
-  </section>
-
-  <section class="Box span-12" aria-labelledby="h-timeline">
-    <div class="Box-header">
-      <h2 class="Box-title" id="h-timeline">Timeline: from publication in the Official Journal to the list</h2>
-      <p class="takeaway" id="t-timeline"></p>
-    </div>
-    <div class="Box-body">
-      <ul class="legend" id="l-timeline"></ul>
-      <div class="chart" id="c-timeline" role="img"></div>
-      <p class="note">Each row is one act. Thin grey lines are the days a new version of the list came out: listings
-        can only arrive on those days. Click an act to open its page.</p>
-    </div>
-    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-timeline"></div></details>
-  </section>
-
-  <section class="Box span-6" aria-labelledby="h-km">
-    <div class="Box-header">
-      <h2 class="Box-title" id="h-km">How long until an act arrives in full</h2>
+      <h3 class="Box-title" id="h-km">How long until an act arrives in full</h3>
       <p class="takeaway" id="t-km"></p>
     </div>
     <div class="Box-body">
@@ -80,21 +43,9 @@
     <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-km"></div></details>
   </section>
 
-  <section class="Box span-6" aria-labelledby="h-backlog">
+<section class="Box span-6" aria-labelledby="h-programme">
     <div class="Box-header">
-      <h2 class="Box-title" id="h-backlog">Listings published and still waiting, over time</h2>
-      <p class="takeaway" id="t-backlog"></p>
-    </div>
-    <div class="Box-body">
-      <ul class="legend" id="l-backlog"></ul>
-      <div class="chart" id="c-backlog" role="img"></div>
-    </div>
-    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-backlog"></div></details>
-  </section>
-
-  <section class="Box span-6" aria-labelledby="h-programme">
-    <div class="Box-header">
-      <h2 class="Box-title" id="h-programme">Share arrived, by sanctions programme</h2>
+      <h3 class="Box-title" id="h-programme">Share arrived, by sanctions programme</h3>
       <p class="takeaway" id="t-programme"></p>
     </div>
     <div class="Box-body">
@@ -105,22 +56,72 @@
     <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-programme"></div></details>
   </section>
 
-  <section class="Box span-6" aria-labelledby="h-quality">
+<section class="Box span-12" aria-labelledby="h-timeline">
     <div class="Box-header">
-      <h2 class="Box-title" id="h-quality">What arrives different from the act</h2>
-      <p class="takeaway" id="t-quality"></p>
+      <h3 class="Box-title" id="h-timeline">Timeline: from publication in the Official Journal to the list</h3>
+      <p class="takeaway" id="t-timeline"></p>
     </div>
     <div class="Box-body">
-      <ul class="legend" id="l-quality"></ul>
-      <div class="chart" id="c-quality" role="img"></div>
-      <dl class="rules" id="d-quality"></dl>
+      <ul class="legend" id="l-timeline"></ul>
+      <div class="chart" id="c-timeline" role="img"></div>
+      <p class="note">Each row is one act. Thin grey lines are the days a new version of the list came out: listings
+        can only arrive on those days. Click an act to open its page.</p>
     </div>
-    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-quality"></div></details>
+    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-timeline"></div></details>
+  </section>
+</div>
+</section>
+
+<section class="chart-group" id="missing" aria-labelledby="g-missing">
+<h2 id="g-missing">What is still missing?</h2>
+<p>Listings that are law but can't be found in the newest version of the list.</p>
+<div class="dash-grid">
+<section class="Box span-6" aria-labelledby="h-outcome">
+    <div class="Box-header">
+      <h3 class="Box-title" id="h-outcome">What happened to each new listing</h3>
+      <p class="takeaway" id="t-outcome"></p>
+    </div>
+    <div class="Box-body">
+      <div id="c-outcome"></div>
+    </div>
+    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-outcome"></div></details>
   </section>
 
-  <section class="Box span-12" aria-labelledby="h-versions">
+<section class="Box span-6" aria-labelledby="h-backlog">
     <div class="Box-header">
-      <h2 class="Box-title" id="h-versions">When the list moves: each saved version</h2>
+      <h3 class="Box-title" id="h-backlog">Listings published and still waiting, over time</h3>
+      <p class="takeaway" id="t-backlog"></p>
+    </div>
+    <div class="Box-body">
+      <ul class="legend" id="l-backlog"></ul>
+      <div class="chart" id="c-backlog" role="img"></div>
+    </div>
+    <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-backlog"></div></details>
+  </section>
+</div>
+</section>
+
+<section class="chart-group" id="quality" aria-labelledby="g-quality">
+<h2 id="g-quality">What arrives different?</h2>
+<p>Records that don't say the same as the act they come from. The cause is unknown. These tables don't follow the filters.</p>
+{{rules}}
+<p class="note"><a href="articles/what-changes-on-the-way.html">What this means for screening</a> · <a href="dataset/quality.csv">Every record as CSV</a></p>
+</section>
+
+<section class="chart-group" id="match" aria-labelledby="g-match">
+<h2 id="g-match">Which new listings are hard to match?</h2>
+<p>The 12 newest acts with new listings. A person without a birth date, or a company without a number, can only be matched on the name.</p>
+{{match}}
+<p class="note"><a href="dataset/details.csv">Every act as CSV</a></p>
+</section>
+
+<section class="chart-group" id="versions" aria-labelledby="g-versions">
+<h2 id="g-versions">When does the list change?</h2>
+<p>Listings can only arrive when the Commission makes a new version.</p>
+<div class="dash-grid">
+<section class="Box span-12" aria-labelledby="h-versions">
+    <div class="Box-header">
+      <h3 class="Box-title" id="h-versions">When the list moves: each saved version</h3>
       <p class="takeaway" id="t-versions"></p>
     </div>
     <div class="Box-body">
@@ -129,41 +130,9 @@
     </div>
     <details class="Box-footer table-view"><summary>Show as a table</summary><div id="v-versions"></div></details>
   </section>
+</div>
+</section>
 
-  <section class="Box span-12" aria-labelledby="h-acts" id="acts">
-    <div class="Box-header d-flex flex-wrap flex-items-center gap-2">
-      <h2 class="Box-title flex-auto" id="h-acts">Every act <span class="Counter" id="n-acts"></span></h2>
-      <input class="form-control input-sm" type="search" id="a-search" placeholder="Find an act, e.g. 2026/2281"
-        aria-label="Find an act by its number">
-      <select class="form-select select-sm" id="a-status" aria-label="Status">
-        <option value="all">Any status</option>
-        <option value="open">Still waiting</option>
-        <option value="complete">Arrived in full</option>
-        <option value="part arrived">Arrived in part</option>
-        <option value="not arrived">Not arrived</option>
-        <option value="stalled">Stalled (180 days)</option>
-      </select>
-      <label class="text-small d-flex flex-items-center gap-1"><input type="checkbox" id="a-all"> Include acts with nothing new</label>
-      <button type="button" class="btn btn-sm" id="a-download">Download CSV</button>
-    </div>
-    <div class="table-scroll" tabindex="0" role="region" aria-labelledby="h-acts">
-      <table class="data" id="t-acts"></table>
-    </div>
-  </section>
 </div>
 
-<section class="mt-5" aria-labelledby="h-terms">
-  <h2 class="h3 mb-2" id="h-terms">The words used here</h2>
-  <dl class="terms">
-    <dt>Awaited listing</dt><dd>A person or entity that an EU act adds to an annex that freezes funds, and that wasn't in the list already.</dd>
-    <dt>Arrived</dt><dd>The first list version with a record of the same programme that matches the listing's name or long number and cites the act.</dd>
-    <dt>Arrived in full, in part, not arrived</dt><dd>Every awaited listing of the act arrived, at least one did, or none did.</dd>
-    <dt>Days to arrive</dt><dd>From the act's publication in the Official Journal to the list version in which its last awaited listing arrived. An open act has waited "at least" its age.</dd>
-    <dt>Stalled</dt><dd>Not complete 180 days after publication. It says nothing about the cause; the slowest complete act took 175 days.</dd>
-    <dt>Headline</dt><dd>Counts EU acts at least 30 days old that added names. UN acts are counted apart. The 30 days are a choice, so every act is in the table.</dd>
-    <dt>Unexplained</dt><dd>The list gives no reason why the listing is missing. It says nothing about the cause, and a difference is never called an EU error before the official source is checked.</dd>
-  </dl>
-  <p class="text-small color-fg-muted">The full definitions are on the <a href="method.html">method page</a> and in the
-    repository's <a href="https://github.com/prathviraj080/eu-sanctions-lag/blob/main/docs/definitions.md">definitions</a>.
-    Download the numbers from the <a href="dataset/index.html">dataset</a>.</p>
-</section>
+<p class="note">Looking for one act? <a href="acts.html">Search the list of acts</a>. Unsure of a term? <a href="method.html#words">What the words mean</a>.</p>

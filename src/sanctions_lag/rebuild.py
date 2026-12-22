@@ -29,6 +29,7 @@ from sanctions_lag.archive import DATA, OFFICIAL, ROOT
 MAY_CHANGE = re.compile(
     r"data/(rows|days|versions|first-seen|arrivals|gaps|quality|quality-history|details)\.csv"
     r"|data/acts\.json|CITATION\.cff|site/feed\.xml|site/[a-z]+\.html|site/acts/\d{4}-\d+\.html"
+    r"|site/articles/[a-z0-9-]+\.html"
     r"|site/data/[a-z]+\.json|site/dataset/(\d{4}-\d\d-\d\d/)?[a-z-]+\.(csv|json|html)"
 )
 # Listed names that are also plain English, so that they stand in our own texts.

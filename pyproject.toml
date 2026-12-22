@@ -29,5 +29,7 @@ line-length = 100
 select = ["E", "F", "I", "B", "UP", "SIM"]
 
 [tool.ruff.lint.per-file-ignores]
-"src/sanctions_lag/render.py" = ["E501"]  # HTML prose and CSS in templates
+"src/sanctions_lag/render.py" = ["E501"]  # HTML prose in templates
+"src/sanctions_lag/icons.py" = ["E501"]  # drawings
+"src/sanctions_lag/articles.py" = ["E501"]  # prose
 "src/sanctions_lag/dataset.py" = ["E501"]  # column descriptions

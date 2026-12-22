@@ -64,6 +64,8 @@ details.csv,gained,integer,arrived listings that give it in the record and not i
 details.csv,differs,integer,"birth date only: act and record both give a full birth date, none in common"
 details.csv,as_of,date,the last day on which we checked which list version was current
 listings.csv,eu_id,string,"the record's EU reference, such as EU.123.45"
-listings.csv,first_seen,date,"the first saved day with this record; empty if it was in the first saved version, so older"
-listings.csv,gone,date,the first saved day on which it was no longer in the list; empty if still listed
+listings.csv,first_seen,date,"the day of the first list version with this record; empty if it was in the first saved version, so older"
+listings.csv,gone,date,the day of the first list version without it; empty if still listed
+listings.csv,act,string,the act whose new listing arrived as this record; empty if it arrived for no act we follow
+listings.csv,published,date,the day of that act in the Official Journal
 listings.csv,as_of,date,the last day on which we checked which list version was current

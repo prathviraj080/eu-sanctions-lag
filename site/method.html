@@ -4,81 +4,118 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="light dark">
-<title>Method</title>
+<title>Method · EU sanctions lag</title>
+<meta name="description" content="How the delay is measured, how sure we are, and what the numbers don&#x27;t show.">
+<meta property="og:title" content="Method">
+<meta property="og:description" content="How the delay is measured, how sure we are, and what the numbers don&#x27;t show.">
+<meta property="og:image" content="https://prathviraj080.github.io/eu-sanctions-lag/social.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://prathviraj080.github.io/eu-sanctions-lag/method.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="vendor/primer-21.5.1.css">
-<link rel="stylesheet" href="shell.css">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="site.css">
 <link rel="alternate" type="application/atom+xml" title="New and stalled acts" href="feed.xml">
 </head>
 <body>
 <a class="skip-link" href="#main">Skip to the content</a>
-<header class="Header site-header px-3 px-md-4">
-  <div class="Header-item Header-item--full">
-    <a class="Header-link site-name" href="index.html">EU sanctions lag</a>
-  </div>
-  <nav class="Header-item site-nav" aria-label="Site">
-    <a class="Header-link" href="index.html">Overview</a>
-    <a class="Header-link" href="dashboard.html">Dashboard</a>
-    <a class="Header-link" href="method.html" aria-current="page">Method</a>
-    <a class="Header-link" href="dataset/index.html">Dataset</a>
-    <a class="Header-link" href="feed.html">Feed</a>
-    <a class="Header-link" href="corrections.html">Corrections</a>
-  </nav>
+<header class="site-header">
+<div class="wrap site-bar">
+<a class="site-name" href="index.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M5.75.75A.75.75 0 0 1 6.5 0h3a.75.75 0 0 1 0 1.5h-.75v1l-.001.041a6.724 6.724 0 0 1 3.464 1.435l.007-.006.75-.75a.749.749 0 0 1 1.275.326.749.749 0 0 1-.215.734l-.75.75-.006.007a6.75 6.75 0 1 1-10.548 0L2.72 5.03l-.75-.75a.751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018l.75.75.007.006A6.72 6.72 0 0 1 7.25 2.541V1.5H6.5a.75.75 0 0 1-.75-.75ZM8 14.5a5.25 5.25 0 1 0-.001-10.501A5.25 5.25 0 0 0 8 14.5Zm.389-6.7 1.33-1.33a.75.75 0 1 1 1.061 1.06L9.45 8.861A1.503 1.503 0 0 1 8 10.75a1.499 1.499 0 1 1 .389-2.95Z"/></svg> EU sanctions lag</a>
+<div class="site-actions">
+<a class="btn btn-sm" href="feed.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2.002 2.725a.75.75 0 0 1 .797-.699C8.79 2.42 13.58 7.21 13.974 13.201a.75.75 0 0 1-1.497.098 10.502 10.502 0 0 0-9.776-9.776.747.747 0 0 1-.7-.798ZM2.84 7.05h-.002a7.002 7.002 0 0 1 6.113 6.111.75.75 0 0 1-1.49.178 5.503 5.503 0 0 0-4.8-4.8.75.75 0 0 1 .179-1.489ZM2 13a1 1 0 1 1 2 0 1 1 0 0 1-2 0Z"/></svg> Get alerts</a>
+<a class="btn btn-sm hide-small" href="https://github.com/prathviraj080/eu-sanctions-lag"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.766 11.328c-2.063-.25-3.516-1.734-3.516-3.656 0-.781.281-1.625.75-2.188-.203-.515-.172-1.609.063-2.062.625-.078 1.468.25 1.968.703.594-.187 1.219-.281 1.985-.281.765 0 1.39.094 1.953.265.484-.437 1.344-.765 1.969-.687.218.422.25 1.515.046 2.047.5.593.766 1.39.766 2.203 0 1.922-1.453 3.375-3.547 3.64.531.344.89 1.094.89 1.954v1.625c0 .468.391.734.86.547C13.781 14.359 16 11.53 16 8.03 16 3.61 12.406 0 7.984 0 3.563 0 0 3.61 0 8.031a7.88 7.88 0 0 0 5.172 7.422c.422.156.828-.125.828-.547v-1.25c-.219.094-.5.156-.75.156-1.031 0-1.64-.562-2.078-1.609-.172-.422-.36-.672-.719-.719-.187-.015-.25-.093-.25-.187 0-.188.313-.328.625-.328.453 0 .844.281 1.25.86.313.452.64.655 1.031.655s.641-.14 1-.5c.266-.265.47-.5.657-.656"/></svg> GitHub</a>
+</div>
+</div>
+<nav class="wrap tabs" aria-label="Site">
+<a class="tab" href="index.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M6.906.664a1.749 1.749 0 0 1 2.187 0l5.25 4.2c.415.332.657.835.657 1.367v7.019A1.75 1.75 0 0 1 13.25 15h-3.5a.75.75 0 0 1-.75-.75V9H7v5.25a.75.75 0 0 1-.75.75h-3.5A1.75 1.75 0 0 1 1 13.25V6.23c0-.531.242-1.034.657-1.366l5.25-4.2Zm1.25 1.171a.25.25 0 0 0-.312 0l-5.25 4.2a.25.25 0 0 0-.094.196v7.019c0 .138.112.25.25.25H5.5V8.25a.75.75 0 0 1 .75-.75h3.5a.75.75 0 0 1 .75.75v5.25h2.75a.25.25 0 0 0 .25-.25V6.23a.25.25 0 0 0-.094-.195Z"/></svg><span>Overview</span></a>
+<a class="tab" href="acts.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8.75.75V2h.985c.304 0 .603.08.867.231l1.29.736c.038.022.08.033.124.033h2.234a.75.75 0 0 1 0 1.5h-.427l2.111 4.692a.75.75 0 0 1-.154.838l-.53-.53.529.531-.001.002-.002.002-.006.006-.006.005-.01.01-.045.04c-.21.176-.441.327-.686.45C14.556 10.78 13.88 11 13 11a4.498 4.498 0 0 1-2.023-.454 3.544 3.544 0 0 1-.686-.45l-.045-.04-.016-.015-.006-.006-.004-.004v-.001a.75.75 0 0 1-.154-.838L12.178 4.5h-.162c-.305 0-.604-.079-.868-.231l-1.29-.736a.245.245 0 0 0-.124-.033H8.75V13h2.5a.75.75 0 0 1 0 1.5h-6.5a.75.75 0 0 1 0-1.5h2.5V3.5h-.984a.245.245 0 0 0-.124.033l-1.289.737c-.265.15-.564.23-.869.23h-.162l2.112 4.692a.75.75 0 0 1-.154.838l-.53-.53.529.531-.001.002-.002.002-.006.006-.016.015-.045.04c-.21.176-.441.327-.686.45C4.556 10.78 3.88 11 3 11a4.498 4.498 0 0 1-2.023-.454 3.544 3.544 0 0 1-.686-.45l-.045-.04-.016-.015-.006-.006-.004-.004v-.001a.75.75 0 0 1-.154-.838L2.178 4.5H1.75a.75.75 0 0 1 0-1.5h2.234a.249.249 0 0 0 .125-.033l1.288-.737c.265-.15.564-.23.869-.23h.984V.75a.75.75 0 0 1 1.5 0Zm2.945 8.477c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L13 6.327Zm-10 0c.285.135.718.273 1.305.273s1.02-.138 1.305-.273L3 6.327Z"/></svg><span>Acts</span></a>
+<a class="tab" href="check.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M2.5 1.75v11.5c0 .138.112.25.25.25h3.17a.75.75 0 0 1 0 1.5H2.75A1.75 1.75 0 0 1 1 13.25V1.75C1 .784 1.784 0 2.75 0h8.5C12.216 0 13 .784 13 1.75v7.736a.75.75 0 0 1-1.5 0V1.75a.25.25 0 0 0-.25-.25h-8.5a.25.25 0 0 0-.25.25Zm13.274 9.537v-.001l-4.557 4.45a.75.75 0 0 1-1.055-.008l-1.943-1.95a.75.75 0 0 1 1.062-1.058l1.419 1.425 4.026-3.932a.75.75 0 1 1 1.048 1.074ZM4.75 4h4.5a.75.75 0 0 1 0 1.5h-4.5a.75.75 0 0 1 0-1.5ZM4 7.75A.75.75 0 0 1 4.75 7h2a.75.75 0 0 1 0 1.5h-2A.75.75 0 0 1 4 7.75Z"/></svg><span>Check your list</span></a>
+<a class="tab" href="dashboard.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1.5 1.75V13.5h13.75a.75.75 0 0 1 0 1.5H.75a.75.75 0 0 1-.75-.75V1.75a.75.75 0 0 1 1.5 0Zm14.28 2.53-5.25 5.25a.75.75 0 0 1-1.06 0L7 7.06 4.28 9.78a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042l3.25-3.25a.75.75 0 0 1 1.06 0L10 7.94l4.72-4.72a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042Z"/></svg><span>Charts</span></a>
+<a class="tab" href="articles/index.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.75A.75.75 0 0 1 .75 1h4.253c1.227 0 2.317.59 3 1.501A3.743 3.743 0 0 1 11.006 1h4.245a.75.75 0 0 1 .75.75v10.5a.75.75 0 0 1-.75.75h-4.507a2.25 2.25 0 0 0-1.591.659l-.622.621a.75.75 0 0 1-1.06 0l-.622-.621A2.25 2.25 0 0 0 5.258 13H.75a.75.75 0 0 1-.75-.75Zm7.251 10.324.004-5.073-.002-2.253A2.25 2.25 0 0 0 5.003 2.5H1.5v9h3.757a3.75 3.75 0 0 1 1.994.574ZM8.755 4.75l-.004 7.322a3.752 3.752 0 0 1 1.992-.572H14.5v-9h-3.495a2.25 2.25 0 0 0-2.25 2.25Z"/></svg><span>Articles</span></a>
+<a class="tab" href="dataset/index.html"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M1 3.5c0-.626.292-1.165.7-1.59.406-.422.956-.767 1.579-1.041C4.525.32 6.195 0 8 0c1.805 0 3.475.32 4.722.869.622.274 1.172.62 1.578 1.04.408.426.7.965.7 1.591v9c0 .626-.292 1.165-.7 1.59-.406.422-.956.767-1.579 1.041C11.476 15.68 9.806 16 8 16c-1.805 0-3.475-.32-4.721-.869-.623-.274-1.173-.62-1.579-1.04-.408-.426-.7-.965-.7-1.591Zm1.5 0c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 5.205 6.353 5.5 8 5.5c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55 0-.133-.058-.318-.282-.551-.227-.237-.591-.483-1.101-.707C11.102 1.795 9.647 1.5 8 1.5c-1.646 0-3.101.295-4.118.742-.508.224-.873.471-1.1.708-.224.232-.282.417-.282.55Zm0 4.5c0 .133.058.318.282.551.227.237.591.483 1.101.707C4.898 9.705 6.353 10 8 10c1.646 0 3.101-.295 4.118-.742.508-.224.873-.471 1.1-.708.224-.232.282-.417.282-.55V5.724c-.241.15-.503.286-.778.407C11.475 6.68 9.805 7 8 7c-1.805 0-3.475-.32-4.721-.869a6.15 6.15 0 0 1-.779-.407Zm0 2.225V12.5c0 .133.058.318.282.55.227.237.592.484 1.1.708 1.016.447 2.471.742 4.118.742 1.647 0 3.102-.295 4.117-.742.51-.224.874-.47 1.101-.707.224-.233.282-.418.282-.551v-2.275c-.241.15-.503.285-.778.406-1.247.549-2.917.869-4.722.869-1.805 0-3.475-.32-4.721-.869a6.327 6.327 0 0 1-.779-.406Z"/></svg><span>Data</span></a>
+<a class="tab" href="method.html" aria-current="page"><svg class="octicon " width="16" height="16" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8Zm8-6.5a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13ZM6.5 7.75A.75.75 0 0 1 7.25 7h1a.75.75 0 0 1 .75.75v2.75h.25a.75.75 0 0 1 0 1.5h-2a.75.75 0 0 1 0-1.5h.25v-2h-.25a.75.75 0 0 1-.75-.75ZM8 6a1 1 0 1 1 0-2 1 1 0 0 1 0 2Z"/></svg><span>Method</span></a>
+</nav>
 </header>
-<main id="main" class="container-xl px-3 px-md-4 pb-6 page page--text">
-<h1>Method: what this shows, and what it doesn't</h1>
-<section aria-labelledby="proves"><h2 id="proves">What it shows</h2>
-<ul>
-<li><strong>Published</strong> is the day an act appeared in the Official Journal. Its annex rows,
-read from the official text on EUR-Lex, are the listings we wait for. Rows that only change or delete
-an entry, and annexes that don't feed the list, are left out.</li>
-<li><strong>Arrived</strong> is the first saved version of the EU's consolidated list with a record of
-the act's programme that cites the act or its parallel decision, or else carries its date, and that
-matches the row's name or long numbers. One record answers one row.</li>
-<li><strong>Days</strong> run from publication to the version where the last awaited listing was
-first seen. A list version is counted from the day it was in use; no day without a saved version
-falls between two different versions, so the days are exact.</li>
-<li>An act is <strong>complete</strong>, <strong>part arrived</strong> or <strong>not arrived</strong>.
-The answer on the front page counts EU acts at least 30 days old;
-acts that repeat UN listings are counted apart. Open acts are <strong>stalled</strong> from
-180 days. Both limits are our choice, so every act is shown with its
-own days.</li>
-<li>The counts are compared with the numbers in the acts' own recitals. For the October gap, 20
-rows drawn at random were also checked one by one against the official list.</li>
+<main id="main" class="wrap">
+<div class="page-head"><h1>Method</h1>
+<p class="lead">For every new listing in an EU act, we look for the first version of the EU's list that has it. The days between are the delay.</p></div>
+<div class="with-side with-side--left">
+<nav class="toc" aria-label="On this page"><h2>On this page</h2><ul>
+<li><a href="#steps">How it works</a></li><li><a href="#sure">How sure we are</a></li><li><a href="#not">What it doesn't show</a></li>
+<li><a href="#words">What the words mean</a></li><li><a href="#questions">Questions</a></li><li><a href="#check">Check it yourself</a></li></ul></nav>
+<div class="prose">
+<section aria-labelledby="steps"><h2 id="steps">How it works</h2>
+<ol class="steps">
+<li><strong>Find the acts.</strong> We take every EU sanctions act since 1 April 2026 from EUR-Lex and read the rows of its annexes. Only rows that add a listing
+to an annex that freezes funds count. Trade bans, goods and ships don't, because they don't feed this list.</li>
+<li><strong>Save the list.</strong> We keep every version of the Commission's consolidated list: 20 versions by 22 December 2026.</li>
+<li><strong>Match them.</strong> A listing is in the list from the first version with a record that belongs to the same programme, matches its
+name or long numbers, and cites the act or its parallel decision, or else carries its date. One record answers one row.</li>
+<li><strong>Count the days.</strong> From the day of the Official Journal to the day that version was made. An act is in the list "in full" on the day its last
+listing arrives.</li>
+<li><strong>Compare the content.</strong> Five rules look for records that differ from the act, such as another date or a company filed as a person.</li>
+</ol></section>
+<section aria-labelledby="sure"><h2 id="sure">How sure we are</h2>
+<div class="scroll"><table class="prose-table"><thead><tr><th scope="col">Part</th><th scope="col">How it was checked</th><th scope="col">What remains uncertain</th></tr></thead><tbody>
+<tr><th scope="row">Number of listings</th><td>Our count of rows equals the number in the act's own recitals wherever our script can read one.</td><td>A few acts can't be read with certainty. They are
+marked "Can't tell" and never counted.</td></tr>
+<tr><th scope="row">Matching</th><td>Two AI judges reviewed 100 pairs and agreed on 97. All judged arrivals were right. No person checked these pairs.</td><td>A spelling
+that shares no rarer word, number or birth date with its row would be missed.</td></tr>
+<tr><th scope="row">The October gap</th><td>20 random rows were checked one by one against the official file.</td><td>Closed since: all 1,569 arrived.</td></tr>
+<tr><th scope="row">Older list versions</th><td>19 versions from before 12 December 2026 come from OpenSanctions' archive of the Commission's file. 8 are identical to independent copies.</td>
+<td>The other 11 rest on that archive alone.</td></tr>
+<tr><th scope="row">Differences</th><td>A sample of each kind was compared with the official act.</td><td>We can't see why they differ, or which text is right.</td></tr>
+</tbody></table></div></section>
+<section aria-labelledby="not"><h2 id="not">What it doesn't show</h2><ul>
+<li><strong>Why a listing is late.</strong> We don't know, and we don't call it an error of the EU.</li>
+<li><strong>What banks have.</strong> Many get names from a supplier that reads the acts directly.</li>
+<li><strong>Whether someone is sanctioned.</strong> The site never shows names. Use the official sources for that.</li>
+<li><strong>The future.</strong> The numbers describe acts since April 2026. They aren't a forecast.</li>
 </ul></section>
-<section aria-labelledby="not"><h2 id="not">What it doesn't show</h2>
-<ul>
-<li><strong>Why</strong> a listing is late or missing. "Not arrived" and "unexplained" describe the
-public list only. We don't call a gap an error of the EU.</li>
-<li>Whether banks get the names another way, for example from a supplier or a list behind a login.</li>
-<li>What happens between two saved versions, or after the last day checked (as of 22 December 2026).</li>
-<li>Whether a name is sanctioned. This is a measurement, not a screening tool: it never shows
-names, and it can't be used to check a person or a company.</li>
-<li>Matching is checked on 100 pairs judged by AI, not checked by a person. A spelling that shares
-no rarer word, number or birth date with its row would be missed.</li>
+<section aria-labelledby="words"><h2 id="words">What the words mean</h2>
+<dl class="terms">
+<dt>Act</dt><dd>An EU regulation that changes a sanctions annex. It is the law.</dd>
+<dt>The list</dt><dd>The Commission's consolidated list of financial sanctions, one file that many banks load. It is a convenience, not the law.</dd>
+<dt>New listing</dt><dd>A person or entity that an act adds and that wasn't already listed under the same regulation. The data files call these "awaited".</dd>
+<dt>In the list</dt><dd>Every new listing of the act has arrived. The data files say "complete".</dd>
+<dt>Partly in the list</dt><dd>At least one has arrived, but not all.</dd>
+<dt>Not in the list</dt><dd>None can be found in any saved version.</dd>
+<dt>180+ days</dt><dd>Not in the list in full 180 days after publication. The data files say "stalled".</dd>
+<dt>Nothing to wait for</dt><dd>The act changes or removes entries, adds only names that were listed already, or touches annexes that don't feed the list.</dd>
+<dt>UN</dt><dd>The act repeats a UN listing. These are counted apart, because the UN listed the names first.</dd>
+<dt>Programme</dt><dd>The group of sanctions an act belongs to, such as Ukraine or Iran.</dd>
+</dl>
+<p>The <a href="https://github.com/prathviraj080/eu-sanctions-lag/blob/main/docs/definitions.md">full definitions</a> are in the repository.</p></section>
+<section aria-labelledby="questions"><h2 id="questions">Questions</h2>
+<details><summary>Why 30 and 180 days?</summary><p>They are our choice. 30 days leaves out acts that are too young to judge. 180 days marks the oldest. No rule sets them, so every act is shown with its own days.</p></details>
+<details><summary>Isn't the delay well known?</summary><p>That there is one, yes: the Commission warns about it. We found nobody who publishes how long it is for each act.</p></details>
+<details><summary>Can a listing be missing here and still be blocked?</summary><p>Yes. The same company can be in the list under another programme. The act's page says so when we see it.</p></details>
+<details><summary>How often is this updated?</summary><p>Twice a day. If a check fails or a source can't be reached, nothing is published and the next run tries again.</p></details>
+<details><summary>Who made this?</summary><p>An open-source project on GitHub. It isn't a service of the EU. The code and analysis were made with the help of AI.</p></details>
+</section>
+<section aria-labelledby="check"><h2 id="check">Check it yourself</h2><ul>
+<li>Open an act, follow the link to its official text and count the rows of the annex.</li>
+<li>Look up a record ID from an act's page in the Commission's file.</li>
+<li>Download the <a href="dataset/index.html">data</a>, or rebuild everything with the <a href="https://github.com/prathviraj080/eu-sanctions-lag">code</a>.</li>
+<li>The <a href="https://github.com/prathviraj080/eu-sanctions-lag/blob/main/docs/findings.md">findings</a> give the evidence for each point, and the ideas that turned out wrong.</li>
 </ul></section>
-<section aria-labelledby="check"><h2 id="check">How to check it</h2>
-<ul>
-<li>Every act page links to the official text on EUR-Lex. Count its annex rows and compare.</li>
-<li>Every number here is in the files <a href="data/summary.json">summary.json</a>,
-<a href="data/acts.json">acts.json</a> and <a href="data/versions.json">versions.json</a>, which hold
-only numbers, dates, act numbers, record IDs and fixed words.</li>
-<li>From 12 December 2026 the consolidated list is the Commission's own file, saved with its
-checksum. The 19 versions before that are the Commission's files as OpenSanctions archived them; 8 of
-the 19 are confirmed byte-identical to copies from the Internet Archive or the Commission, and the
-other 11 rest on OpenSanctions' copies alone. A quality hit or an
-arrival names a record ID, so it can be found in the official file. A record ID that is no longer in
-the newest file is in the saved file of the version where it stood; the act pages say which.</li>
-<li>The code rebuilds everything from the saved files: <code>make db</code>, <code>make arrivals</code>,
-<code>make quality</code>, then <code>make page</code>.</li>
-</ul></section>
+</div></div>
 </main>
 <footer class="site-footer">
-<div class="container-xl px-3 px-md-4">
-<p>This is a measurement, not a screening tool. It shows counts, record IDs and links to the official text, never names. Don't use it to check a person or a company. Data as of 22 December 2026.</p>
-<p>Sources: the European Commission's consolidated list of persons, groups and entities subject to EU financial sanctions (reused under CC BY 4.0, decision 2011/833/EU), EUR-Lex (the acts of the Official Journal), and OpenSanctions, which archived the Commission's file before 12 December 2026. All numbers are ours. Built with <a href="vendor/README.md">Primer CSS and Apache ECharts</a>. Found a mistake?
-See <a href="corrections.html">corrections</a>.</p>
+<div class="wrap footer-grid">
+<div>
+<p><strong>This is a measurement, not a screening tool. It shows counts, record IDs and links to the official text, never names. Don't use it to check a person or a company.</strong></p>
+<p>Sources: the European Commission's consolidated list of persons, groups and entities subject to EU financial sanctions (reused under CC BY 4.0, decision 2011/833/EU), EUR-Lex (the acts of the Official Journal), and OpenSanctions, which archived the Commission's file before 12 December 2026. All numbers are ours.</p>
+<p>Data as of 22 December 2026. Checked twice a day.</p>
+</div>
+<ul>
+<li><a href="corrections.html">Report a mistake</a></li>
+<li><a href="feed.html">Alerts</a></li>
+<li><a href="method.html#words">What the words mean</a></li>
+<li><a href="https://github.com/prathviraj080/eu-sanctions-lag">Source code</a></li>
+</ul>
 </div>
 </footer>
+<script src="copy.js"></script>
 </body>
 </html>
