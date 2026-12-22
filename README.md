@@ -95,12 +95,13 @@ script for each.
 
 ### Updates
 
-Since 18 December 2026 the Commission's download links send every client to an EU Login page, so the scheduled daily
-job in [`.github/workflows/daily.yml`](.github/workflows/daily.yml) is off and updates are made by hand:
+The job in [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs twice a day on GitHub. It reads the
+Commission's current list and the new acts on EUR-Lex, checks the result and commits it. If a check fails, or a source
+can't be reached, nothing is published and the next run tries again. An act whose text isn't on EUR-Lex yet is
+left out until it is.
 
-1. Sign in with EU Login and save the full XML of the consolidated list of financial sanctions.
-2. Run `make update FILE=path/to/list.xml`. It refuses anything that is not a complete, newer list, runs the daily
-   steps with the same checks, and shows the files it will commit before asking to push.
+From 18 December 2026 the Commission's links asked for an EU Login for a few days. If that returns, a list saved from a
+signed-in browser can be read with `make update FILE=path/to/list.xml`, which runs the same steps and checks.
 
 This moves `data/rows.csv`, `data/arrivals.csv` and the feed forward. The page and the dataset folder need the full
 archive and are rebuilt with `make archive db arrivals quality page dataset state`. Until then the page keeps its
