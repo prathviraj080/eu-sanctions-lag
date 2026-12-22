@@ -1,16 +1,16 @@
 {
- "as_of": "2026-12-14",
+ "as_of": "2026-12-22",
  "headline_days": 30,
  "stalled_days": 180,
  "headline": {
-  "acts": 31,
-  "complete": 15,
+  "acts": 36,
+  "complete": 19,
   "part_arrived": 1,
-  "not_arrived": 15,
-  "complete_within_30_days": 5,
-  "younger": 7,
-  "nothing_new": 39,
-  "cannot_tell": 0
+  "not_arrived": 16,
+  "complete_within_30_days": 8,
+  "younger": 6,
+  "nothing_new": 42,
+  "cannot_tell": 2
  },
  "headline_un": {
   "acts": 4,
@@ -23,10 +23,10 @@
   "cannot_tell": 0
  },
  "listings": {
-  "new_listings": 2410,
-  "already_listed": 6,
-  "awaited": 2404,
-  "arrived": 576
+  "new_listings": 2588,
+  "already_listed": 4,
+  "awaited": 2584,
+  "arrived": 2145
  },
  "gaps": [
   {
@@ -39,7 +39,7 @@
   },
   {
    "reason": "late",
-   "rows": 223
+   "rows": 1792
   },
   {
    "reason": "other spelling",
@@ -47,14 +47,14 @@
   },
   {
    "reason": "not 30 days old",
-   "rows": 144
+   "rows": 179
   },
   {
    "reason": "unexplained",
-   "rows": 1684
+   "rows": 260
   }
  ],
- "listed_elsewhere": 2,
+ "listed_elsewhere": 3,
  "quality": [
   {
    "rule": "act date",
@@ -85,9 +85,9 @@
   },
   {
    "rule": "duplicate",
-   "hits": 8,
-   "standing": 8,
-   "acts": 8,
+   "hits": 10,
+   "standing": 10,
+   "acts": 10,
    "drawn": 8,
    "real": 5,
    "repeats": 3
@@ -102,7 +102,7 @@
    "repeats": 0
   }
  ],
- "latest": "2026/2730",
+ "latest": "2026/2843",
  "october": [
   "2026/2278",
   "2026/2281",
@@ -113,10 +113,11 @@
   "2026/1051",
   "2026/1174",
   "2026/1358",
-  "2026/1362"
+  "2026/1362",
+  "2026/1393"
  ],
- "version": "29018ff85e6ea22bc229ce1f46bc95d4738005c3",
- "version_day": "2026-12-10",
- "versions": 19,
+ "version": "5617bbe72057001761e61f52a394fe8e12228685",
+ "version_day": "2026-12-16",
+ "versions": 20,
  "first_day": "2026-04-01"
 }
