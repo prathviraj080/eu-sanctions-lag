@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-22",
  "acts": {
   "2026/505": {
    "celex": "32026R0505",
@@ -1911,6 +1911,236 @@
    ],
    "decision": "32026D2734",
    "decision_how": "the only one left"
+  },
+  "2026/2748": {
+   "celex": "32026R2748",
+   "signed": "2026-12-14",
+   "published": "2026-12-14",
+   "in_force": [
+    "2026-12-14"
+   ],
+   "base": [
+    "32019R0796"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2747"
+   ],
+   "decision": "32026D2747",
+   "decision_how": "the only one left"
+  },
+  "2026/2765": {
+   "celex": "32026R2765",
+   "signed": "2026-12-14",
+   "published": "2026-12-14",
+   "in_force": [
+    "2026-12-14"
+   ],
+   "base": [
+    "32024R2642"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2774"
+   ],
+   "decision": "32026D2774",
+   "decision_how": "the only one left"
+  },
+  "2026/2784": {
+   "celex": "32026R2784",
+   "signed": "2026-12-14",
+   "published": "2026-12-15",
+   "in_force": [
+    "2026-12-16"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2785"
+   ],
+   "decision": "32026D2785",
+   "decision_how": "the only one left"
+  },
+  "2026/2796": {
+   "celex": "32026R2796",
+   "signed": "2026-12-14",
+   "published": "2026-12-15",
+   "in_force": [
+    "2026-12-16"
+   ],
+   "base": [],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
+  },
+  "2026/2807": {
+   "celex": "32026R2807",
+   "signed": "2026-12-14",
+   "published": "2026-12-14",
+   "in_force": [
+    "2026-12-14"
+   ],
+   "base": [
+    "32016R0044"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2745"
+   ],
+   "decision": "32026D2745",
+   "decision_how": "the only one left"
+  },
+  "2026/2828": {
+   "celex": "32026R2828",
+   "signed": "2026-12-17",
+   "published": "2026-12-17",
+   "in_force": [
+    "2026-12-17"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2827"
+   ],
+   "decision": "32026D2827",
+   "decision_how": "named in the act"
+  },
+  "2026/2829": {
+   "celex": "32026R2829",
+   "signed": "2026-12-17",
+   "published": "2026-12-17",
+   "in_force": [
+    "2026-12-17"
+   ],
+   "base": [
+    "32014R0269"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2827"
+   ],
+   "decision": "32026D2827",
+   "decision_how": "the only one left"
+  },
+  "2026/2839": {
+   "celex": "32026R2839",
+   "signed": "2026-12-18",
+   "published": "2026-12-21",
+   "in_force": [
+    "2026-12-22"
+   ],
+   "base": [
+    "32005R1183"
+   ],
+   "corrections": {
+    "32026R2839R(01)": {
+     "published": "2026-12-22",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [
+    "32026D2838"
+   ],
+   "decision": "32026D2838",
+   "decision_how": "the only one left"
+  },
+  "2026/2843": {
+   "celex": "32026R2843",
+   "signed": "2026-12-17",
+   "published": "2026-12-17",
+   "in_force": [
+    "2026-12-17"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2842",
+    "32026D2844"
+   ],
+   "decision": "32026D2844",
+   "decision_how": "the only one left"
+  },
+  "2026/2845": {
+   "celex": "32026R2845",
+   "signed": "2026-12-17",
+   "published": "2026-12-17",
+   "in_force": [
+    "2026-12-18"
+   ],
+   "base": [
+    "32006R0765"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2842",
+    "32026D2844"
+   ],
+   "decision": "32026D2842",
+   "decision_how": "named in the act"
+  },
+  "2026/2846": {
+   "celex": "32026R2846",
+   "signed": "2026-12-17",
+   "published": "2026-12-17",
+   "in_force": [
+    "2026-12-18"
+   ],
+   "base": [
+    "32014R0833"
+   ],
+   "corrections": {},
+   "decisions": [
+    "32026D2847"
+   ],
+   "decision": "32026D2847",
+   "decision_how": "named in the act"
+  },
+  "2026/2864": {
+   "celex": "32026R2864",
+   "signed": "2026-12-18",
+   "published": "2026-12-21",
+   "in_force": [
+    "2026-12-22"
+   ],
+   "base": [
+    "32002R0881"
+   ],
+   "corrections": {},
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
   }
  },
  "texts": {
@@ -1924,6 +2154,8 @@
   "32026D2291": "6b65d588bf7ff21dabf34fc45860f2a3e56c5027",
   "32026D2729": "0a09b178a68067eec79ae3ba6b1fde2fb458ac68",
   "32026D2731": "4a58ded4f95302774554adbb34cd0824e25d5b07",
+  "32026D2842": "cd3cca99515fa811e9208763a16477c756f4d19d",
+  "32026D2844": "67d728a327f11f586aa63103e5a3ed73fad01853",
   "32026R0505": "20665c377bdfaebc4e747f4fc36c02f032f9aa0c",
   "32026R0506": "d318512271273112d6b86be963679a20f5871675",
   "32026R0506R(01)": "c5e2e6c4238ff8314f94e580909b16c4072f8d25",
@@ -2024,6 +2256,19 @@
   "32026R2632": "e1da481d3fc910b7ee8d6fa4a784d35bc8816c5f",
   "32026R2665": "a64849980bb509e91b69e987cb3bf94e1031f9db",
   "32026R2730": "597a447d746fc2ada3bc2ae9fb46fba386026aa3",
-  "32026R2740": "c9bc6c3fc4764b76958945019b39159f495378eb"
+  "32026R2740": "c9bc6c3fc4764b76958945019b39159f495378eb",
+  "32026R2748": "c16509410a9415e16dbb85e01b6b49cf16d845f4",
+  "32026R2765": "455a7c831d90062c4ae440f5e8caaacc389af1cb",
+  "32026R2784": "0878eddaee88624991dba3dd44fd328bc4f58779",
+  "32026R2796": "bc27e532fee5cc5d193387b1a4b6b06b7e0c1e7b",
+  "32026R2807": "7931c331fdd0360364f5d596eff3b31d688d9d6d",
+  "32026R2828": "49a52942ef463306bdeb70719103d72b54cebc61",
+  "32026R2829": "f0cf6bfe71eb92cb57efe9172af504b21a477174",
+  "32026R2839": "ec701edea8b4682925776b6339caab670d18ec4e",
+  "32026R2839R(01)": "3fa8f4784f5932451916f5d22b58069fc77754d0",
+  "32026R2843": "3078e726cd74ae0f0058cf13e8dfbd4627e4731e",
+  "32026R2845": "5cfeecd9ed8d27303da7bb297b5e1674453c1ec8",
+  "32026R2846": "60e02efa910ed1bdcb689831175df1923ef07f08",
+  "32026R2864": "12b537c7e2df53d66989b5ac98c71d0c56ccf900"
  }
 }
