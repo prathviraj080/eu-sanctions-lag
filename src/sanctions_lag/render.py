@@ -370,7 +370,8 @@ def october(s: dict, acts: dict) -> str:
     return f"""<section aria-labelledby="october">
 <h2 id="october">A worked example: {day(mine[0]["published"])}</h2>
 <p>On this day the EU published {len(mine)} acts that added names. A row of an annex is one listing;
-"already listed" rows were in the list through an earlier act, so we don't wait for them.</p>
+"already listed" rows were in the list through an earlier act, so we don't wait for them.
+<a href="october.html">Read the story of the 1,569 listings</a>.</p>
 {
         table_wrap(
             f'''<table class="day"><thead><tr><th scope="col">Act</th><th scope="col">Awaited</th>
@@ -917,6 +918,17 @@ the Commission and to record its answer here.</p></section>
     return layout("Corrections", body, as_of=s["as_of"] if s else None, current="corrections.html")
 
 
+def october_article() -> str:
+    """The story of the October act. Its text and numbers are fixed at the day it names, so it
+    doesn't carry the data's own date."""
+    return layout(
+        "1,569 sanctions, 65 days",
+        (TEMPLATES / "october.html").read_text().rstrip("\n"),
+        description="How 1,569 EU sanctions listings of October 2026 took 65 days to reach the "
+        "consolidated list, and how that was checked.",
+    )
+
+
 def pages(files: dict) -> dict[str, str]:
     """Every file of the site, by its path under site/."""
     result = {
@@ -925,6 +937,7 @@ def pages(files: dict) -> dict[str, str]:
         "corrections.html": corrections(files),
         "dashboard.html": dashboard(files),
         "feed.html": feed_page(files),
+        "october.html": october_article(),
         "style.css": CSS,
         "shell.css": SHELL_CSS,
     }

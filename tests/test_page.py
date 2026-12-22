@@ -119,6 +119,7 @@ def test_each_part_without_its_data_says_so_and_shows_no_number():
         "corrections.html",
         "dashboard.html",
         "feed.html",
+        "october.html",
         "style.css",
         "shell.css",
     }
