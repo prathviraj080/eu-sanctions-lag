@@ -1,0 +1,25 @@
+# Is the live page up to date? Its rebuild runs in a private repository, so this shows here whether that works.
+# It fails if the page's data is more than a day old, also when the rebuild stopped without an error.
+name: site up to date
+
+on:
+  schedule:
+    - cron: "37 22 * * *"  # well after the last rebuild of the day
+  workflow_run:
+    workflows: [pages]
+    types: [completed]
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  fresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Compare the page's date with today
+        run: |
+          day=$(curl -fsS --retry 3 https://prathviraj080.github.io/eu-sanctions-lag/data/summary.json | jq -re .as_of)
+          age=$(( ($(date -u +%s) - $(date -u -d "$day" +%s)) / 86400 ))
+          echo "The page's data is as of $day, $age days old." | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$age" -le 1 ]

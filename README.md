@@ -1,5 +1,9 @@
 # EU sanctions lag
 
+[![Daily data update](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/daily.yml/badge.svg?branch=main)](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/daily.yml)
+[![Site published](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/pages.yml/badge.svg?branch=main)](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/pages.yml)
+[![Site up to date](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/fresh.yml/badge.svg?branch=main)](https://github.com/prathviraj080/eu-sanctions-lag/actions/workflows/fresh.yml)
+
 When the EU sanctions someone, how long until that listing reaches the consolidated list that banks load, and what
 arrives different from the legal act?
 
