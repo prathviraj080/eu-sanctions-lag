@@ -32,6 +32,11 @@ PREFIX lang: <http://publications.europa.eu/resource/authority/language/>
 TITLE = re.compile(r"restrictive measures|Al-Qaida|Taliban|ISIL|freezing|terroris", re.I)
 SIGNED_EARLIER = timedelta(days=14)  # an act appears at most a few days after its signature
 BATCH = 12  # the service refuses long queries
+TEXT_WAIT = timedelta(days=14)  # EUR-Lex can list a new act some days before it has the text
+
+
+class NoText(RuntimeError):
+    """EUR-Lex lists the document but has no English text of it (yet)."""
 
 
 def bases() -> dict[str, dict]:
@@ -185,7 +190,7 @@ def saved_text(data: Path, texts: dict[str, str], celex: str, get: Callable = fe
         accept = {"Accept": "application/xhtml+xml", "Accept-Language": "eng"}
         body = get(TEXT + urllib.parse.quote(celex), accept)
         if body is None or b"</html>" not in body:
-            raise RuntimeError(f"{celex}: EUR-Lex gives no text")
+            raise NoText(f"{celex}: EUR-Lex gives no text")
     sha1 = hashlib.sha1(body).hexdigest()
     if texts.setdefault(celex, sha1) != sha1:
         raise RuntimeError(f"{celex}: the text differs from the one first saved")
@@ -193,6 +198,43 @@ def saved_text(data: Path, texts: dict[str, str], celex: str, get: Callable = fe
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_bytes(body)
     return body.decode("utf-8")
+
+
+def wait_for_texts(
+    acts: dict[str, dict], old: dict, possible: dict[str, list[str]], today: date, text: Callable
+) -> list[str]:
+    """Take out what EUR-Lex lists but has no text of yet: new acts (also when a twin they must be
+    compared with has none) and new corrections. They are not in the register, so the next run
+    tries again. Stops if a text is still missing after TEXT_WAIT. Returns what waits."""
+
+    def missing(celexes: list[str], published: str) -> bool:
+        try:
+            for celex in celexes:
+                text(celex)
+        except NoText:
+            if today - date.fromisoformat(published) > TEXT_WAIT:
+                raise
+            return True
+        return False
+
+    waiting = []
+    for name, act in list(acts.items()):
+        if name not in old:
+            day, twins = act["published"] or act["signed"], possible[act["celex"]]
+            late = missing([act["celex"]], day)
+            if not late and len(twins) > 1 and not named_decision(text(act["celex"]), twins):
+                late = missing(twins, day)
+            if late:
+                del acts[name]
+                waiting.append(name)
+                continue
+        known = old.get(name, {}).get("corrections", {})
+        for celex, correction in list(act["corrections"].items()):
+            new = celex not in known and "ENG" in correction["languages"]
+            if new and missing([celex], correction["published"]):
+                del act["corrections"][celex]
+                waiting.append(celex)
+    return waiting
 
 
 def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True) -> dict:
@@ -242,6 +284,8 @@ def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True)
     def text(celex: str) -> str:
         return saved_text(data, texts, celex, get)
 
+    if waiting := wait_for_texts(acts, old, possible, today, text):
+        print(f"no text on EUR-Lex yet, tried again next time: {', '.join(waiting)}")
     fresh = {n: a for n, a in acts.items() if fetch_old or n not in old}
     for celex in list(texts) if fetch_old else []:
         text(celex)

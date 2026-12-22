@@ -3,6 +3,7 @@ from datetime import date
 import pytest
 
 from sanctions_lag import acts
+from sanctions_lag.acts import NoText, wait_for_texts
 
 
 def regulation(title, published="2026-05-01"):
@@ -82,3 +83,48 @@ def test_every_base_regulation_has_its_own_row_and_known_programme():
     known = acts.bases()
     assert len({b["regulation"] for b in known.values()}) == len(known)
     assert [b["regulation"] for b in known.values() if not b["programme"]] == ["833/2014"]
+
+
+def waiting_case(missing, today, old=None, twins=()):
+    """One new act of 1 May with a correction; `missing` are the texts EUR-Lex doesn't have."""
+    act = {
+        "celex": "32026R0001",
+        "signed": "2026-05-01",
+        "published": "2026-05-01",
+        "corrections": {"32026R0001R(01)": {"published": "2026-05-01", "languages": ["ENG"]}},
+    }
+    acts = {"2026/1": act}
+
+    def text(celex):
+        if celex in missing:
+            raise NoText(celex)
+        return "<html></html>"
+
+    waits = wait_for_texts(acts, old or {}, {"32026R0001": list(twins)}, today, text)
+    return acts, waits
+
+
+def test_a_new_act_without_a_text_waits_and_an_old_one_is_kept():
+    acts, waits = waiting_case({"32026R0001"}, date(2026, 5, 2))
+    assert acts == {} and waits == ["2026/1"]
+    old = {"2026/1": {"corrections": {}}}
+    acts, waits = waiting_case({"32026R0001"}, date(2026, 5, 2), old)
+    assert list(acts) == ["2026/1"] and waits == []
+
+
+def test_a_new_act_waits_for_the_twins_it_is_compared_with():
+    twins = ("32026D0002", "32026D0003")
+    acts, waits = waiting_case({"32026D0003"}, date(2026, 5, 2), twins=twins)
+    assert acts == {} and waits == ["2026/1"]
+    assert waiting_case({"32026D0002"}, date(2026, 5, 2), twins=twins[:1])[1] == []
+
+
+def test_a_correction_without_a_text_waits_alone():
+    acts, waits = waiting_case({"32026R0001R(01)"}, date(2026, 5, 2))
+    assert acts["2026/1"]["corrections"] == {} and waits == ["32026R0001R(01)"]
+
+
+def test_a_text_still_missing_after_two_weeks_stops_the_run():
+    waiting_case({"32026R0001"}, date(2026, 5, 15))
+    with pytest.raises(NoText):
+        waiting_case({"32026R0001"}, date(2026, 5, 16))
