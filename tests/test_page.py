@@ -3,6 +3,7 @@
 import gzip
 import json
 import re
+from datetime import date
 from html import unescape
 from pathlib import Path
 
@@ -185,3 +186,9 @@ def test_every_page_has_the_same_shell():
     for path, html in pages.items():
         assert html.count('aria-current="page"') <= 1, path
         assert 'href="' + "../" * path.count("/") + 'vendor/primer-21.5.1.css"' in html, path
+
+
+def test_a_version_counts_from_the_day_it_was_made_not_saved():
+    start = date(2026, 4, 1)
+    assert page.version_day("2026-12-16T17:36:34.526+01:00", start) == date(2026, 12, 16)
+    assert page.version_day("2026-03-31T15:00:00.000+02:00", start) == start

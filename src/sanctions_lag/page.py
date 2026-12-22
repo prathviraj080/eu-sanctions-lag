@@ -185,10 +185,18 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
     return {"summary": summary, "acts": acts, "versions": summary.pop("_versions")}
 
 
+def version_day(generated_at: str, start: date) -> date:
+    """The day a version counts from: the day it was generated, in Brussels, as for arrivals. It may
+    have been saved later. The first version was there before our first day, `start`."""
+    return max(date.fromisoformat(generated_at[:10]), start)
+
+
 def versions_part(con: duckdb.DuckDBPyConnection, acts: list[dict], summary: dict) -> dict:
     """Each list version: its first day, records, changes from the one before, rows that arrived
     in it and the quality rules (from quality-history.csv)."""
-    first = dict(con.execute("SELECT version, min(day) FROM list_day GROUP BY 1").fetchall())
+    (start,) = con.execute("SELECT min(day) FROM list_day").fetchone()
+    made = con.execute("SELECT version, generated_at FROM list_version").fetchall()
+    first = {v: version_day(generated, start) for v, generated in made}
     records = dict(con.execute("SELECT version, records FROM list_version").fetchall())
     order = changes.versions(con)
     history = defaultdict(list)

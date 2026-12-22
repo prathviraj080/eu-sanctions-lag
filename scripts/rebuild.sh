@@ -12,6 +12,7 @@ main() {
   fi
   trap 'tell $?' EXIT
   echo "--- $(date -u +%FT%TZ)"
+  git rebase --abort 2>/dev/null || true  # left by a run that was cut off
   git restore --staged --worktree .
   git clean -fdq
   git pull -q --rebase || { echo "GitHub can't be reached; next time"; exit 0; }
@@ -26,7 +27,9 @@ main() {
   uv run python -m sanctions_lag.rebuild check
   git add -A data site CITATION.cff
   git commit -q -m "Rebuild the page and the dataset: $today"
-  if ! git push -q; then
+  # Someone else may have pushed meanwhile. A daily update changes the same files, so then the rebase stops.
+  if ! git push -q && ! { git pull -q --rebase && git push -q; }; then
+    git rebase --abort 2>/dev/null || true
     git reset -q --hard HEAD~1
     echo "the daily job pushed meanwhile; next time"; exit 0
   fi
