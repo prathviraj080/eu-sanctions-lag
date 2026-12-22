@@ -318,7 +318,7 @@ def main():
     print(f"\n   Records with an ID that wasn't there on 12 October: {len(new)}, of which {other}")
     print(f"   don't cite 2026/2292. The first two acts have {expected} rows.")
     if expected > other:
-        print(f"   So at least {expected - other} have no new record, whatever their spelling or date.")
+        print(f"   So at least {expected - other} have no new record, however spelled or dated.")
 
     print("\n   Rows of the first two acts found in the last version, by any method")
     for key, hits in found.items():
