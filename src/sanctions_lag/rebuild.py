@@ -1,5 +1,5 @@
-"""The unattended full rebuild of the page and the dataset, run by a job in the
-private repository that keeps the archive.
+"""The unattended full rebuild of the page and the dataset, run by
+`.github/workflows/rebuild.yml` with the archive from a private repository.
 
     python -m sanctions_lag.rebuild archive   # save the Commission's list; prints its checksum
     python -m sanctions_lag.rebuild check     # may the rebuilt files be published?

@@ -116,9 +116,10 @@ From 18 December 2026 the Commission's links asked for an EU Login for a few day
 signed-in browser can be read with `make update FILE=path/to/list.xml`, which runs the same steps and checks.
 
 This moves `data/rows.csv`, `data/arrivals.csv` and the feed forward. The page and the dataset folder need the full
-archive, which holds names and is kept in a private repository. A job there runs twice a day after this one: it saves the
-Commission's new lists, rebuilds everything, and pushes only if every check passes, no earlier result is lost and no
-listed name is in the files (`sanctions_lag.rebuild`). Until then the page keeps its "Data as of" date. No published number depends on OpenSanctions' own data, and the daily job never uses it.
+archive, which holds names and is kept in a private repository. The job in
+[`.github/workflows/rebuild.yml`](.github/workflows/rebuild.yml) runs twice a day after this one: it saves the
+Commission's new lists there, rebuilds everything, and publishes only if every check passes, no earlier result is lost
+and no listed name is in the files (`sanctions_lag.rebuild`). Its public log leaves out the output of those steps. Until then the page keeps its "Data as of" date. No published number depends on OpenSanctions' own data, and the daily job never uses it.
 
 ## Repository layout
 

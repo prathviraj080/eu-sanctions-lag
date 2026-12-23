@@ -1,4 +1,4 @@
-# Is the live page up to date? Its rebuild runs in a private repository, so this shows here whether that works.
+# Is the live page up to date?
 # It fails if the page's data is more than a day old, also when the rebuild stopped without an error.
 name: site up to date
 
@@ -6,7 +6,7 @@ on:
   schedule:
     - cron: "37 22 * * *"  # well after the last rebuild of the day
   workflow_run:
-    workflows: [pages]
+    workflows: [pages, rebuild]
     types: [completed]
   workflow_dispatch:
 

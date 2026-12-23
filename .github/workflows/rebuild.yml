@@ -1,0 +1,125 @@
+# Rebuild the page and the dataset from the private archive of lists, which holds names.
+# THE LOG OF THIS JOB IS PUBLIC. So every step that touches the archive writes its output to a file, which is saved
+# in the private repository (logs/), and this log shows only which step failed. Keep it that way: no step may
+# print, upload or cache anything from the archive. The archive's key is in the environment "archive", which only
+# main may use, and is given only to the steps that fetch and save. Never add a pull_request trigger.
+name: rebuild
+
+on:
+  schedule:  # after the daily job, which is planned for 05:23 and 18:23 UTC
+    - cron: "47 6 * * *"
+    - cron: "47 19 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: daily  # shared with the daily job, because both commit the same files
+  cancel-in-progress: false
+
+env:
+  ARCHIVE: ${{ github.workspace }}/../archive
+  LOG: ${{ github.workspace }}/../rebuild.log
+
+jobs:
+  rebuild:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    environment: archive
+    permissions:
+      contents: write  # to commit the result; nothing else
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: astral-sh/setup-uv@d4b2f3b6ecc6e67c4457f6d3e41ec42d3d0fcb86 # v5
+        with:
+          enable-cache: false
+      - name: Install
+        run: uv sync --frozen
+      - name: Fetch the archive
+        env:
+          ARCHIVE_KEY: ${{ secrets.ARCHIVE_KEY }}
+        run: |
+          exec >> "$LOG" 2>&1
+          .github/scripts/archive.sh get
+          ln -s "$(realpath "$ARCHIVE")/raw" data/raw
+          echo "/data/raw" >> .git/info/exclude
+          cp "$ARCHIVE/manifest.jsonl" data/manifest.jsonl
+      - name: Fetch the Commission's list
+        id: list
+        run: |
+          exec 2>> "$LOG"
+          sha=$(uv run python -m sanctions_lag.rebuild archive)  # on its own line, so that a failure stops the job
+          [[ "$sha" =~ ^[0-9a-f]+$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+      - name: Save the list before anything else can fail
+        if: always() && (steps.list.outcome == 'success' || steps.list.outcome == 'failure')
+        env:
+          ARCHIVE_KEY: ${{ secrets.ARCHIVE_KEY }}
+        run: |
+          exec >> "$LOG" 2>&1
+          cp data/manifest.jsonl "$ARCHIVE/manifest.jsonl"
+          .github/scripts/archive.sh save "Lists: $(date -u +%F)" raw manifest.jsonl
+      - name: Is there anything to do?
+        id: due
+        env:
+          LIST: ${{ steps.list.outputs.sha }}
+        run: |
+          built=$(git log -1 --format=%cs --grep='^Rebuild the page' || true)
+          shown=$(python3 -c "import json; print(json.load(open('site/data/summary.json'))['version'])")
+          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$built $shown" = "$(date -u +%F) $LIST" ]; then
+            echo "the page is up to date"
+          else
+            echo "yes=1" >> "$GITHUB_OUTPUT"
+          fi
+      - name: Rebuild (the output is in the private repository)
+        id: build
+        if: steps.due.outputs.yes
+        run: |
+          exec >> "$LOG" 2>&1
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/manifest.jsonl  # first, because the check below allows changes to the results only
+          git diff --cached --quiet || git commit -q -m "Archive: $(date -u +%F)"
+          make -s acts annexes db arrivals quality page dataset state
+      - name: May it be published?
+        if: steps.due.outputs.yes
+        run: |
+          exec >> "$LOG" 2>&1
+          uv run python -m sanctions_lag.rebuild check
+      - name: Save new act texts and the log in the private repository
+        if: always() && steps.list.outcome != 'skipped'
+        env:
+          ARCHIVE_KEY: ${{ secrets.ARCHIVE_KEY }}
+        run: |
+          mkdir -p "$ARCHIVE/logs"
+          cp "$LOG" "$ARCHIVE/logs/last-run.log"
+          exec >> "$LOG" 2>&1
+          .github/scripts/archive.sh save "Acts and log: $(date -u +%F)" raw logs
+      - name: Publish
+        id: publish
+        if: steps.due.outputs.yes
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          exec >> "$LOG" 2>&1
+          git add -A data site CITATION.cff
+          git diff --cached --quiet || git commit -q -m "Rebuild the page and the dataset: $(date -u +%F)"
+          # If someone pushed meanwhile, this stops, and the next run tries again.
+          git push -q "https://x-access-token:$TOKEN@github.com/$GITHUB_REPOSITORY" HEAD:main
+          echo "published=1" >> "$GITHUB_OUTPUT"
+
+  pages:  # a push with the job's own token starts no other workflow
+    needs: rebuild
+    if: needs.rebuild.outputs.published
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
