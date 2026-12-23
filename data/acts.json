@@ -1956,14 +1956,7 @@
    "base": [
     "32014R0269"
    ],
-   "corrections": {
-    "32026R2784R(01)": {
-     "published": "2026-12-23",
-     "languages": [
-      "HRV"
-     ]
-    }
-   },
+   "corrections": {},
    "decisions": [
     "32026D2785"
    ],
