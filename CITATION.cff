@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this dataset, please cite it as below. It is research data, not a screening tool."
 title: "Delay of new EU sanctions in the consolidated list"
 type: dataset
-version: "2026-12-22"
-date-released: "2026-12-22"
+version: "2026-12-23"
+date-released: "2026-12-23"
 license: CC-BY-4.0
 url: "https://prathviraj080.github.io/eu-sanctions-lag/"
 repository-code: "https://github.com/prathviraj080/eu-sanctions-lag"

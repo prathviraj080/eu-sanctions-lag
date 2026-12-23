@@ -1,14 +1,14 @@
 {
- "as_of": "2026-12-22",
+ "as_of": "2026-12-23",
  "headline_days": 30,
  "stalled_days": 180,
  "headline": {
-  "acts": 36,
+  "acts": 37,
   "complete": 19,
   "part_arrived": 1,
-  "not_arrived": 16,
+  "not_arrived": 17,
   "complete_within_30_days": 8,
-  "younger": 6,
+  "younger": 5,
   "nothing_new": 42,
   "cannot_tell": 2
  },
@@ -47,11 +47,11 @@
   },
   {
    "reason": "not 30 days old",
-   "rows": 179
+   "rows": 178
   },
   {
    "reason": "unexplained",
-   "rows": 260
+   "rows": 261
   }
  ],
  "listed_elsewhere": 3,
