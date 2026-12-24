@@ -1,5 +1,5 @@
 {
- "as_of": "2026-12-23",
+ "as_of": "2026-12-24",
  "headline_days": 30,
  "stalled_days": 180,
  "headline": {
@@ -9,8 +9,8 @@
   "not_arrived": 17,
   "complete_within_30_days": 8,
   "younger": 5,
-  "nothing_new": 42,
-  "cannot_tell": 2
+  "nothing_new": 41,
+  "cannot_tell": 3
  },
  "headline_un": {
   "acts": 4,

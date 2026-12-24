@@ -1956,7 +1956,14 @@
    "base": [
     "32014R0269"
    ],
-   "corrections": {},
+   "corrections": {
+    "32026R2784R(01)": {
+     "published": "2026-12-23",
+     "languages": [
+      "HRV"
+     ]
+    }
+   },
    "decisions": [
     "32026D2785"
    ],
@@ -2034,15 +2041,41 @@
    "in_force": [
     "2026-12-22"
    ],
-   "base": [
-    "32005R1183"
-   ],
-   "corrections": {},
-   "decisions": [
-    "32026D2838"
-   ],
-   "decision": "32026D2838",
-   "decision_how": "the only one left"
+   "base": [],
+   "corrections": {
+    "32026R2839R(01)": {
+     "published": "2026-12-22",
+     "languages": [
+      "BUL",
+      "CES",
+      "DAN",
+      "DEU",
+      "ELL",
+      "ENG",
+      "EST",
+      "FIN",
+      "FRA",
+      "GLE",
+      "HRV",
+      "HUN",
+      "ITA",
+      "LAV",
+      "LIT",
+      "MLT",
+      "NLD",
+      "POL",
+      "POR",
+      "RON",
+      "SLK",
+      "SLV",
+      "SPA",
+      "SWE"
+     ]
+    }
+   },
+   "decisions": [],
+   "decision": null,
+   "decision_how": null
   },
   "2026/2843": {
    "celex": "32026R2843",
@@ -2104,9 +2137,7 @@
    "in_force": [
     "2026-12-22"
    ],
-   "base": [
-    "32002R0881"
-   ],
+   "base": [],
    "corrections": {},
    "decisions": [],
    "decision": null,

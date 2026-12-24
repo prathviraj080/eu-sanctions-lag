@@ -1,7 +1,7 @@
 {
  "name": "sanctions-lag",
  "title": "Delay of new EU sanctions in the consolidated list",
- "version": "2026-12-23",
+ "version": "2026-12-24",
  "homepage": "https://prathviraj080.github.io/eu-sanctions-lag/",
  "licenses": [
   {
@@ -39,8 +39,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "one row per act: published, arrived, days late and status",
-   "bytes": 11645,
-   "hash": "sha256:b1b0a288c26df1c31bf1df23a5b4e3a874e92924a3a2d38737e0dd4710a43290",
+   "bytes": 11643,
+   "hash": "sha256:cae4e34c9c4ac11d87c984add41a043fdbc223a91728ded08c7163f5b0c4686b",
    "rows": 103,
    "schema": {
     "fields": [
@@ -163,8 +163,8 @@
    "format": "csv",
    "mediatype": "text/csv",
    "description": "one row per awaited row that has not arrived on time, with the reason",
-   "bytes": 276886,
-   "hash": "sha256:3327e0e0ea00f4858786b753a44bbf88614625f80d1591c019f70c6f6ed1dad4",
+   "bytes": 276901,
+   "hash": "sha256:16fde0faef7d4afef1d38df5c639a9f189c5d5da86e6f419070704b33f0cc7c0",
    "rows": 2231,
    "schema": {
     "fields": [
@@ -233,7 +233,7 @@
    "mediatype": "text/csv",
    "description": "one row per record that arrived with a difference from its act or the list's own rules",
    "bytes": 29327,
-   "hash": "sha256:8b7104434febb086d49e8c707fdb33f8a3f523c7570fde41f63becf01495e1f4",
+   "hash": "sha256:0ea66bd378174a70408b372e86266fa1360344f559fda38664521b88541cc1d3",
    "rows": 184,
    "schema": {
     "fields": [
@@ -326,7 +326,7 @@
    "mediatype": "text/csv",
    "description": "one row per saved list version and quality rule",
    "bytes": 8156,
-   "hash": "sha256:4a32b993b8caca6ecbdf8161c045712730044b58d6229663cde1d7422e3f1d00",
+   "hash": "sha256:a11d1ae59644129fff2244139dbaf0900da01344f8990d22083851adae67fbc0",
    "rows": 100,
    "schema": {
     "fields": [
@@ -380,7 +380,7 @@
    "mediatype": "text/csv",
    "description": "one row per act and identifying detail: published, arrived, lost and gained",
    "bytes": 6980,
-   "hash": "sha256:951765882728675faae5113506733a3c47165e5f1db8ed31ce863fdf2a8bc610",
+   "hash": "sha256:b592a4ebea6183f98160e8162a32d56c59831e6bb6f41c782499ab07b32f5a08",
    "rows": 138,
    "schema": {
     "fields": [
@@ -444,7 +444,7 @@
    "mediatype": "text/csv",
    "description": "one row per record ID in any saved list version, with the day we first saw it",
    "bytes": 273935,
-   "hash": "sha256:691ed32e26effe6a4ca3d6a80af05aa83b860e1d620c849d008c2fa837aab7e6",
+   "hash": "sha256:90b89c0e8e0400cdcf83f51bc2abc0e3cd6878770bcf67d715fd74ab5cfd7ef4",
    "rows": 8127,
    "schema": {
     "fields": [
