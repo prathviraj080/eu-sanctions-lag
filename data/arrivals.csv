@@ -100,5 +100,5 @@ act,celex,programme,un,published,reading,new_listings,already_listed,awaited,arr
 2026/2843,32026R2843,BLR,false,2026-12-17,new listings,2,0,2,0,0,0,0,,,,,7,not arrived,false,7,2026-12-24
 2026/2845,32026R2845,BLR,false,2026-12-17,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,7,2026-12-24
 2026/2846,32026R2846,,false,2026-12-17,not in scope,0,0,0,0,0,0,0,,,,,,nothing new,false,7,2026-12-24
-2026/2839,32026R2839,,false,2026-12-21,cannot tell,0,0,0,0,0,0,0,,,,,,cannot tell,false,3,2026-12-24
-2026/2864,32026R2864,,false,2026-12-21,cannot tell,0,0,0,0,0,0,0,,,,,,cannot tell,false,3,2026-12-24
+2026/2839,32026R2839,COD,false,2026-12-21,cannot tell,0,0,0,0,0,0,0,,,,,,cannot tell,false,3,2026-12-24
+2026/2864,32026R2864,TAQA,false,2026-12-21,nothing new,0,0,0,0,0,0,0,,,,,,nothing new,false,3,2026-12-24

@@ -1956,14 +1956,7 @@
    "base": [
     "32014R0269"
    ],
-   "corrections": {
-    "32026R2784R(01)": {
-     "published": "2026-12-23",
-     "languages": [
-      "HRV"
-     ]
-    }
-   },
+   "corrections": {},
    "decisions": [
     "32026D2785"
    ],
@@ -2041,7 +2034,9 @@
    "in_force": [
     "2026-12-22"
    ],
-   "base": [],
+   "base": [
+    "32005R1183"
+   ],
    "corrections": {
     "32026R2839R(01)": {
      "published": "2026-12-22",
@@ -2137,7 +2132,9 @@
    "in_force": [
     "2026-12-22"
    ],
-   "base": [],
+   "base": [
+    "32002R0881"
+   ],
    "corrections": {},
    "decisions": [],
    "decision": null,
