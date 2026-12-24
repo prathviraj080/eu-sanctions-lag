@@ -1,6 +1,8 @@
 import gzip
 import hashlib
+import io
 import json
+import urllib.error
 from datetime import date
 
 import pytest
@@ -183,3 +185,31 @@ def test_a_file_that_is_not_the_full_list_is_refused_without_a_value(tmp_path, b
         archive.save_official(tmp_path, TODAY, body, minimum=2)
     assert "EU Login" not in str(error.value)  # a message holds no part of the file
     assert len(archive.read_manifest(tmp_path)) == 1
+
+
+def test_each_attempt_is_timed_and_the_log_names_only_the_website(monkeypatch, capsys):
+    answers = [
+        urllib.error.HTTPError("u", 503, "busy", {}, None),
+        TimeoutError(),
+        io.BytesIO(b"ok"),
+    ]
+
+    def urlopen(*args, **kwargs):
+        answer = answers.pop(0)
+        if isinstance(answer, Exception):
+            raise answer
+        return answer
+
+    clock = iter([0, 5, 10, 190, 200, 202])
+    monkeypatch.setattr(archive, "ATTEMPTS", [])
+    monkeypatch.setattr(archive.urllib.request, "urlopen", urlopen)
+    monkeypatch.setattr(archive.time, "sleep", lambda seconds: None)
+    monkeypatch.setattr(archive.time, "monotonic", lambda: next(clock))
+    assert archive.fetch("https://demo.example/secret-path?q=secret") == b"ok"
+    shown = capsys.readouterr()
+    assert shown.out == ""
+    assert shown.err.splitlines() == [
+        "demo.example: HTTP 503 after 5 s",
+        "demo.example: TimeoutError after 180 s",
+    ]
+    assert archive.timings() == ["demo.example: 3 requests, 2 failed, 187 s waiting, slowest 180 s"]

@@ -18,6 +18,7 @@ import ssl
 import sys
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections.abc import Callable, Iterator
 from dataclasses import dataclass
@@ -33,6 +34,7 @@ DATA = ROOT / "data"
 BASE = "https://data.opensanctions.org/datasets"
 FIRST_DAY = date(2026, 4, 1)  # the oldest day still available in December 2026
 PAUSE_SECONDS = 1.0
+SLOW_SECONDS = 30  # an answer that takes longer is reported at once
 # The Commission's root certificate is missing from the bundle that macOS gives to Python.
 TRUST = ssl.create_default_context(cafile=certifi.where())
 FEED = "https://webgate.ec.europa.eu/fsd/fsf/public/rss"
@@ -64,21 +66,52 @@ def resources(index: dict) -> dict[str, dict]:
     return {r["name"]: r for r in index["resources"]}
 
 
+# Every attempt to download something: the website, the seconds it took, and the error if it failed.
+ATTEMPTS: list[tuple[str, float, str]] = []
+
+
+def note(url: str, seconds: float, error: str = "") -> None:
+    """Keep the time of one attempt. A slow or failed one is shown at once, so that it's in the log
+    also when the job is cut off. On stderr, because the output of some commands is read."""
+    host = urllib.parse.urlsplit(url).hostname or "?"
+    ATTEMPTS.append((host, seconds, error))
+    if error or seconds > SLOW_SECONDS:
+        print(f"{host}: {error or 'slow'} after {seconds:.0f} s", file=sys.stderr, flush=True)
+
+
+def timings() -> list[str]:
+    """One line per website. Counts and seconds only."""
+    lines = []
+    for host in sorted({h for h, _, _ in ATTEMPTS}):
+        mine = [(s, e) for h, s, e in ATTEMPTS if h == host]
+        seconds = [s for s, _ in mine]
+        lines.append(
+            f"{host}: {len(mine)} requests, {sum(bool(e) for _, e in mine)} failed, "
+            f"{sum(seconds):.0f} s waiting, slowest {max(seconds):.0f} s"
+        )
+    return lines
+
+
 def fetch(url: str, headers: dict | None = None, attempts: int = 4) -> bytes | None:
     """Return the body, or None when the server says this version is not available."""
     agent = {"User-Agent": "sanctions-lag-archiver/0.1"}
     request = urllib.request.Request(url, headers=agent | (headers or {}))
     for attempt in range(attempts):
         time.sleep(PAUSE_SECONDS)
+        start = time.monotonic()
         try:
             with urllib.request.urlopen(request, timeout=180, context=TRUST) as response:
-                return response.read()
+                body = response.read()
+            note(url, time.monotonic() - start)
+            return body
         except urllib.error.HTTPError as error:
+            note(url, time.monotonic() - start, f"HTTP {error.code}")
             if error.code in (403, 404):
                 return None
             if attempt == attempts - 1:
                 raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as error:
+            note(url, time.monotonic() - start, type(error).__name__)
             if attempt == attempts - 1:
                 raise
         time.sleep(2**attempt * 2)

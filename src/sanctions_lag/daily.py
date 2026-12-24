@@ -691,6 +691,8 @@ def main() -> int:
             ]
             print(f"the job stopped: {type(error).__name__} in {' > '.join(where[-4:])}")
             return 1
+        finally:
+            print("\n".join(archive.timings()))
     with duckdb.connect(str(database.DB), read_only=True) as con:
         if args.command == "replay":
             problems = replay(con, args.live)
