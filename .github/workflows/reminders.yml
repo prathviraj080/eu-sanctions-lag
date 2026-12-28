@@ -1,0 +1,27 @@
+# Opens an issue for the owner when an official text has been missing for over two weeks, and closes it
+# when the text is read. The jobs themselves don't stop for a missing text.
+name: reminders
+
+on:
+  schedule:
+    - cron: "7 9 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:  # two runs at once could open the same issue twice
+  group: reminders
+
+jobs:
+  reminders:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - run: python3 .github/scripts/reminders.py
+        env:
+          GH_TOKEN: ${{ github.token }}
