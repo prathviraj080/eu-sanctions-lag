@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27",
+ "checked": "2026-12-28",
  "acts": {
   "2026/505": {
    "celex": "32026R0505",
@@ -30,12 +30,6 @@
     "32014R0833"
    ],
    "corrections": {
-    "32026R0506R(02)": {
-     "published": "2026-05-13",
-     "languages": [
-      "DEU"
-     ]
-    },
     "32026R0506R(01)": {
      "published": "2026-04-30",
      "languages": [
@@ -63,6 +57,12 @@
       "SLV",
       "SPA",
       "SWE"
+     ]
+    },
+    "32026R0506R(02)": {
+     "published": "2026-05-13",
+     "languages": [
+      "DEU"
      ]
     },
     "32026R0506R(03)": {
@@ -442,16 +442,16 @@
     "32023R1529"
    ],
    "corrections": {
-    "32026R1164R(02)": {
-     "published": "2026-07-01",
-     "languages": [
-      "ITA"
-     ]
-    },
     "32026R1164R(01)": {
      "published": "2026-06-11",
      "languages": [
       "SLV"
+     ]
+    },
+    "32026R1164R(02)": {
+     "published": "2026-07-01",
+     "languages": [
+      "ITA"
      ]
     }
    },
@@ -1094,10 +1094,10 @@
     "32014R0833"
    ],
    "corrections": {
-    "32026R1848R(03)": {
-     "published": "2026-11-10",
+    "32026R1848R(01)": {
+     "published": "2026-07-31",
      "languages": [
-      "NLD"
+      "SPA"
      ]
     },
     "32026R1848R(02)": {
@@ -1106,10 +1106,10 @@
       "EST"
      ]
     },
-    "32026R1848R(01)": {
-     "published": "2026-07-31",
+    "32026R1848R(03)": {
+     "published": "2026-11-10",
      "languages": [
-      "SPA"
+      "NLD"
      ]
     }
    },
@@ -1978,7 +1978,14 @@
     "2026-12-16"
    ],
    "base": [],
-   "corrections": {},
+   "corrections": {
+    "32026R2796R(01)": {
+     "published": "2026-12-28",
+     "languages": [
+      "HUN"
+     ]
+    }
+   },
    "decisions": [],
    "decision": null,
    "decision_how": null
@@ -2041,7 +2048,9 @@
    "in_force": [
     "2026-12-22"
    ],
-   "base": [],
+   "base": [
+    "32005R1183"
+   ],
    "corrections": {
     "32026R2839R(01)": {
      "published": "2026-12-22",
@@ -2073,9 +2082,11 @@
      ]
     }
    },
-   "decisions": [],
-   "decision": null,
-   "decision_how": null
+   "decisions": [
+    "32026D2838"
+   ],
+   "decision": "32026D2838",
+   "decision_how": "the only one left"
   },
   "2026/2843": {
    "celex": "32026R2843",
