@@ -368,6 +368,24 @@ def unassessed(acts: list[dict]) -> str:
             f"We couldn't read the annex with certainty, so check the official text yourself: {links}.</div>")  # fmt: skip
 
 
+def not_included(s: dict | None) -> str:
+    """The acts and corrections that EUR-Lex lists without a text we can read. They are in no count."""
+    waiting = sorted(s["waiting"], key=lambda w: w["celex"]) if s else []
+    if not waiting:
+        return ""
+    links = [
+        f'<a href="{EURLEX.format(w["celex"])}">{"" if len(w["celex"]) == 10 else "a correction of "}{w["act"]}</a> '
+        f"(published {day(w['published'])})"
+        for w in waiting
+    ]
+    text = ", ".join(links[:-1]) + (" and " if len(links) > 1 else "") + links[-1]
+    acts = all(len(w["celex"]) == 10 for w in waiting)
+    what = count(len(waiting), "act") if acts else count(len(waiting), "official text")
+    return (f'<div class="flash flash-warn"><strong>{what} not included yet.</strong> '
+            "We read the web version of the official texts, and EUR-Lex doesn't have all we need of it yet for "
+            f"{text}. No number on this site counts what they add, so check the official text yourself.</div>")  # fmt: skip
+
+
 def waiting_now(acts: list[dict], s: dict | None) -> str:
     """The open acts with the most missing listings, as a short list."""
     waiting = [a for a in acts if a["status"] in OPEN]
@@ -389,7 +407,7 @@ def waiting_now(acts: list[dict], s: dict | None) -> str:
     return f"""<section aria-labelledby="waiting">
 <h2 id="waiting">Not in the list now</h2>
 <p>The open acts with the most missing listings. Check that you have them from another source.</p>
-{unassessed(acts)}<div class="Box"><ul class="rows">{rows}</ul>
+{unassessed(acts)}{not_included(s)}<div class="Box"><ul class="rows">{rows}</ul>
 <div class="Box-footer"><a href="acts.html">See all {len(waiting)} waiting acts</a>{f", including {un} that repeat a UN listing" if un else ""}</div></div>
 </section>"""
 
@@ -493,7 +511,7 @@ def acts_page(files: dict) -> str:
         "Until they arrive, use the official text."
     )
     body = f"""{head("Which acts are not in the list yet?", lead)}
-{unassessed(acts)}
+{unassessed(acts)}{not_included(s)}
 <div class="Box acts-box">
 <div class="Box-header acts-tools" id="acts-tools" hidden>
 <div class="filter-tabs" role="group" aria-label="Status">{tabs}</div>
@@ -552,6 +570,7 @@ def register(files: dict) -> str:
             f"that we couldn't assess, on {day(s['as_of'])}. Fill in the last three columns yourself.",
         )
     }
+{not_included(s)}
 <p class="no-print"><button type="button" class="btn btn-primary" id="print">Print or save as PDF</button>
 <button type="button" class="btn" id="register-csv" data-day="{s["as_of"]}">{
         icon("download")

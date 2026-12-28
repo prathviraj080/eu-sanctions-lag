@@ -33,7 +33,6 @@ TITLE = re.compile(r"restrictive measures|Al-Qaida|Taliban|ISIL|freezing|terrori
 SIGNED_EARLIER = timedelta(days=14)  # an act appears at most a few days after its signature
 BATCH = 12  # the service refuses long queries
 PASSES = 3  # its servers don't all hold the newest acts, so one answer can miss some
-TEXT_WAIT = timedelta(days=14)  # EUR-Lex can list a new act some days before it has the text
 
 
 class NoText(RuntimeError):
@@ -166,7 +165,8 @@ def parallel(acts: dict[str, dict], decisions: dict[str, list[str]], text: Calla
 
 def read_register(data: Path) -> dict:
     path = data / "acts.json"
-    return json.loads(path.read_text()) if path.exists() else {"acts": {}, "texts": {}}
+    empty = {"acts": {}, "texts": {}, "waiting": []}
+    return empty | json.loads(path.read_text()) if path.exists() else empty
 
 
 def register_text(register: dict) -> str:
@@ -246,39 +246,40 @@ def saved_text(data: Path, texts: dict[str, str], celex: str, get: Callable = fe
 
 
 def wait_for_texts(
-    acts: dict[str, dict], old: dict, possible: dict[str, list[str]], today: date, text: Callable
-) -> list[str]:
+    acts: dict[str, dict], old: dict, possible: dict[str, list[str]], text: Callable
+) -> list[dict]:
     """Take out what EUR-Lex lists but has no text of yet: new acts (also when a twin they must be
-    compared with has none) and new corrections. They are not in the register, so the next run
-    tries again. Stops if a text is still missing after TEXT_WAIT. Returns what waits."""
+    compared with has none) and new corrections. They are not among the register's acts,
+    so every run tries again, however long it takes: some acts have only a PDF. Returns what waits,
+    which the page shows."""
 
-    def missing(celexes: list[str], published: str) -> bool:
+    def missing(celexes: list[str]) -> bool:
         try:
             for celex in celexes:
                 text(celex)
         except NoText:
-            if today - date.fromisoformat(published) > TEXT_WAIT:
-                raise
             return True
         return False
 
     waiting = []
     for name, act in list(acts.items()):
         if name not in old:
-            day, twins = act["published"] or act["signed"], possible[act["celex"]]
-            late = missing([act["celex"]], day)
+            twins = possible[act["celex"]]
+            late = missing([act["celex"]])
             if not late and len(twins) > 1 and not named_decision(text(act["celex"]), twins):
-                late = missing(twins, day)
+                late = missing(twins)
             if late:
                 del acts[name]
-                waiting.append(name)
+                day = act["published"] or act["signed"]
+                waiting.append({"act": name, "celex": act["celex"], "published": day})
                 continue
         known = old.get(name, {}).get("corrections", {})
         for celex, correction in list(act["corrections"].items()):
             new = celex not in known and "ENG" in correction["languages"]
-            if new and missing([celex], correction["published"]):
+            if new and missing([celex]):
                 del act["corrections"][celex]
-                waiting.append(celex)
+                day = correction["published"]
+                waiting.append({"act": name, "celex": celex, "published": day})
     return waiting
 
 
@@ -341,8 +342,13 @@ def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True)
     def text(celex: str) -> str:
         return saved_text(data, texts, celex, get)
 
-    if waiting := wait_for_texts(acts, old, possible, today, text):
-        print(f"no text on EUR-Lex yet, tried again next time: {', '.join(waiting)}")
+    seen = set(chosen) | {c for act in acts.values() for c in act["corrections"]}
+    waiting = wait_for_texts(acts, old, possible, text)
+    # what waited before and is in no answer now is missed, not solved
+    waiting += [w for w in register["waiting"] if w["celex"] not in seen]
+    if waiting:
+        numbered = ", ".join(w["celex"] for w in waiting)
+        print(f"no text on EUR-Lex yet, tried again next time: {numbered}")
     fresh = {n: a for n, a in acts.items() if fetch_old or n not in old}
     for celex in list(texts) if fetch_old else []:
         text(celex)
@@ -356,7 +362,7 @@ def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True)
             act |= {k: old[name][k] for k in ("decisions", "decision", "decision_how")}
     parallel(fresh, possible, text)
 
-    register = {"checked": today.isoformat(), "acts": acts, "texts": texts}
+    register = {"checked": today.isoformat(), "acts": acts, "texts": texts, "waiting": waiting}
     write_register(data, register)
     return register
 

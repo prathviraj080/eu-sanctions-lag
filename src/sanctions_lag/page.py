@@ -25,6 +25,7 @@ import duckdb
 
 from sanctions_lag import arrival, changes, quality
 from sanctions_lag import schema as schema_module
+from sanctions_lag.acts import read_register
 from sanctions_lag.archive import DATA
 from sanctions_lag.database import DB
 
@@ -42,6 +43,7 @@ LEAVES = schema_module.LEAVES | {
     "rule": "|".join(quality.RULES),
     "detail": "|".join(quality.DETAILS),
     "checked": r"real|act repeats|not real|no",
+    "correction": r"3\d{4}R\d{4}R\(\d\d\)",
 }
 COUNTS = ("acts", "complete", "part_arrived", "not_arrived", "complete_within_30_days", "younger",
           "nothing_new", "cannot_tell")  # fmt: skip
@@ -71,6 +73,7 @@ SCHEMA = {
         "quality": [{"rule": "rule", "hits": int, "standing": int, "acts": int, "drawn": int,
                      "real": int, "repeats": int}],
         "latest": ("act", None), "october": ["act"], "stalled": ["act"],
+        "waiting": [{"act": "act", "celex": ("celex", "correction"), "published": "date"}],
     },
     "acts": [ACT],
     "versions": [{
@@ -216,6 +219,7 @@ def export(con: duckdb.DuckDBPyConnection, data: Path = DATA) -> dict[str, objec
         "october": [a["act"] for a in acts
                     if a["published"] == OCTOBER.isoformat() and a["new_listings"]],
         "stalled": [a["act"] for a in acts if a["stalled"]],
+        "waiting": read_register(data)["waiting"],  # EUR-Lex has no text of these that we can read
     }  # fmt: skip
     summary |= versions_part(con, acts, summary)
     return {"summary": summary, "acts": acts, "versions": summary.pop("_versions")}

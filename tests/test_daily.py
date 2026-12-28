@@ -149,6 +149,7 @@ def good_texts(as_of: date = D3) -> dict[str, str]:
             "decisions": ["32026D0002"], "decision": "32026D0002", "decision_how": "same annex",
         }},
         "texts": {"32026R0001": sha, "02001R2580-20260227": sha},
+        "waiting": [{"act": "2026/2", "celex": "32026R0002", "published": "2026-05-02"}],
     }  # fmt: skip
     arrivals = daily.csv_text(
         daily.arrival.COLUMNS, [tuple(arrival_row[c] for c in daily.arrival.COLUMNS)]
@@ -377,7 +378,7 @@ def run_on_an_invented_day(tmp_path: Path, monkeypatch, plant=None, xml=None):
     seen_feed: list = []
     data = tmp_path / "data"
     data.mkdir(parents=True)
-    register = {"checked": "2026-05-02", "acts": {}, "texts": {}}
+    register = {"checked": "2026-05-02", "acts": {}, "texts": {}, "waiting": []}
     (data / "acts.json").write_text(acts.register_text(register))
     sha = "b" * 40
 
@@ -435,7 +436,7 @@ def test_run_writes_nothing_and_prints_no_value_when_a_file_holds_a_planted_valu
 
 
 def test_run_checks_the_register_it_writes(tmp_path: Path, monkeypatch, capsys):
-    bad = {"checked": PLANT, "acts": {}, "texts": {}}
+    bad = {"checked": PLANT, "acts": {}, "texts": {}, "waiting": []}
     monkeypatch.setattr(daily, "register_text", lambda register: acts.register_text(bad))
     _, code = run_on_an_invented_day(tmp_path, monkeypatch)
     shown = capsys.readouterr()

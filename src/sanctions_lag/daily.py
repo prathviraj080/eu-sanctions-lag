@@ -138,6 +138,7 @@ ACT_ENTRY = {
     "decision_how": ("how", None),
 }  # corrections are checked by key, below
 CORRECTION = {"published": ("date", None), "languages": ["language"]}
+WAITING = [{"act": "act", "celex": ("celex", "correction"), "published": "date"}]
 
 
 def out_of_range(value: object, as_of: date) -> bool:
@@ -180,6 +181,7 @@ def act_dates(register: dict) -> list[object]:
     for entry in register["acts"].values():
         dates += [entry.get("signed"), entry.get("published"), *entry.get("in_force", [])]
         dates += [fix.get("published") for fix in entry["corrections"].values()]
+    dates += [w["published"] for w in register["waiting"]]
     return [d for d in dates if d is not None]
 
 
@@ -190,9 +192,10 @@ def acts_problems(file: str, text: str, as_of: date) -> list[str]:
         register = json.loads(text)
     except ValueError:
         return [f"{file}: not JSON"]
-    if not isinstance(register, dict) or set(register) != {"checked", "acts", "texts"}:
-        return [f"{file}: other keys than checked, acts, texts"]
+    if not isinstance(register, dict) or set(register) != {"checked", "acts", "texts", "waiting"}:
+        return [f"{file}: other keys than checked, acts, texts, waiting"]
     problems = shapes.valid(register["checked"], "date", f"{file}.checked", ACT_LEAVES)
+    problems += shapes.valid(register["waiting"], WAITING, f"{file}.waiting", ACT_LEAVES)
     for name, kind in (("acts", dict), ("texts", dict)):
         if not isinstance(register[name], kind):
             return problems + [f"{file}.{name}: not an object"]

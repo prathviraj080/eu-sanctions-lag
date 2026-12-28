@@ -113,7 +113,7 @@ def test_each_part_without_its_data_says_so_and_shows_no_number():
         "headline": counts, "headline_un": counts,
         "listings": {"new_listings": 3, "already_listed": 0, "awaited": 3, "arrived": 2},
         "gaps": [], "listed_elsewhere": 0, "quality": [], "latest": "2026/1",
-        "october": [], "stalled": [],
+        "october": [], "stalled": [], "waiting": [],
     }  # fmt: skip
     assert page.valid(summary, page.SCHEMA["summary"]) == []
     empty = render.pages({})
@@ -189,6 +189,16 @@ def test_an_act_newer_than_the_list_is_not_called_late():
     s = {"as_of": "2026-02-11", "version_day": "2026-02-01"}
     assert "newer than the newest version" in render.verdict(act, s)
     assert not render.newer(act, s | {"version_day": "2026-02-06"})
+
+
+def test_what_has_no_text_yet_is_named_with_a_link():
+    act = {"act": "2026/2", "celex": "32026R0002", "published": "2026-02-01"}
+    fix = {"act": "2026/1", "celex": "32026R0001R(01)", "published": "2026-02-02"}
+    assert render.not_included(None) == render.not_included({"waiting": []}) == ""
+    text = render.not_included({"waiting": [act]})
+    assert "1 act not included yet" in text and "CELEX:32026R0002" in text
+    text = render.not_included({"waiting": [act, fix]})
+    assert "2 official texts not included yet" in text and "a correction of 2026/1" in text
 
 
 def test_an_act_s_timeline_is_in_order_and_ends_at_what_is_so():
