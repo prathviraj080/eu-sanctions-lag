@@ -110,7 +110,8 @@ script for each.
 The job in [`.github/workflows/daily.yml`](.github/workflows/daily.yml) runs twice a day on GitHub. It reads the
 Commission's current list and the new acts on EUR-Lex, checks the result and commits it. If a check fails, or a source
 can't be reached, nothing is published and the next run tries again. An act whose text isn't on EUR-Lex yet is
-left out until it is.
+left out until it is. EUR-Lex's answers sometimes miss an act that it still has, so the job asks more
+than once and keeps what it already knew. It stops if the text of such an act is gone too.
 
 From 18 December 2026 the Commission's links asked for an EU Login for a few days. If that returns, a list saved from a
 signed-in browser can be read with `make update FILE=path/to/list.xml`, which runs the same steps and checks.

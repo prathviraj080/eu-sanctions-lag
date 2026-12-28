@@ -1,3 +1,6 @@
+import json
+import re
+import urllib.parse
 from datetime import date
 
 import pytest
@@ -128,3 +131,92 @@ def test_a_text_still_missing_after_two_weeks_stops_the_run():
     waiting_case({"32026R0001"}, date(2026, 5, 15))
     with pytest.raises(NoText):
         waiting_case({"32026R0001"}, date(2026, 5, 16))
+
+
+ACT, NEW, TWIN = "32026R0001", "32026R0002", "32026D0003"
+HTML = b"<html>an invented act</html>"
+
+
+def eur_lex(answers, withdrawn=()):
+    """An invented EUR-Lex. `answers(celex, n)` says whether the n-th answer to one and the same
+    query holds that act, because its servers don't all hold the same acts."""
+    asked: dict = {}
+    signed = {ACT: "2026-05-01", NEW: "2026-05-02", TWIN: "2026-05-02"}
+    correction = f"{ACT}R(01)"
+
+    def get(url, headers=None):
+        if not url.startswith(acts.SPARQL):
+            celex = urllib.parse.unquote(url.rsplit("/", 1)[1])
+            return None if celex in withdrawn else HTML
+        query = urllib.parse.parse_qs(url.split("?", 1)[1])["query"][0]
+        n = asked[query] = asked.get(query, -1) + 1
+        about = set(re.findall(r'"(3[^"]+)"\^\^xsd:string', query))
+        rows = []
+        if "expression_title" in query:
+            letter = re.search(r'"32026([RD])"', query)[1]
+            rows = [
+                {"celex": c, "signed": d, "published": d, "title": "restrictive measures"}
+                for c, d in signed.items()
+                if c[5] == letter
+            ]
+        elif "?language" in query and correction in about:
+            row = {"celex": correction, "day": "2026-05-03"}
+            rows = [row | {"language": f"x/{name}"} for name in ("ENG", "FRA")]
+        elif "?day" in query:
+            rows = [{"celex": c, "day": signed[c]} for c in about & {ACT, NEW}]
+        elif "?base" in query:
+            bases = {ACT: "32014R0269", NEW: "32014R0269", TWIN: "32014D0145"}
+            rows = [{"celex": c, "base": bases[c]} for c in about & set(bases)]
+        rows = [r for r in rows if answers(r["celex"][:10], n)]
+        found = [{k: {"value": v} for k, v in r.items()} for r in rows]
+        return json.dumps({"results": {"bindings": found}}).encode()
+
+    return get
+
+
+def synced(folder, *answers, fetch_old=False, **kwargs):
+    """The register after one run per answer, all in the same folder."""
+    monday = date(2026, 5, 4)
+    for answer in answers:
+        found = acts.sync(folder, monday, eur_lex(answer, **kwargs), fetch_old=fetch_old)
+    return found
+
+
+def whole(celex, n):
+    return True
+
+
+@pytest.mark.parametrize("fetch_old", [False, True])
+def test_answers_that_miss_known_acts_change_nothing(tmp_path, capsys, fetch_old):
+    want = synced(tmp_path, whole)
+    assert want["acts"]["2026/2"]["decision"] == TWIN
+    assert want["acts"]["2026/1"]["corrections"][f"{ACT}R(01)"]["languages"] == ["ENG", "FRA"]
+    for missing in ({ACT}, {NEW}, {TWIN}, {ACT, NEW, TWIN}):
+        got = synced(tmp_path, lambda c, n, m=missing: c not in m, fetch_old=fetch_old)
+        assert got == want, missing
+    assert "our copy is kept: 2026/1, 2026/2" in capsys.readouterr().out
+
+
+def test_a_new_act_is_complete_when_only_the_last_answer_holds_it(tmp_path):
+    (tmp_path / "a").mkdir()
+    (tmp_path / "b").mkdir()
+    last = acts.PASSES - 1
+    got = synced(tmp_path / "a", lambda c, n: c == ACT or n == last)
+    assert got == synced(tmp_path / "b", whole)
+
+
+def test_an_act_without_an_answer_and_without_a_text_stops_the_run(tmp_path, capsys):
+    synced(tmp_path, whole)
+    before = (tmp_path / "acts.json").read_text()
+    with pytest.raises(RuntimeError, match="no longer gives"):
+        synced(tmp_path, lambda c, n: c != ACT, withdrawn={ACT})
+    assert (tmp_path / "acts.json").read_text() == before
+    assert "may be withdrawn: 2026/1" in capsys.readouterr().out
+
+
+def test_a_changed_value_is_taken_over_and_only_a_missing_one_is_put_back():
+    before = {"published": "2026-05-01", "in_force": ["2026-05-02"], "base": ["x"],
+              "corrections": {}}  # fmt: skip
+    act = {"published": None, "in_force": ["2026-05-09"], "base": [], "corrections": {}}
+    acts.keep_known(act, before)
+    assert act == before | {"in_force": ["2026-05-09"]}

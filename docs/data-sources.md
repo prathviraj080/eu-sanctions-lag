@@ -76,6 +76,10 @@ Useful fields in `source.xml`:
 - **Where:** `https://publications.europa.eu/webapi/rdf/sparql`
 - **Tested:** it lists every act amending Regulation 269/2014, with dates and titles. See below.
 - **Keep queries short and use GET.** POST gives 403 and a long query 414. Ask about 12 acts at a time, with a pause.
+- **One answer can be incomplete.** On 28 December 2026 the same query, sent 8 times, gave all four acts twice, three of
+  them four times and none twice. We combine three answers, and keep an act we already have if its text is still served.
+- **Some acts have only a PDF in English.** On 28 December 2026 that was so for 2026/2836 and 2026/2841, published on
+  21 December. We read the web version, so they wait.
 
 ```sparql
 PREFIX cdm: <http://publications.europa.eu/ontology/cdm#>

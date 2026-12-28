@@ -32,6 +32,7 @@ PREFIX lang: <http://publications.europa.eu/resource/authority/language/>
 TITLE = re.compile(r"restrictive measures|Al-Qaida|Taliban|ISIL|freezing|terroris", re.I)
 SIGNED_EARLIER = timedelta(days=14)  # an act appears at most a few days after its signature
 BATCH = 12  # the service refuses long queries
+PASSES = 3  # its servers don't all hold the newest acts, so one answer can miss some
 TEXT_WAIT = timedelta(days=14)  # EUR-Lex can list a new act some days before it has the text
 
 
@@ -62,20 +63,26 @@ def ask(where: str, get: Callable) -> list[dict]:
     return [{name: cell["value"] for name, cell in row.items()} for row in rows]
 
 
-def ask_about(celexes: list[str], where: str, get: Callable) -> list[dict]:
-    """Ask the same about many acts, a few at a time. The act is ?a and its number ?celex."""
-    rows = []
-    for i in range(0, len(celexes), BATCH):
-        values = " ".join(f'"{c}"^^xsd:string' for c in celexes[i : i + BATCH])
-        start = f"VALUES ?celex {{ {values} }} ?a cdm:resource_legal_id_celex ?celex . "
-        rows += ask(start + where, get)
-    return rows
+def ask_about(
+    celexes: list[str], where: str, get: Callable, again: list[str] | None = None
+) -> list[dict]:
+    """Ask the same about many acts, a few at a time. The act is ?a and its number ?celex.
+    Those in `again` are asked about in every pass, and the answers are combined."""
+    rows = {}
+    for asked in [celexes] + [again or []] * (PASSES - 1):
+        for i in range(0, len(asked), BATCH):
+            values = " ".join(f'"{c}"^^xsd:string' for c in asked[i : i + BATCH])
+            start = f"VALUES ?celex {{ {values} }} ?a cdm:resource_legal_id_celex ?celex . "
+            for row in ask(start + where, get):
+                rows[tuple(sorted(row.items()))] = row
+    return list(rows.values())
 
 
 def titled(letter: str, since: date, today: date, get: Callable) -> dict[str, dict]:
-    """Every regulation (R) or decision (D) signed since a day, with dates and English title."""
+    """Every regulation (R) or decision (D) signed since a day, with dates and English title.
+    Combines the answers of a few passes. A date in a later pass only fills a gap."""
     found = {}
-    for year in range(since.year, today.year + 1):
+    for year in list(range(since.year, today.year + 1)) * PASSES:
         rows = ask(
             f"""?a cdm:resource_legal_id_celex ?celex ; cdm:work_date_document ?signed .
             FILTER(?signed >= "{since}"^^xsd:date && STRSTARTS(STR(?celex), "3{year}{letter}"))
@@ -84,10 +91,14 @@ def titled(letter: str, since: date, today: date, get: Callable) -> dict[str, di
             OPTIONAL {{ ?a cdm:official-journal-act_date_publication ?published }}""",
             get,
         )
+        answer = {}
         for row in rows:
-            known = found.setdefault(row["celex"], row)
-            if (known["signed"], known.get("published")) != (row["signed"], row.get("published")):
+            first = answer.setdefault(row["celex"], row)
+            if (first["signed"], first.get("published")) != (row["signed"], row.get("published")):
                 raise RuntimeError(f"{row['celex']} has two dates on EUR-Lex")
+        for celex, row in answer.items():
+            if celex not in found or not found[celex].get("published"):
+                found[celex] = row
     return found
 
 
@@ -181,6 +192,40 @@ def entry(celex: str, regulation: dict) -> dict:
     }
 
 
+def add_missing(regulations: dict[str, dict], old: dict[str, dict], get: Callable) -> None:
+    """Add the acts of the register that no pass gave, with the dates we have. EUR-Lex must still
+    serve their text: if it doesn't, the act may be withdrawn, and the run stops."""
+    missing = {n: a for n, a in old.items() if a["celex"] not in regulations}
+    if not missing:
+        return
+    print(f"not in EUR-Lex's answers, our copy is kept: {', '.join(missing)}")
+    accept = {"Accept": "application/xhtml+xml", "Accept-Language": "eng"}
+    gone = [
+        n
+        for n, a in missing.items()
+        if b"</html>" not in (get(TEXT + urllib.parse.quote(a["celex"]), accept) or b"")
+    ]
+    if gone:
+        print(f"EUR-Lex has no text of these either, so they may be withdrawn: {', '.join(gone)}")
+        raise RuntimeError(f"EUR-Lex no longer gives these acts: {gone}")
+    for act in missing.values():
+        regulations[act["celex"]] = {k: act[k] for k in ("signed", "published")}
+
+
+def keep_known(act: dict, before: dict) -> None:
+    """Put back what an incomplete answer left out of an act in the register. A changed value is
+    taken over; only a value that is missing, with nothing new in its place, is put back."""
+    act["published"] = act["published"] or before["published"]
+    for key in ("in_force", "base"):
+        if set(act[key]) < set(before[key]):
+            act[key] = list(before[key])
+    for celex, correction in before["corrections"].items():
+        now = act["corrections"].setdefault(celex, correction)
+        if set(now["languages"]) < set(correction["languages"]):
+            now["languages"] = list(correction["languages"])
+    act["corrections"] = dict(sorted(act["corrections"].items()))
+
+
 def saved_text(data: Path, texts: dict[str, str], celex: str, get: Callable = fetch) -> str:
     """One official English text. Fetched once, then read from disk against its checksum."""
     path = data / "raw" / "eurlex" / f"{celex}.html"
@@ -249,19 +294,24 @@ def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True)
     amending = """?x cdm:resource_legal_amends_resource_legal ?a ; cdm:work_date_document ?signed ;
         cdm:resource_legal_id_celex ?celex2 . FILTER(?signed >= "%s"^^xsd:date)"""
     linked = {row["celex2"] for row in ask_about(sorted(known), amending % since, get)}
-    chosen = select(regulations, linked, FIRST_DAY)
+    ours = {a["celex"] for a in old.values()}
+    chosen = sorted({*select(regulations, linked, FIRST_DAY), *ours})
+    add_missing(regulations, old, get)
+    new = [c for c in chosen if c not in ours]  # nothing saved to compare with: ask again
     acts = {short(c): entry(c, regulations[c]) for c in chosen}
 
-    for row in ask_about(chosen, "?a cdm:resource_legal_date_entry-into-force ?day", get):
+    for row in ask_about(chosen, "?a cdm:resource_legal_date_entry-into-force ?day", get, new):
         acts[short(row["celex"])]["in_force"].append(row["day"])
     amends = "?a cdm:resource_legal_amends_resource_legal ?b . ?b cdm:resource_legal_id_celex ?base"
-    for row in ask_about(chosen, amends, get):
+    for row in ask_about(chosen, amends, get, new):
         acts[short(row["celex"])]["base"].append(row["base"])
 
-    numbers = [f"{c}R({i:02d})" for c in chosen for i in range(1, 6)]
+    def numbers(celexes: list[str]) -> list[str]:
+        return [f"{c}R({i:02d})" for c in celexes for i in range(1, 6)]
+
     about = """?a cdm:work_date_document ?day . ?e cdm:expression_belongs_to_work ?a ;
         cdm:expression_uses_language ?language"""
-    for row in ask_about(numbers, about, get):
+    for row in ask_about(numbers(chosen), about, get, numbers(new)):
         corrections = acts[short(row["celex"])]["corrections"]
         item = corrections.setdefault(row["celex"], {"published": row["day"], "languages": []})
         item["languages"].append(row["language"].rsplit("/")[-1])
@@ -269,17 +319,24 @@ def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True)
     possible = {c: [] for c in chosen}
     amended = {}
     decisions = titled("D", since, today, get)
-    for row in ask_about(sorted(c for c in decisions if "R(" not in c), amends, get):
+    days = {regulations[c]["signed"] for c in new}
+    plain_decisions = sorted(c for c in decisions if "R(" not in c)
+    same_day = [c for c in plain_decisions if decisions[c]["signed"] in days]
+    for row in ask_about(plain_decisions, amends, get, same_day):
         amended.setdefault(row["base"], []).append(row["celex"])
-    for act in acts.values():
+    for name, act in acts.items():
         for lst in (act["in_force"], act["base"]):
             lst.sort()
         for correction in act["corrections"].values():
             correction["languages"].sort()
+        if name in old:
+            keep_known(act, old[name])
         for base in act["base"]:
             for decision in sorted(amended.get(known.get(base, {}).get("decision"), [])):
                 if decisions[decision]["signed"] == act["signed"]:
                     possible[act["celex"]].append(decision)
+        if name in old and (lost := set(old[name]["decisions"]) - set(possible[act["celex"]])):
+            possible[act["celex"]] = sorted(lost.union(possible[act["celex"]]))
 
     def text(celex: str) -> str:
         return saved_text(data, texts, celex, get)
@@ -299,9 +356,6 @@ def sync(data: Path, today: date, get: Callable = fetch, fetch_old: bool = True)
             act |= {k: old[name][k] for k in ("decisions", "decision", "decision_how")}
     parallel(fresh, possible, text)
 
-    gone = set(register["acts"]) - set(acts)
-    if gone:
-        raise RuntimeError(f"EUR-Lex no longer gives these acts: {sorted(gone)}")
     register = {"checked": today.isoformat(), "acts": acts, "texts": texts}
     write_register(data, register)
     return register
