@@ -136,7 +136,8 @@ lookup, and **never decides an arrival**.
 
 ## Lag and status of an act
 
-**The lag of an act is the days until its last awaited row arrived.** All 18 acts that arrived in full did so in one version,
+**The lag of an act is the days until its last awaited row arrived.** On 30 December 2026, all 20 acts that arrived in
+full, 19 EU acts and one UN act, did so in one version,
 so percentages along the way would add nothing.
 
 - **Unfinished acts count as "at least N days",** from published to "as of". They are never left out of a summary.
@@ -160,19 +161,22 @@ updating, every gap would disappear behind such a word. The age says it instead.
 and how many were complete within 30 days. One group for every figure, with UN listings apart. Next to it: how many acts
 are younger, "nothing new" or "cannot tell". The 30 days are a choice, so the table per act is always published with it.
 
-**Why 180 days:** the slowest complete act took 175. A shorter limit would call many acts stalled that arrived later:
+**Why 180 days:** the slowest complete EU act took 175. A shorter limit would call many acts stalled that arrived later.
+EU acts with awaited rows, counted on 30 December 2026:
 
 | Limit | Acts old enough | Not complete by then | Of those, complete later |
 |---:|---:|---:|---:|
-| 30 days | 31 | 26 | 10 |
-| 60 days | 30 | 21 | 6 |
-| 90 days | 23 | 15 | 4 |
+| 30 days | 37 | 29 | 11 |
+| 60 days | 31 | 22 | 7 |
+| 90 days | 26 | 17 | 4 |
 | 120 days | 23 | 13 | 2 |
-| **180 days** | **7** | **2** | **0** |
+| **180 days** | **12** | **5** | **0** |
 
-The price is that a stalled act is marked late, and that only seven acts are old enough to test it. The slowest arrival is
-just 5 days under the limit, so change it if an act completes after day 180. The page always shows the age. October gets no
-exception: it isn't stalled before day 180.
+The price is that a stalled act is marked late, and that only 12 acts are old enough to test it. The slowest EU arrival
+is just 5 days under the limit, so change it if an EU act completes after day 180. The one complete UN act, 2026/819,
+took 250 days. UN listings are counted apart and the limit was set on EU acts, but the mark applies to both, so the
+limit should be looked at again for UN acts. The page always shows the age. October gets no exception: it isn't
+stalled before day 180.
 
 ## Gaps and their reasons
 

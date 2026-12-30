@@ -17,9 +17,10 @@ from the saved files in about 25 seconds, and runs the checks below. Nothing is 
 | `record_field` | filled-in field | `content_id`, `element`, `item_id`, `place`, `field` | `value` |
 | `record_link` | pair of linked EU IDs | `old_id`, `new_id` | type (reissued, split, merged or unclear), evidence, version |
 
-- **Why split content from versions:** 19 versions have 117,007 records, but only 6,598 differ once the order
-  of the elements and extra spaces are ignored. Without that step, 1,266 to 4,422 records seem to change in most
-  versions. With it, 40 changed in all 19. So the comparison of versions compares two `content_id`s and then only their fields.
+- **Why split content from versions:** on 30 December the database held 20 versions, from 31 March to 16 December,
+  with 125,016 records, but only 8,167 differ once the order of the elements and extra spaces are ignored. Counted on
+  14 December over the first 19 versions, 1,266 to 4,422 records seemed to change in most versions without that
+  step. With it, 40 changed in all 20. So the comparison of versions compares two `content_id`s and then only their fields.
 - **`record_field` is long and narrow,** so that the comparison of versions can name any changed field without a list of columns.
   - `element` is the full path, such as `nameAlias/remark`.
   - `item_id` is the EU's own `logicalId` of the nearest parent that has one. Without it, a remark or contact detail would
